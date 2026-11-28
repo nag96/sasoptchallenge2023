@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_final_solution_optmodel",
+  "source_file": "Solution/FinalSolution.sas",
+  "source_blob_sha": "63412b3d10ab9f3ac39880d4d34e4070acb6834a",
+  "source_commit": "1e74cb86ea9ca784bc8195a28df44ed70286a34b",
+  "notes": "Winning-team PROC OPTMODEL exam-assembly solution, byte-identical to the upstream script (its datalines are inline, so no data or path edits); no autoexec, since an obs cap would truncate the 150-row question bank."
+}

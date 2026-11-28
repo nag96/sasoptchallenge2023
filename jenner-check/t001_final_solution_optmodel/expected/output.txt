@@ -1,0 +1,1758 @@
+                                                   The Jenner System             13:12 Saturday, November 28, 2026     1
+
+
+                                                 The OPTMODEL Procedure
+
+
+                                       [1]              [2]  [3]  [4]    Correct
+
+                                       ITEM_01.01.01      .  01   01.01    0.822
+                                       ITEM_01.01.02      1  01   01.01    0.723
+                                       ITEM_01.01.03      1  01   01.01    0.872
+                                       ITEM_01.01.04      1  01   01.01    0.743
+                                       ITEM_01.01.06      2  01   01.01    0.762
+                                       ITEM_01.01.06.1    2  01   01.01    0.730
+                                       ITEM_01.01.07      .  01   01.01    0.797
+                                       ITEM_01.01.08      .  01   01.01    0.708
+                                       ITEM_01.01.09      .  01   01.01    0.757
+                                       ITEM_01.01.10      .  01   01.01    0.818
+                                       ITEM_01.02.01      .  01   01.02    0.734
+                                       ITEM_01.02.02      .  01   01.02    0.517
+                                       ITEM_01.02.03      3  01   01.02    0.817
+                                       ITEM_01.02.04      3  01   01.02    0.857
+                                       ITEM_01.02.05      4  01   01.02    0.686
+                                       ITEM_01.02.06      4  01   01.02    0.689
+                                       ITEM_01.02.07      5  01   01.02    0.747
+                                       ITEM_01.02.08      5  01   01.02    0.751
+                                       ITEM_02.01.01      .  02   02.01    0.637
+                                       ITEM_02.01.02      .  02   02.01    0.597
+                                       ITEM_02.01.03      .  02   02.01    0.709
+                                       ITEM_02.01.04      .  02   02.01    0.760
+                                       ITEM_02.01.05      7  02   02.01    0.816
+                                       ITEM_02.01.06      6  02   02.01    0.722
+                                       ITEM_02.01.07      7  02   02.01    0.843
+                                       ITEM_02.01.08      6  02   02.01    0.742
+                                       ITEM_02.01.10      .  02   02.01    0.523
+                                       ITEM_02.01.11      8  02   02.01    0.829
+                                       ITEM_02.01.12      .  02   02.01    0.400
+                                       ITEM_02.01.13      8  02   02.01    0.814
+                                       ITEM_02.01.14      9  02   02.01    0.700
+                                       ITEM_02.01.15      9  02   02.01    0.739
+                                       ITEM_02.02.01      .  02   02.02    0.705
+                                       ITEM_02.02.02      .  02   02.02    0.809
+                                       ITEM_02.02.03     10  02   02.02    0.673
+                                       ITEM_02.02.04     10  02   02.02    0.693
+                                       ITEM_02.02.05      .  02   02.02    0.851
+                                       ITEM_02.02.06      .  02   02.02    0.766
+                                       ITEM_02.02.07     11  02   02.02    0.589
+                                       ITEM_02.02.08     11  02   02.02    0.515
+                                       ITEM_02.02.09      .  02   02.02    0.817
+                                       ITEM_02.02.10.1   12  02   02.02    0.770
+                                       ITEM_02.02.11     12  02   02.02    0.776
+                                       ITEM_02.03.01     13  02   02.03    0.839
+                                       ITEM_02.03.02      .  02   02.03    0.705
+                                       ITEM_02.03.03     13  02   02.03    0.840
+                                       ITEM_02.03.04     14  02   02.03    0.742
+                                       ITEM_02.03.05     15  02   02.03    0.666
+                                       ITEM_02.03.06     14  02   02.03    0.750
+                                       ITEM_02.03.07     15  02   02.03    0.674
+                                       ITEM_02.03.08      .  02   02.03    0.733
+                                       ITEM_02.03.10      .  02   02.03    0.788
+                                       ITEM_02.03.11      .  02   02.03    0.716
+                                       ITEM_02.03.12      .  02   02.03    0.677
+                                       ITEM_02.04.01     16  02   02.04    0.686
+                                       ITEM_02.04.02     16  02   02.04    0.692
+                                       ITEM_02.04.03      .  02   02.04    0.543
+                                       ITEM_02.04.04     17  02   02.04    0.749
+                                       ITEM_02.04.05      .  02   02.04    0.554
+                                       ITEM_02.04.06      .  02   02.04    0.843
+                                       ITEM_02.04.07     17  02   02.04    0.758
+                                       ITEM_02.04.08      .  02   02.04    0.713
+                                       ITEM_03.01.01     18  03   03.01    0.761
+                                       ITEM_03.01.02     18  03   03.01    0.775
+                                       ITEM_03.01.03     19  03   03.01    0.804
+                                       ITEM_03.01.04     19  03   03.01    0.798
+                                       ITEM_03.01.05      .  03   03.01    0.817
+                                       ITEM_03.01.06      .  03   03.01    0.532
+                                       ITEM_03.01.08     20  03   03.01    0.797
+                                       ITEM_03.01.09     20  03   03.01    0.783
+                                       ITEM_03.02.01      .  03   03.02    0.729
+                                       ITEM_03.02.03     21  03   03.02    0.630
+                                       ITEM_03.02.04      .  03   03.02    0.696
+                                       ITEM_03.02.05     21  03   03.02    0.626
+                                       ITEM_03.02.06     22  03   03.02    0.740
+                                       ITEM_03.02.06.1   22  03   03.02    0.814
+                                       ITEM_03.02.07      .  03   03.02    0.696
+                                       ITEM_03.02.08      .  03   03.02    0.796
+                                       ITEM_03.02.09      .  03   03.02    0.701
+                                       ITEM_03.02.10     23  03   03.02    0.659
+                                       ITEM_03.02.11     23  03   03.02    0.658
+                                       ITEM_03.02.11-A   23  03   03.02    0.702
+                                       ITEM_03.03.02     24  03   03.03    0.723
+                                       ITEM_03.03.03      .  03   03.03    0.702
+                                       ITEM_03.03.04     24  03   03.03    0.740
+                                       ITEM_03.03.05     25  03   03.03    0.625
+                                       ITEM_03.03.06      .  03   03.03    0.857
+                                       ITEM_03.03.07     25  03   03.03    0.612
+                                       ITEM_03.03.08     26  03   03.03    0.636
+                                       ITEM_03.03.09      .  03   03.03    0.533
+                                       ITEM_03.03.10      .  03   03.03    0.742
+                                       ITEM_03.04.01     26  03   03.04    0.647
+                                       ITEM_03.04.02      .  03   03.04    0.754
+                                       ITEM_03.04.03     27  03   03.04    0.700
+                                       ITEM_03.04.05     27  03   03.04    0.704
+                                       ITEM_03.04.06      .  03   03.04    0.609
+                                       ITEM_03.04.07      .  03   03.04    0.587
+                                       ITEM_03.04.10     28  03   03.04    0.600
+                                       ITEM_03.04.11      .  03   03.04    0.529
+                                       ITEM_03.04.12     28  03   03.04    0.626
+                                       ITEM_03.04.13      .  03   03.04    0.471
+                                       ITEM_03.04.14      .  03   03.04    0.589
+                                       ITEM_03.04.15      .  03   03.04    0.844
+                                       ITEM_03.04.16      .  03   03.04    0.540
+                                       ITEM_04.01.01     29  04   04.01    0.779
+                                       ITEM_04.01.02     29  04   04.01    0.795
+                                       ITEM_04.01.03     30  04   04.01    0.807
+                                       ITEM_04.01.04     30  04   04.01    0.829
+                                       ITEM_04.01.05      .  04   04.01    0.673
+                                       ITEM_04.01.07      .  04   04.01    0.710
+                                       ITEM_04.01.08      .  04   04.01    0.627
+                                       ITEM_04.02.01     31  04   04.02    0.796
+                                       ITEM_04.02.02      .  04   04.02    0.616
+                                       ITEM_04.02.03      .  04   04.02    0.833
+                                       ITEM_04.02.05     31  04   04.02    0.766
+                                       ITEM_04.02.08      .  04   04.02    0.643
+                                       ITEM_04.02.09      .  04   04.02    0.600
+                                       ITEM_04.02.10     32  04   04.02    0.669
+                                       ITEM_04.02.10.1   32  04   04.02    0.670
+                                       ITEM_04.02.11      .  04   04.02    0.723
+                                       ITEM_04.02.13      .  04   04.02    0.704
+                                       ITEM_04.03.01     33  04   04.03    0.543
+                                       ITEM_04.03.02     33  04   04.03    0.572
+                                       ITEM_04.03.03      .  04   04.03    0.708
+                                       ITEM_04.03.05      .  04   04.03    0.761
+                                       ITEM_04.03.06      .  04   04.03    0.662
+                                       ITEM_04.03.07      .  04   04.03    0.783
+                                       ITEM_04.03.08      .  04   04.03    0.657
+                                       ITEM_04.03.09      .  04   04.03    0.824
+                                       ITEM_04.04.01      .  04   04.04    0.534
+                                       ITEM_04.04.02     34  04   04.04    0.743
+                                       ITEM_04.04.03     34  04   04.04    0.716
+                                       ITEM_04.04.04     34  04   04.04    0.676
+                                       ITEM_04.04.05      .  04   04.04    0.579
+                                       ITEM_04.04.06     35  04   04.04    0.674
+                                       ITEM_04.04.07     35  04   04.04    0.683
+                                       ITEM_05.01.01      .  05   05.01    0.835
+                                       ITEM_05.01.02      .  05   05.01    0.686
+                                       ITEM_05.01.03      .  05   05.01    0.804
+                                       ITEM_05.01.04      .  05   05.01    0.608
+                                       ITEM_05.01.05     36  05   05.01    0.766
+                                       ITEM_05.01.07     36  05   05.01    0.798
+                                       ITEM_05.01.08      .  05   05.01    0.647
+                                       ITEM_05.01.09      .  05   05.01    0.721
+                                       ITEM_05.01.11     37  05   05.01    0.741
+                                       ITEM_05.01.20     37  05   05.01    0.743
+                                       ITEM_05.02.01      .  05   05.02    0.793
+                                       ITEM_05.02.02     38  05   05.02    0.681
+                                       ITEM_05.02.03      .  05   05.02    0.625
+                                       ITEM_05.02.04     38  05   05.02    0.670
+                                       ITEM_05.02.05     39  05   05.02    0.747
+                                       ITEM_05.02.06     39  05   05.02    0.736
+                                       ITEM_05.02.07     40  05   05.02    0.728
+                                       ITEM_05.02.08     40  05   05.02    0.704
+
+
+                                               [1]    Objective_Questions
+
+                                               01.01                    3
+                                               01.02                    3
+                                               02.01                    4
+                                               02.02                    4
+                                               02.03                    4
+                                               02.04                    3
+                                               03.01                    3
+                                               03.02                    4
+                                               03.03                    3
+                                               03.04                    3
+                                               04.01                    2
+                                               04.02                    3
+                                               04.03                    3
+                                               04.04                    2
+                                               05.01                    3
+                                               05.02                    3
+
+
+                                     [1]              [2]  [3]  [4]    force_status
+
+                                     ITEM_01.01.01      .  01   01.01  force
+                                     ITEM_01.01.02      1  01   01.01
+                                     ITEM_01.01.03      1  01   01.01
+                                     ITEM_01.01.04      1  01   01.01
+                                     ITEM_01.01.06      2  01   01.01
+                                     ITEM_01.01.06.1    2  01   01.01
+                                     ITEM_01.01.07      .  01   01.01
+                                     ITEM_01.01.08      .  01   01.01
+                                     ITEM_01.01.09      .  01   01.01
+                                     ITEM_01.01.10      .  01   01.01
+                                     ITEM_01.02.01      .  01   01.02
+                                     ITEM_01.02.02      .  01   01.02
+                                     ITEM_01.02.03      3  01   01.02
+                                     ITEM_01.02.04      3  01   01.02
+                                     ITEM_01.02.05      4  01   01.02
+                                     ITEM_01.02.06      4  01   01.02
+                                     ITEM_01.02.07      5  01   01.02
+                                     ITEM_01.02.08      5  01   01.02
+                                     ITEM_02.01.01      .  02   02.01
+                                     ITEM_02.01.02      .  02   02.01
+                                     ITEM_02.01.03      .  02   02.01
+                                     ITEM_02.01.04      .  02   02.01
+                                     ITEM_02.01.05      7  02   02.01
+                                     ITEM_02.01.06      6  02   02.01
+                                     ITEM_02.01.07      7  02   02.01
+                                     ITEM_02.01.08      6  02   02.01
+                                     ITEM_02.01.10      .  02   02.01
+                                     ITEM_02.01.11      8  02   02.01
+                                     ITEM_02.01.12      .  02   02.01
+                                     ITEM_02.01.13      8  02   02.01
+                                     ITEM_02.01.14      9  02   02.01
+                                     ITEM_02.01.15      9  02   02.01
+                                     ITEM_02.02.01      .  02   02.02
+                                     ITEM_02.02.02      .  02   02.02  force
+                                     ITEM_02.02.03     10  02   02.02
+                                     ITEM_02.02.04     10  02   02.02
+                                     ITEM_02.02.05      .  02   02.02
+                                     ITEM_02.02.06      .  02   02.02
+                                     ITEM_02.02.07     11  02   02.02  force
+                                     ITEM_02.02.08     11  02   02.02
+                                     ITEM_02.02.09      .  02   02.02
+                                     ITEM_02.02.10.1   12  02   02.02
+                                     ITEM_02.02.11     12  02   02.02
+                                     ITEM_02.03.01     13  02   02.03
+                                     ITEM_02.03.02      .  02   02.03
+                                     ITEM_02.03.03     13  02   02.03
+                                     ITEM_02.03.04     14  02   02.03
+                                     ITEM_02.03.05     15  02   02.03
+                                     ITEM_02.03.06     14  02   02.03
+                                     ITEM_02.03.07     15  02   02.03
+                                     ITEM_02.03.08      .  02   02.03
+                                     ITEM_02.03.10      .  02   02.03
+                                     ITEM_02.03.11      .  02   02.03
+                                     ITEM_02.03.12      .  02   02.03
+                                     ITEM_02.04.01     16  02   02.04
+                                     ITEM_02.04.02     16  02   02.04
+                                     ITEM_02.04.03      .  02   02.04
+                                     ITEM_02.04.04     17  02   02.04
+                                     ITEM_02.04.05      .  02   02.04
+                                     ITEM_02.04.06      .  02   02.04
+                                     ITEM_02.04.07     17  02   02.04
+                                     ITEM_02.04.08      .  02   02.04
+                                     ITEM_03.01.01     18  03   03.01
+                                     ITEM_03.01.02     18  03   03.01  force
+                                     ITEM_03.01.03     19  03   03.01
+                                     ITEM_03.01.04     19  03   03.01
+                                     ITEM_03.01.05      .  03   03.01
+                                     ITEM_03.01.06      .  03   03.01
+                                     ITEM_03.01.08     20  03   03.01
+                                     ITEM_03.01.09     20  03   03.01
+                                     ITEM_03.02.01      .  03   03.02
+                                     ITEM_03.02.03     21  03   03.02
+                                     ITEM_03.02.04      .  03   03.02
+                                     ITEM_03.02.05     21  03   03.02
+                                     ITEM_03.02.06     22  03   03.02
+                                     ITEM_03.02.06.1   22  03   03.02
+                                     ITEM_03.02.07      .  03   03.02
+                                     ITEM_03.02.08      .  03   03.02
+                                     ITEM_03.02.09      .  03   03.02
+                                     ITEM_03.02.10     23  03   03.02
+                                     ITEM_03.02.11     23  03   03.02
+                                     ITEM_03.02.11-A   23  03   03.02
+                                     ITEM_03.03.02     24  03   03.03
+                                     ITEM_03.03.03      .  03   03.03
+                                     ITEM_03.03.04     24  03   03.03
+                                     ITEM_03.03.05     25  03   03.03
+                                     ITEM_03.03.06      .  03   03.03
+                                     ITEM_03.03.07     25  03   03.03
+                                     ITEM_03.03.08     26  03   03.03
+                                     ITEM_03.03.09      .  03   03.03
+                                     ITEM_03.03.10      .  03   03.03  force
+                                     ITEM_03.04.01     26  03   03.04
+                                     ITEM_03.04.02      .  03   03.04
+                                     ITEM_03.04.03     27  03   03.04
+                                     ITEM_03.04.05     27  03   03.04
+                                     ITEM_03.04.06      .  03   03.04
+                                     ITEM_03.04.07      .  03   03.04
+                                     ITEM_03.04.10     28  03   03.04
+                                     ITEM_03.04.11      .  03   03.04
+                                     ITEM_03.04.12     28  03   03.04
+                                     ITEM_03.04.13      .  03   03.04
+                                     ITEM_03.04.14      .  03   03.04
+                                     ITEM_03.04.15      .  03   03.04
+                                     ITEM_03.04.16      .  03   03.04
+                                     ITEM_04.01.01     29  04   04.01
+                                     ITEM_04.01.02     29  04   04.01
+                                     ITEM_04.01.03     30  04   04.01
+                                     ITEM_04.01.04     30  04   04.01
+                                     ITEM_04.01.05      .  04   04.01
+                                     ITEM_04.01.07      .  04   04.01  force
+                                     ITEM_04.01.08      .  04   04.01
+                                     ITEM_04.02.01     31  04   04.02
+                                     ITEM_04.02.02      .  04   04.02
+                                     ITEM_04.02.03      .  04   04.02
+                                     ITEM_04.02.05     31  04   04.02
+                                     ITEM_04.02.08      .  04   04.02
+                                     ITEM_04.02.09      .  04   04.02
+                                     ITEM_04.02.10     32  04   04.02  force
+                                     ITEM_04.02.10.1   32  04   04.02
+                                     ITEM_04.02.11      .  04   04.02
+                                     ITEM_04.02.13      .  04   04.02
+                                     ITEM_04.03.01     33  04   04.03
+                                     ITEM_04.03.02     33  04   04.03
+                                     ITEM_04.03.03      .  04   04.03
+                                     ITEM_04.03.05      .  04   04.03
+                                     ITEM_04.03.06      .  04   04.03
+                                     ITEM_04.03.07      .  04   04.03
+                                     ITEM_04.03.08      .  04   04.03
+                                     ITEM_04.03.09      .  04   04.03
+                                     ITEM_04.04.01      .  04   04.04
+                                     ITEM_04.04.02     34  04   04.04
+                                     ITEM_04.04.03     34  04   04.04
+                                     ITEM_04.04.04     34  04   04.04
+                                     ITEM_04.04.05      .  04   04.04
+                                     ITEM_04.04.06     35  04   04.04
+                                     ITEM_04.04.07     35  04   04.04
+                                     ITEM_05.01.01      .  05   05.01
+                                     ITEM_05.01.02      .  05   05.01
+                                     ITEM_05.01.03      .  05   05.01
+                                     ITEM_05.01.04      .  05   05.01
+                                     ITEM_05.01.05     36  05   05.01
+                                     ITEM_05.01.07     36  05   05.01
+                                     ITEM_05.01.08      .  05   05.01
+                                     ITEM_05.01.09      .  05   05.01
+                                     ITEM_05.01.11     37  05   05.01
+                                     ITEM_05.01.20     37  05   05.01
+                                     ITEM_05.02.01      .  05   05.02
+                                     ITEM_05.02.02     38  05   05.02
+                                     ITEM_05.02.03      .  05   05.02
+                                     ITEM_05.02.04     38  05   05.02
+                                     ITEM_05.02.05     39  05   05.02
+                                     ITEM_05.02.06     39  05   05.02
+                                     ITEM_05.02.07     40  05   05.02  force
+                                     ITEM_05.02.08     40  05   05.02
+
+
+Var SelQns[ITEM_01.01.01,.,01,01.01,Practice] BINARY
+Fix SelQns[ITEM_01.01.01,.,01,01.01,Live] = 1
+Var SelQns[ITEM_01.01.02,1,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.02,1,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.03,1,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.03,1,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.04,1,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.04,1,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.06,2,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.06,2,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.06.1,2,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.07,.,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.07,.,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.08,.,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.08,.,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.09,.,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.09,.,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.01.10,.,01,01.01,Practice] BINARY
+Var SelQns[ITEM_01.01.10,.,01,01.01,Live] BINARY
+Var SelQns[ITEM_01.02.01,.,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.01,.,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.02,.,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.02,.,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.03,3,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.03,3,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.04,3,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.04,3,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.05,4,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.05,4,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.06,4,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.06,4,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.07,5,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.07,5,01,01.02,Live] BINARY
+Var SelQns[ITEM_01.02.08,5,01,01.02,Practice] BINARY
+Var SelQns[ITEM_01.02.08,5,01,01.02,Live] BINARY
+Var SelQns[ITEM_02.01.01,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.01,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.02,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.02,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.03,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.03,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.04,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.04,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.05,7,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.05,7,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.06,6,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.06,6,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.07,7,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.07,7,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.08,6,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.08,6,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.10,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.10,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.11,8,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.11,8,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.12,.,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.12,.,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.13,8,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.13,8,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.14,9,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.14,9,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.01.15,9,02,02.01,Practice] BINARY
+Var SelQns[ITEM_02.01.15,9,02,02.01,Live] BINARY
+Var SelQns[ITEM_02.02.01,.,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.01,.,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.02,.,02,02.02,Practice] BINARY
+Fix SelQns[ITEM_02.02.02,.,02,02.02,Live] = 1
+Var SelQns[ITEM_02.02.03,10,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.03,10,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.04,10,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.04,10,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.05,.,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.05,.,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.06,.,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.06,.,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.07,11,02,02.02,Practice] BINARY
+Fix SelQns[ITEM_02.02.07,11,02,02.02,Live] = 1
+Var SelQns[ITEM_02.02.08,11,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.08,11,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.09,.,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.09,.,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.11,12,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.11,12,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] BINARY
+Var SelQns[ITEM_02.02.10.1,12,02,02.02,Live] BINARY
+Var SelQns[ITEM_02.03.01,13,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.01,13,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.02,.,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.02,.,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.03,13,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.03,13,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.04,14,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.04,14,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.05,15,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.05,15,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.06,14,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.06,14,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.07,15,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.07,15,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.08,.,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.08,.,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.10,.,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.10,.,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.11,.,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.11,.,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.03.12,.,02,02.03,Practice] BINARY
+Var SelQns[ITEM_02.03.12,.,02,02.03,Live] BINARY
+Var SelQns[ITEM_02.04.01,16,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.01,16,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.02,16,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.02,16,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.03,.,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.03,.,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.04,17,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.04,17,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.05,.,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.05,.,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.06,.,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.06,.,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.07,17,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.07,17,02,02.04,Live] BINARY
+Var SelQns[ITEM_02.04.08,.,02,02.04,Practice] BINARY
+Var SelQns[ITEM_02.04.08,.,02,02.04,Live] BINARY
+Var SelQns[ITEM_03.01.01,18,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.01,18,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.02,18,03,03.01,Practice] BINARY
+Fix SelQns[ITEM_03.01.02,18,03,03.01,Live] = 1
+Var SelQns[ITEM_03.01.03,19,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.03,19,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.04,19,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.04,19,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.05,.,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.05,.,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.06,.,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.06,.,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.08,20,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.08,20,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.01.09,20,03,03.01,Practice] BINARY
+Var SelQns[ITEM_03.01.09,20,03,03.01,Live] BINARY
+Var SelQns[ITEM_03.02.01,.,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.01,.,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.03,21,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.03,21,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.04,.,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.04,.,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.05,21,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.05,21,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.06,22,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.06,22,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.06.1,22,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.07,.,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.07,.,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.08,.,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.08,.,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.09,.,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.09,.,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.10,23,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.10,23,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.11,23,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.11,23,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] BINARY
+Var SelQns[ITEM_03.02.11-A,23,03,03.02,Live] BINARY
+Var SelQns[ITEM_03.03.02,24,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.02,24,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.03,.,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.03,.,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.04,24,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.04,24,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.05,25,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.05,25,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.06,.,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.06,.,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.07,25,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.07,25,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.08,26,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.08,26,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.09,.,03,03.03,Practice] BINARY
+Var SelQns[ITEM_03.03.09,.,03,03.03,Live] BINARY
+Var SelQns[ITEM_03.03.10,.,03,03.03,Practice] BINARY
+Fix SelQns[ITEM_03.03.10,.,03,03.03,Live] = 1
+Var SelQns[ITEM_03.04.01,26,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.01,26,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.02,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.02,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.03,27,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.03,27,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.05,27,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.05,27,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.06,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.06,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.07,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.07,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.10,28,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.10,28,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.11,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.11,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.12,28,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.12,28,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.13,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.13,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.14,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.14,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.15,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.15,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_03.04.16,.,03,03.04,Practice] BINARY
+Var SelQns[ITEM_03.04.16,.,03,03.04,Live] BINARY
+Var SelQns[ITEM_04.01.01,29,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.01,29,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.01.02,29,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.02,29,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.01.03,30,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.03,30,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.01.04,30,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.04,30,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.01.05,.,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.05,.,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.01.07,.,04,04.01,Practice] BINARY
+Fix SelQns[ITEM_04.01.07,.,04,04.01,Live] = 1
+Var SelQns[ITEM_04.01.08,.,04,04.01,Practice] BINARY
+Var SelQns[ITEM_04.01.08,.,04,04.01,Live] BINARY
+Var SelQns[ITEM_04.02.01,31,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.01,31,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.13,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.13,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.02,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.02,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.03,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.03,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.05,31,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.05,31,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.08,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.08,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.09,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.09,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.10,32,04,04.02,Practice] BINARY
+Fix SelQns[ITEM_04.02.10,32,04,04.02,Live] = 1
+Var SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.10.1,32,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.02.11,.,04,04.02,Practice] BINARY
+Var SelQns[ITEM_04.02.11,.,04,04.02,Live] BINARY
+Var SelQns[ITEM_04.03.01,33,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.01,33,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.02,33,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.02,33,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.03,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.03,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.05,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.05,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.06,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.06,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.07,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.07,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.08,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.08,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.03.09,.,04,04.03,Practice] BINARY
+Var SelQns[ITEM_04.03.09,.,04,04.03,Live] BINARY
+Var SelQns[ITEM_04.04.01,.,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.01,.,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.02,34,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.02,34,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.03,34,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.03,34,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.04,34,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.04,34,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.05,.,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.05,.,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.06,35,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.06,35,04,04.04,Live] BINARY
+Var SelQns[ITEM_04.04.07,35,04,04.04,Practice] BINARY
+Var SelQns[ITEM_04.04.07,35,04,04.04,Live] BINARY
+Var SelQns[ITEM_05.01.01,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.01,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.02,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.02,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.03,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.03,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.04,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.04,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.05,36,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.05,36,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.07,36,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.07,36,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.08,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.08,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.09,.,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.09,.,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.11,37,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.11,37,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.01.20,37,05,05.01,Practice] BINARY
+Var SelQns[ITEM_05.01.20,37,05,05.01,Live] BINARY
+Var SelQns[ITEM_05.02.01,.,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.01,.,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.02,38,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.02,38,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.03,.,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.03,.,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.04,38,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.04,38,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.05,39,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.05,39,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.06,39,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.06,39,05,05.02,Live] BINARY
+Var SelQns[ITEM_05.02.07,40,05,05.02,Practice] BINARY
+Fix SelQns[ITEM_05.02.07,40,05,05.02,Live] = 1
+Var SelQns[ITEM_05.02.08,40,05,05.02,Practice] BINARY
+Var SelQns[ITEM_05.02.08,40,05,05.02,Live] BINARY
+Var surplus >= 0
+Var difference >= 0
+Var w[ITEM_01.01.01,.,01,01.01] BINARY
+Var w[ITEM_01.01.02,1,01,01.01] BINARY
+Var w[ITEM_01.01.03,1,01,01.01] BINARY
+Var w[ITEM_01.01.04,1,01,01.01] BINARY
+Var w[ITEM_01.01.06,2,01,01.01] BINARY
+Var w[ITEM_01.01.06.1,2,01,01.01] BINARY
+Var w[ITEM_01.01.07,.,01,01.01] BINARY
+Var w[ITEM_01.01.08,.,01,01.01] BINARY
+Var w[ITEM_01.01.09,.,01,01.01] BINARY
+Var w[ITEM_01.01.10,.,01,01.01] BINARY
+Var w[ITEM_01.02.01,.,01,01.02] BINARY
+Var w[ITEM_01.02.02,.,01,01.02] BINARY
+Var w[ITEM_01.02.03,3,01,01.02] BINARY
+Var w[ITEM_01.02.04,3,01,01.02] BINARY
+Var w[ITEM_01.02.05,4,01,01.02] BINARY
+Var w[ITEM_01.02.06,4,01,01.02] BINARY
+Var w[ITEM_01.02.07,5,01,01.02] BINARY
+Var w[ITEM_01.02.08,5,01,01.02] BINARY
+Var w[ITEM_02.01.01,.,02,02.01] BINARY
+Var w[ITEM_02.01.02,.,02,02.01] BINARY
+Var w[ITEM_02.01.03,.,02,02.01] BINARY
+Var w[ITEM_02.01.04,.,02,02.01] BINARY
+Var w[ITEM_02.01.05,7,02,02.01] BINARY
+Var w[ITEM_02.01.06,6,02,02.01] BINARY
+Var w[ITEM_02.01.07,7,02,02.01] BINARY
+Var w[ITEM_02.01.08,6,02,02.01] BINARY
+Var w[ITEM_02.01.10,.,02,02.01] BINARY
+Var w[ITEM_02.01.11,8,02,02.01] BINARY
+Var w[ITEM_02.01.12,.,02,02.01] BINARY
+Var w[ITEM_02.01.13,8,02,02.01] BINARY
+Var w[ITEM_02.01.14,9,02,02.01] BINARY
+Var w[ITEM_02.01.15,9,02,02.01] BINARY
+Var w[ITEM_02.02.01,.,02,02.02] BINARY
+Var w[ITEM_02.02.02,.,02,02.02] BINARY
+Var w[ITEM_02.02.03,10,02,02.02] BINARY
+Var w[ITEM_02.02.04,10,02,02.02] BINARY
+Var w[ITEM_02.02.05,.,02,02.02] BINARY
+Var w[ITEM_02.02.06,.,02,02.02] BINARY
+Var w[ITEM_02.02.07,11,02,02.02] BINARY
+Var w[ITEM_02.02.08,11,02,02.02] BINARY
+Var w[ITEM_02.02.09,.,02,02.02] BINARY
+Var w[ITEM_02.02.11,12,02,02.02] BINARY
+Var w[ITEM_02.02.10.1,12,02,02.02] BINARY
+Var w[ITEM_02.03.01,13,02,02.03] BINARY
+Var w[ITEM_02.03.02,.,02,02.03] BINARY
+Var w[ITEM_02.03.03,13,02,02.03] BINARY
+Var w[ITEM_02.03.04,14,02,02.03] BINARY
+Var w[ITEM_02.03.05,15,02,02.03] BINARY
+Var w[ITEM_02.03.06,14,02,02.03] BINARY
+Var w[ITEM_02.03.07,15,02,02.03] BINARY
+Var w[ITEM_02.03.08,.,02,02.03] BINARY
+Var w[ITEM_02.03.10,.,02,02.03] BINARY
+Var w[ITEM_02.03.11,.,02,02.03] BINARY
+Var w[ITEM_02.03.12,.,02,02.03] BINARY
+Var w[ITEM_02.04.01,16,02,02.04] BINARY
+Var w[ITEM_02.04.02,16,02,02.04] BINARY
+Var w[ITEM_02.04.03,.,02,02.04] BINARY
+Var w[ITEM_02.04.04,17,02,02.04] BINARY
+Var w[ITEM_02.04.05,.,02,02.04] BINARY
+Var w[ITEM_02.04.06,.,02,02.04] BINARY
+Var w[ITEM_02.04.07,17,02,02.04] BINARY
+Var w[ITEM_02.04.08,.,02,02.04] BINARY
+Var w[ITEM_03.01.01,18,03,03.01] BINARY
+Var w[ITEM_03.01.02,18,03,03.01] BINARY
+Var w[ITEM_03.01.03,19,03,03.01] BINARY
+Var w[ITEM_03.01.04,19,03,03.01] BINARY
+Var w[ITEM_03.01.05,.,03,03.01] BINARY
+Var w[ITEM_03.01.06,.,03,03.01] BINARY
+Var w[ITEM_03.01.08,20,03,03.01] BINARY
+Var w[ITEM_03.01.09,20,03,03.01] BINARY
+Var w[ITEM_03.02.01,.,03,03.02] BINARY
+Var w[ITEM_03.02.03,21,03,03.02] BINARY
+Var w[ITEM_03.02.04,.,03,03.02] BINARY
+Var w[ITEM_03.02.05,21,03,03.02] BINARY
+Var w[ITEM_03.02.06,22,03,03.02] BINARY
+Var w[ITEM_03.02.06.1,22,03,03.02] BINARY
+Var w[ITEM_03.02.07,.,03,03.02] BINARY
+Var w[ITEM_03.02.08,.,03,03.02] BINARY
+Var w[ITEM_03.02.09,.,03,03.02] BINARY
+Var w[ITEM_03.02.10,23,03,03.02] BINARY
+Var w[ITEM_03.02.11,23,03,03.02] BINARY
+Var w[ITEM_03.02.11-A,23,03,03.02] BINARY
+Var w[ITEM_03.03.02,24,03,03.03] BINARY
+Var w[ITEM_03.03.03,.,03,03.03] BINARY
+Var w[ITEM_03.03.04,24,03,03.03] BINARY
+Var w[ITEM_03.03.05,25,03,03.03] BINARY
+Var w[ITEM_03.03.06,.,03,03.03] BINARY
+Var w[ITEM_03.03.07,25,03,03.03] BINARY
+Var w[ITEM_03.03.08,26,03,03.03] BINARY
+Var w[ITEM_03.03.09,.,03,03.03] BINARY
+Var w[ITEM_03.03.10,.,03,03.03] BINARY
+Var w[ITEM_03.04.01,26,03,03.04] BINARY
+Var w[ITEM_03.04.02,.,03,03.04] BINARY
+Var w[ITEM_03.04.03,27,03,03.04] BINARY
+Var w[ITEM_03.04.05,27,03,03.04] BINARY
+Var w[ITEM_03.04.06,.,03,03.04] BINARY
+Var w[ITEM_03.04.07,.,03,03.04] BINARY
+Var w[ITEM_03.04.10,28,03,03.04] BINARY
+Var w[ITEM_03.04.11,.,03,03.04] BINARY
+Var w[ITEM_03.04.12,28,03,03.04] BINARY
+Var w[ITEM_03.04.13,.,03,03.04] BINARY
+Var w[ITEM_03.04.14,.,03,03.04] BINARY
+Var w[ITEM_03.04.15,.,03,03.04] BINARY
+Var w[ITEM_03.04.16,.,03,03.04] BINARY
+Var w[ITEM_04.01.01,29,04,04.01] BINARY
+Var w[ITEM_04.01.02,29,04,04.01] BINARY
+Var w[ITEM_04.01.03,30,04,04.01] BINARY
+Var w[ITEM_04.01.04,30,04,04.01] BINARY
+Var w[ITEM_04.01.05,.,04,04.01] BINARY
+Var w[ITEM_04.01.07,.,04,04.01] BINARY
+Var w[ITEM_04.01.08,.,04,04.01] BINARY
+Var w[ITEM_04.02.01,31,04,04.02] BINARY
+Var w[ITEM_04.02.13,.,04,04.02] BINARY
+Var w[ITEM_04.02.02,.,04,04.02] BINARY
+Var w[ITEM_04.02.03,.,04,04.02] BINARY
+Var w[ITEM_04.02.05,31,04,04.02] BINARY
+Var w[ITEM_04.02.08,.,04,04.02] BINARY
+Var w[ITEM_04.02.09,.,04,04.02] BINARY
+Var w[ITEM_04.02.10,32,04,04.02] BINARY
+Var w[ITEM_04.02.10.1,32,04,04.02] BINARY
+Var w[ITEM_04.02.11,.,04,04.02] BINARY
+Var w[ITEM_04.03.01,33,04,04.03] BINARY
+Var w[ITEM_04.03.02,33,04,04.03] BINARY
+Var w[ITEM_04.03.03,.,04,04.03] BINARY
+Var w[ITEM_04.03.05,.,04,04.03] BINARY
+Var w[ITEM_04.03.06,.,04,04.03] BINARY
+Var w[ITEM_04.03.07,.,04,04.03] BINARY
+Var w[ITEM_04.03.08,.,04,04.03] BINARY
+Var w[ITEM_04.03.09,.,04,04.03] BINARY
+Var w[ITEM_04.04.01,.,04,04.04] BINARY
+Var w[ITEM_04.04.02,34,04,04.04] BINARY
+Var w[ITEM_04.04.03,34,04,04.04] BINARY
+Var w[ITEM_04.04.04,34,04,04.04] BINARY
+Var w[ITEM_04.04.05,.,04,04.04] BINARY
+Var w[ITEM_04.04.06,35,04,04.04] BINARY
+Var w[ITEM_04.04.07,35,04,04.04] BINARY
+Var w[ITEM_05.01.01,.,05,05.01] BINARY
+Var w[ITEM_05.01.02,.,05,05.01] BINARY
+Var w[ITEM_05.01.03,.,05,05.01] BINARY
+Var w[ITEM_05.01.04,.,05,05.01] BINARY
+Var w[ITEM_05.01.05,36,05,05.01] BINARY
+Var w[ITEM_05.01.07,36,05,05.01] BINARY
+Var w[ITEM_05.01.08,.,05,05.01] BINARY
+Var w[ITEM_05.01.09,.,05,05.01] BINARY
+Var w[ITEM_05.01.11,37,05,05.01] BINARY
+Var w[ITEM_05.01.20,37,05,05.01] BINARY
+Var w[ITEM_05.02.01,.,05,05.02] BINARY
+Var w[ITEM_05.02.02,38,05,05.02] BINARY
+Var w[ITEM_05.02.03,.,05,05.02] BINARY
+Var w[ITEM_05.02.04,38,05,05.02] BINARY
+Var w[ITEM_05.02.05,39,05,05.02] BINARY
+Var w[ITEM_05.02.06,39,05,05.02] BINARY
+Var w[ITEM_05.02.07,40,05,05.02] BINARY
+Var w[ITEM_05.02.08,40,05,05.02] BINARY
+Constraint TotQns1: SelQns[ITEM_01.01.01,.,01,01.01,Live] + SelQns[ITEM_01.01.02,1,01,01.01,Live] + SelQns[ITEM_01.01.03,1,01,01.01,Live] + SelQns[ITEM_01.01.04,1,01,01.01,Live] + SelQns[ITEM_01.01.06,2,01,01.01,Live] + SelQns[ITEM_01.01.06.1,2,01,01.01,Live] + SelQns[ITEM_01.01.07,.,01,01.01,Live] + SelQns[ITEM_01.01.08,.,01,01.01,Live] + SelQns[ITEM_01.01.09,.,01,01.01,Live] + SelQns[ITEM_01.01.10,.,01,01.01,Live] + SelQns[ITEM_01.02.01,.,01,01.02,Live] + SelQns[ITEM_01.02.02,.,01,01.02,Live] + SelQns[ITEM_01.02.03,3,01,01.02,Live] + SelQns[ITEM_01.02.04,3,01,01.02,Live] + SelQns[ITEM_01.02.05,4,01,01.02,Live] + SelQns[ITEM_01.02.06,4,01,01.02,Live] + SelQns[ITEM_01.02.07,5,01,01.02,Live] + SelQns[ITEM_01.02.08,5,01,01.02,Live] + SelQns[ITEM_02.01.01,.,02,02.01,Live] + SelQns[ITEM_02.01.02,.,02,02.01,Live] + SelQns[ITEM_02.01.03,.,02,02.01,Live] + SelQns[ITEM_02.01.04,.,02,02.01,Live] + SelQns[ITEM_02.01.05,7,02,02.01,Live] + SelQns[ITEM_02.01.06,6,02,02.01,Live] + SelQns[ITEM_02.01.07,7,02,02.01,Live] + SelQns[ITEM_02.01.08,6,02,02.01,Live] + SelQns[ITEM_02.01.10,.,02,02.01,Live] + SelQns[ITEM_02.01.11,8,02,02.01,Live] + SelQns[ITEM_02.01.12,.,02,02.01,Live] + SelQns[ITEM_02.01.13,8,02,02.01,Live] + SelQns[ITEM_02.01.14,9,02,02.01,Live] + SelQns[ITEM_02.01.15,9,02,02.01,Live] + SelQns[ITEM_02.02.01,.,02,02.02,Live] + SelQns[ITEM_02.02.02,.,02,02.02,Live] + SelQns[ITEM_02.02.03,10,02,02.02,Live] + SelQns[ITEM_02.02.04,10,02,02.02,Live] + SelQns[ITEM_02.02.05,.,02,02.02,Live] + SelQns[ITEM_02.02.06,.,02,02.02,Live] + SelQns[ITEM_02.02.07,11,02,02.02,Live] + SelQns[ITEM_02.02.08,11,02,02.02,Live] + SelQns[ITEM_02.02.09,.,02,02.02,Live] + SelQns[ITEM_02.02.11,12,02,02.02,Live] + SelQns[ITEM_02.02.10.1,12,02,02.02,Live] + SelQns[ITEM_02.03.01,13,02,02.03,Live] + SelQns[ITEM_02.03.02,.,02,02.03,Live] + SelQns[ITEM_02.03.03,13,02,02.03,Live] + SelQns[ITEM_02.03.04,14,02,02.03,Live] + SelQns[ITEM_02.03.05,15,02,02.03,Live] + SelQns[ITEM_02.03.06,14,02,02.03,Live] + SelQns[ITEM_02.03.07,15,02,02.03,Live] + SelQns[ITEM_02.03.08,.,02,02.03,Live] + SelQns[ITEM_02.03.10,.,02,02.03,Live] + SelQns[ITEM_02.03.11,.,02,02.03,Live] + SelQns[ITEM_02.03.12,.,02,02.03,Live] + SelQns[ITEM_02.04.01,16,02,02.04,Live] + SelQns[ITEM_02.04.02,16,02,02.04,Live] + SelQns[ITEM_02.04.03,.,02,02.04,Live] + SelQns[ITEM_02.04.04,17,02,02.04,Live] + SelQns[ITEM_02.04.05,.,02,02.04,Live] + SelQns[ITEM_02.04.06,.,02,02.04,Live] + SelQns[ITEM_02.04.07,17,02,02.04,Live] + SelQns[ITEM_02.04.08,.,02,02.04,Live] + SelQns[ITEM_03.01.01,18,03,03.01,Live] + SelQns[ITEM_03.01.02,18,03,03.01,Live] + SelQns[ITEM_03.01.03,19,03,03.01,Live] + SelQns[ITEM_03.01.04,19,03,03.01,Live] + SelQns[ITEM_03.01.05,.,03,03.01,Live] + SelQns[ITEM_03.01.06,.,03,03.01,Live] + SelQns[ITEM_03.01.08,20,03,03.01,Live] + SelQns[ITEM_03.01.09,20,03,03.01,Live] + SelQns[ITEM_03.02.01,.,03,03.02,Live] + SelQns[ITEM_03.02.03,21,03,03.02,Live] + SelQns[ITEM_03.02.04,.,03,03.02,Live] + SelQns[ITEM_03.02.05,21,03,03.02,Live] + SelQns[ITEM_03.02.06,22,03,03.02,Live] + SelQns[ITEM_03.02.06.1,22,03,03.02,Live] + SelQns[ITEM_03.02.07,.,03,03.02,Live] + SelQns[ITEM_03.02.08,.,03,03.02,Live] + SelQns[ITEM_03.02.09,.,03,03.02,Live] + SelQns[ITEM_03.02.10,23,03,03.02,Live] + SelQns[ITEM_03.02.11,23,03,03.02,Live] + SelQns[ITEM_03.02.11-A,23,03,03.02,Live] + SelQns[ITEM_03.03.02,24,03,03.03,Live] + SelQns[ITEM_03.03.03,.,03,03.03,Live] + SelQns[ITEM_03.03.04,24,03,03.03,Live] + SelQns[ITEM_03.03.05,25,03,03.03,Live] + SelQns[ITEM_03.03.06,.,03,03.03,Live] + SelQns[ITEM_03.03.07,25,03,03.03,Live] + SelQns[ITEM_03.03.08,26,03,03.03,Live] + SelQns[ITEM_03.03.09,.,03,03.03,Live] + SelQns[ITEM_03.03.10,.,03,03.03,Live] + SelQns[ITEM_03.04.01,26,03,03.04,Live] + SelQns[ITEM_03.04.02,.,03,03.04,Live] + SelQns[ITEM_03.04.03,27,03,03.04,Live] + SelQns[ITEM_03.04.05,27,03,03.04,Live] + SelQns[ITEM_03.04.06,.,03,03.04,Live] + SelQns[ITEM_03.04.07,.,03,03.04,Live] + SelQns[ITEM_03.04.10,28,03,03.04,Live] + SelQns[ITEM_03.04.11,.,03,03.04,Live] + SelQns[ITEM_03.04.12,28,03,03.04,Live] + SelQns[ITEM_03.04.13,.,03,03.04,Live] + SelQns[ITEM_03.04.14,.,03,03.04,Live] + SelQns[ITEM_03.04.15,.,03,03.04,Live] + SelQns[ITEM_03.04.16,.,03,03.04,Live] + SelQns[ITEM_04.01.01,29,04,04.01,Live] + SelQns[ITEM_04.01.02,29,04,04.01,Live] + SelQns[ITEM_04.01.03,30,04,04.01,Live] + SelQns[ITEM_04.01.04,30,04,04.01,Live] + SelQns[ITEM_04.01.05,.,04,04.01,Live] + SelQns[ITEM_04.01.07,.,04,04.01,Live] + SelQns[ITEM_04.01.08,.,04,04.01,Live] + SelQns[ITEM_04.02.01,31,04,04.02,Live] + SelQns[ITEM_04.02.13,.,04,04.02,Live] + SelQns[ITEM_04.02.02,.,04,04.02,Live] + SelQns[ITEM_04.02.03,.,04,04.02,Live] + SelQns[ITEM_04.02.05,31,04,04.02,Live] + SelQns[ITEM_04.02.08,.,04,04.02,Live] + SelQns[ITEM_04.02.09,.,04,04.02,Live] + SelQns[ITEM_04.02.10,32,04,04.02,Live] + SelQns[ITEM_04.02.10.1,32,04,04.02,Live] + SelQns[ITEM_04.02.11,.,04,04.02,Live] + SelQns[ITEM_04.03.01,33,04,04.03,Live] + SelQns[ITEM_04.03.02,33,04,04.03,Live] + SelQns[ITEM_04.03.03,.,04,04.03,Live] + SelQns[ITEM_04.03.05,.,04,04.03,Live] + SelQns[ITEM_04.03.06,.,04,04.03,Live] + SelQns[ITEM_04.03.07,.,04,04.03,Live] + SelQns[ITEM_04.03.08,.,04,04.03,Live] + SelQns[ITEM_04.03.09,.,04,04.03,Live] + SelQns[ITEM_04.04.01,.,04,04.04,Live] + SelQns[ITEM_04.04.02,34,04,04.04,Live] + SelQns[ITEM_04.04.03,34,04,04.04,Live] + SelQns[ITEM_04.04.04,34,04,04.04,Live] + SelQns[ITEM_04.04.05,.,04,04.04,Live] + SelQns[ITEM_04.04.06,35,04,04.04,Live] + SelQns[ITEM_04.04.07,35,04,04.04,Live] + SelQns[ITEM_05.01.01,.,05,05.01,Live] + SelQns[ITEM_05.01.02,.,05,05.01,Live] + SelQns[ITEM_05.01.03,.,05,05.01,Live] + SelQns[ITEM_05.01.04,.,05,05.01,Live] + SelQns[ITEM_05.01.05,36,05,05.01,Live] + SelQns[ITEM_05.01.07,36,05,05.01,Live] + SelQns[ITEM_05.01.08,.,05,05.01,Live] + SelQns[ITEM_05.01.09,.,05,05.01,Live] + SelQns[ITEM_05.01.11,37,05,05.01,Live] + SelQns[ITEM_05.01.20,37,05,05.01,Live] + SelQns[ITEM_05.02.01,.,05,05.02,Live] + SelQns[ITEM_05.02.02,38,05,05.02,Live] + SelQns[ITEM_05.02.03,.,05,05.02,Live] + SelQns[ITEM_05.02.04,38,05,05.02,Live] + SelQns[ITEM_05.02.05,39,05,05.02,Live] + SelQns[ITEM_05.02.06,39,05,05.02,Live] + SelQns[ITEM_05.02.07,40,05,05.02,Live] + SelQns[ITEM_05.02.08,40,05,05.02,Live] = 50
+Constraint TotQns2: SelQns[ITEM_01.01.01,.,01,01.01,Practice] + SelQns[ITEM_01.01.02,1,01,01.01,Practice] + SelQns[ITEM_01.01.03,1,01,01.01,Practice] + SelQns[ITEM_01.01.04,1,01,01.01,Practice] + SelQns[ITEM_01.01.06,2,01,01.01,Practice] + SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] + SelQns[ITEM_01.01.07,.,01,01.01,Practice] + SelQns[ITEM_01.01.08,.,01,01.01,Practice] + SelQns[ITEM_01.01.09,.,01,01.01,Practice] + SelQns[ITEM_01.01.10,.,01,01.01,Practice] + SelQns[ITEM_01.02.01,.,01,01.02,Practice] + SelQns[ITEM_01.02.02,.,01,01.02,Practice] + SelQns[ITEM_01.02.03,3,01,01.02,Practice] + SelQns[ITEM_01.02.04,3,01,01.02,Practice] + SelQns[ITEM_01.02.05,4,01,01.02,Practice] + SelQns[ITEM_01.02.06,4,01,01.02,Practice] + SelQns[ITEM_01.02.07,5,01,01.02,Practice] + SelQns[ITEM_01.02.08,5,01,01.02,Practice] + SelQns[ITEM_02.01.01,.,02,02.01,Practice] + SelQns[ITEM_02.01.02,.,02,02.01,Practice] + SelQns[ITEM_02.01.03,.,02,02.01,Practice] + SelQns[ITEM_02.01.04,.,02,02.01,Practice] + SelQns[ITEM_02.01.05,7,02,02.01,Practice] + SelQns[ITEM_02.01.06,6,02,02.01,Practice] + SelQns[ITEM_02.01.07,7,02,02.01,Practice] + SelQns[ITEM_02.01.08,6,02,02.01,Practice] + SelQns[ITEM_02.01.10,.,02,02.01,Practice] + SelQns[ITEM_02.01.11,8,02,02.01,Practice] + SelQns[ITEM_02.01.12,.,02,02.01,Practice] + SelQns[ITEM_02.01.13,8,02,02.01,Practice] + SelQns[ITEM_02.01.14,9,02,02.01,Practice] + SelQns[ITEM_02.01.15,9,02,02.01,Practice] + SelQns[ITEM_02.02.01,.,02,02.02,Practice] + SelQns[ITEM_02.02.02,.,02,02.02,Practice] + SelQns[ITEM_02.02.03,10,02,02.02,Practice] + SelQns[ITEM_02.02.04,10,02,02.02,Practice] + SelQns[ITEM_02.02.05,.,02,02.02,Practice] + SelQns[ITEM_02.02.06,.,02,02.02,Practice] + SelQns[ITEM_02.02.07,11,02,02.02,Practice] + SelQns[ITEM_02.02.08,11,02,02.02,Practice] + SelQns[ITEM_02.02.09,.,02,02.02,Practice] + SelQns[ITEM_02.02.11,12,02,02.02,Practice] + SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] + SelQns[ITEM_02.03.01,13,02,02.03,Practice] + SelQns[ITEM_02.03.02,.,02,02.03,Practice] + SelQns[ITEM_02.03.03,13,02,02.03,Practice] + SelQns[ITEM_02.03.04,14,02,02.03,Practice] + SelQns[ITEM_02.03.05,15,02,02.03,Practice] + SelQns[ITEM_02.03.06,14,02,02.03,Practice] + SelQns[ITEM_02.03.07,15,02,02.03,Practice] + SelQns[ITEM_02.03.08,.,02,02.03,Practice] + SelQns[ITEM_02.03.10,.,02,02.03,Practice] + SelQns[ITEM_02.03.11,.,02,02.03,Practice] + SelQns[ITEM_02.03.12,.,02,02.03,Practice] + SelQns[ITEM_02.04.01,16,02,02.04,Practice] + SelQns[ITEM_02.04.02,16,02,02.04,Practice] + SelQns[ITEM_02.04.03,.,02,02.04,Practice] + SelQns[ITEM_02.04.04,17,02,02.04,Practice] + SelQns[ITEM_02.04.05,.,02,02.04,Practice] + SelQns[ITEM_02.04.06,.,02,02.04,Practice] + SelQns[ITEM_02.04.07,17,02,02.04,Practice] + SelQns[ITEM_02.04.08,.,02,02.04,Practice] + SelQns[ITEM_03.01.01,18,03,03.01,Practice] + SelQns[ITEM_03.01.02,18,03,03.01,Practice] + SelQns[ITEM_03.01.03,19,03,03.01,Practice] + SelQns[ITEM_03.01.04,19,03,03.01,Practice] + SelQns[ITEM_03.01.05,.,03,03.01,Practice] + SelQns[ITEM_03.01.06,.,03,03.01,Practice] + SelQns[ITEM_03.01.08,20,03,03.01,Practice] + SelQns[ITEM_03.01.09,20,03,03.01,Practice] + SelQns[ITEM_03.02.01,.,03,03.02,Practice] + SelQns[ITEM_03.02.03,21,03,03.02,Practice] + SelQns[ITEM_03.02.04,.,03,03.02,Practice] + SelQns[ITEM_03.02.05,21,03,03.02,Practice] + SelQns[ITEM_03.02.06,22,03,03.02,Practice] + SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] + SelQns[ITEM_03.02.07,.,03,03.02,Practice] + SelQns[ITEM_03.02.08,.,03,03.02,Practice] + SelQns[ITEM_03.02.09,.,03,03.02,Practice] + SelQns[ITEM_03.02.10,23,03,03.02,Practice] + SelQns[ITEM_03.02.11,23,03,03.02,Practice] + SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] + SelQns[ITEM_03.03.02,24,03,03.03,Practice] + SelQns[ITEM_03.03.03,.,03,03.03,Practice] + SelQns[ITEM_03.03.04,24,03,03.03,Practice] + SelQns[ITEM_03.03.05,25,03,03.03,Practice] + SelQns[ITEM_03.03.06,.,03,03.03,Practice] + SelQns[ITEM_03.03.07,25,03,03.03,Practice] + SelQns[ITEM_03.03.08,26,03,03.03,Practice] + SelQns[ITEM_03.03.09,.,03,03.03,Practice] + SelQns[ITEM_03.03.10,.,03,03.03,Practice] + SelQns[ITEM_03.04.01,26,03,03.04,Practice] + SelQns[ITEM_03.04.02,.,03,03.04,Practice] + SelQns[ITEM_03.04.03,27,03,03.04,Practice] + SelQns[ITEM_03.04.05,27,03,03.04,Practice] + SelQns[ITEM_03.04.06,.,03,03.04,Practice] + SelQns[ITEM_03.04.07,.,03,03.04,Practice] + SelQns[ITEM_03.04.10,28,03,03.04,Practice] + SelQns[ITEM_03.04.11,.,03,03.04,Practice] + SelQns[ITEM_03.04.12,28,03,03.04,Practice] + SelQns[ITEM_03.04.13,.,03,03.04,Practice] + SelQns[ITEM_03.04.14,.,03,03.04,Practice] + SelQns[ITEM_03.04.15,.,03,03.04,Practice] + SelQns[ITEM_03.04.16,.,03,03.04,Practice] + SelQns[ITEM_04.01.01,29,04,04.01,Practice] + SelQns[ITEM_04.01.02,29,04,04.01,Practice] + SelQns[ITEM_04.01.03,30,04,04.01,Practice] + SelQns[ITEM_04.01.04,30,04,04.01,Practice] + SelQns[ITEM_04.01.05,.,04,04.01,Practice] + SelQns[ITEM_04.01.07,.,04,04.01,Practice] + SelQns[ITEM_04.01.08,.,04,04.01,Practice] + SelQns[ITEM_04.02.01,31,04,04.02,Practice] + SelQns[ITEM_04.02.13,.,04,04.02,Practice] + SelQns[ITEM_04.02.02,.,04,04.02,Practice] + SelQns[ITEM_04.02.03,.,04,04.02,Practice] + SelQns[ITEM_04.02.05,31,04,04.02,Practice] + SelQns[ITEM_04.02.08,.,04,04.02,Practice] + SelQns[ITEM_04.02.09,.,04,04.02,Practice] + SelQns[ITEM_04.02.10,32,04,04.02,Practice] + SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] + SelQns[ITEM_04.02.11,.,04,04.02,Practice] + SelQns[ITEM_04.03.01,33,04,04.03,Practice] + SelQns[ITEM_04.03.02,33,04,04.03,Practice] + SelQns[ITEM_04.03.03,.,04,04.03,Practice] + SelQns[ITEM_04.03.05,.,04,04.03,Practice] + SelQns[ITEM_04.03.06,.,04,04.03,Practice] + SelQns[ITEM_04.03.07,.,04,04.03,Practice] + SelQns[ITEM_04.03.08,.,04,04.03,Practice] + SelQns[ITEM_04.03.09,.,04,04.03,Practice] + SelQns[ITEM_04.04.01,.,04,04.04,Practice] + SelQns[ITEM_04.04.02,34,04,04.04,Practice] + SelQns[ITEM_04.04.03,34,04,04.04,Practice] + SelQns[ITEM_04.04.04,34,04,04.04,Practice] + SelQns[ITEM_04.04.05,.,04,04.04,Practice] + SelQns[ITEM_04.04.06,35,04,04.04,Practice] + SelQns[ITEM_04.04.07,35,04,04.04,Practice] + SelQns[ITEM_05.01.01,.,05,05.01,Practice] + SelQns[ITEM_05.01.02,.,05,05.01,Practice] + SelQns[ITEM_05.01.03,.,05,05.01,Practice] + SelQns[ITEM_05.01.04,.,05,05.01,Practice] + SelQns[ITEM_05.01.05,36,05,05.01,Practice] + SelQns[ITEM_05.01.07,36,05,05.01,Practice] + SelQns[ITEM_05.01.08,.,05,05.01,Practice] + SelQns[ITEM_05.01.09,.,05,05.01,Practice] + SelQns[ITEM_05.01.11,37,05,05.01,Practice] + SelQns[ITEM_05.01.20,37,05,05.01,Practice] + SelQns[ITEM_05.02.01,.,05,05.02,Practice] + SelQns[ITEM_05.02.02,38,05,05.02,Practice] + SelQns[ITEM_05.02.03,.,05,05.02,Practice] + SelQns[ITEM_05.02.04,38,05,05.02,Practice] + SelQns[ITEM_05.02.05,39,05,05.02,Practice] + SelQns[ITEM_05.02.06,39,05,05.02,Practice] + SelQns[ITEM_05.02.07,40,05,05.02,Practice] + SelQns[ITEM_05.02.08,40,05,05.02,Practice] = 50
+Constraint ObjLimits1[01.01]: SelQns[ITEM_01.01.01,.,01,01.01,Live] + SelQns[ITEM_01.01.02,1,01,01.01,Live] + SelQns[ITEM_01.01.03,1,01,01.01,Live] + SelQns[ITEM_01.01.04,1,01,01.01,Live] + SelQns[ITEM_01.01.06,2,01,01.01,Live] + SelQns[ITEM_01.01.06.1,2,01,01.01,Live] + SelQns[ITEM_01.01.07,.,01,01.01,Live] + SelQns[ITEM_01.01.08,.,01,01.01,Live] + SelQns[ITEM_01.01.09,.,01,01.01,Live] + SelQns[ITEM_01.01.10,.,01,01.01,Live] = 3
+Constraint ObjLimits1[01.02]: SelQns[ITEM_01.02.01,.,01,01.02,Live] + SelQns[ITEM_01.02.02,.,01,01.02,Live] + SelQns[ITEM_01.02.03,3,01,01.02,Live] + SelQns[ITEM_01.02.04,3,01,01.02,Live] + SelQns[ITEM_01.02.05,4,01,01.02,Live] + SelQns[ITEM_01.02.06,4,01,01.02,Live] + SelQns[ITEM_01.02.07,5,01,01.02,Live] + SelQns[ITEM_01.02.08,5,01,01.02,Live] = 3
+Constraint ObjLimits1[02.01]: SelQns[ITEM_02.01.01,.,02,02.01,Live] + SelQns[ITEM_02.01.02,.,02,02.01,Live] + SelQns[ITEM_02.01.03,.,02,02.01,Live] + SelQns[ITEM_02.01.04,.,02,02.01,Live] + SelQns[ITEM_02.01.05,7,02,02.01,Live] + SelQns[ITEM_02.01.06,6,02,02.01,Live] + SelQns[ITEM_02.01.07,7,02,02.01,Live] + SelQns[ITEM_02.01.08,6,02,02.01,Live] + SelQns[ITEM_02.01.10,.,02,02.01,Live] + SelQns[ITEM_02.01.11,8,02,02.01,Live] + SelQns[ITEM_02.01.12,.,02,02.01,Live] + SelQns[ITEM_02.01.13,8,02,02.01,Live] + SelQns[ITEM_02.01.14,9,02,02.01,Live] + SelQns[ITEM_02.01.15,9,02,02.01,Live] = 4
+Constraint ObjLimits1[02.02]: SelQns[ITEM_02.02.01,.,02,02.02,Live] + SelQns[ITEM_02.02.02,.,02,02.02,Live] + SelQns[ITEM_02.02.03,10,02,02.02,Live] + SelQns[ITEM_02.02.04,10,02,02.02,Live] + SelQns[ITEM_02.02.05,.,02,02.02,Live] + SelQns[ITEM_02.02.06,.,02,02.02,Live] + SelQns[ITEM_02.02.07,11,02,02.02,Live] + SelQns[ITEM_02.02.08,11,02,02.02,Live] + SelQns[ITEM_02.02.09,.,02,02.02,Live] + SelQns[ITEM_02.02.11,12,02,02.02,Live] + SelQns[ITEM_02.02.10.1,12,02,02.02,Live] = 4
+Constraint ObjLimits1[02.03]: SelQns[ITEM_02.03.01,13,02,02.03,Live] + SelQns[ITEM_02.03.02,.,02,02.03,Live] + SelQns[ITEM_02.03.03,13,02,02.03,Live] + SelQns[ITEM_02.03.04,14,02,02.03,Live] + SelQns[ITEM_02.03.05,15,02,02.03,Live] + SelQns[ITEM_02.03.06,14,02,02.03,Live] + SelQns[ITEM_02.03.07,15,02,02.03,Live] + SelQns[ITEM_02.03.08,.,02,02.03,Live] + SelQns[ITEM_02.03.10,.,02,02.03,Live] + SelQns[ITEM_02.03.11,.,02,02.03,Live] + SelQns[ITEM_02.03.12,.,02,02.03,Live] = 4
+Constraint ObjLimits1[02.04]: SelQns[ITEM_02.04.01,16,02,02.04,Live] + SelQns[ITEM_02.04.02,16,02,02.04,Live] + SelQns[ITEM_02.04.03,.,02,02.04,Live] + SelQns[ITEM_02.04.04,17,02,02.04,Live] + SelQns[ITEM_02.04.05,.,02,02.04,Live] + SelQns[ITEM_02.04.06,.,02,02.04,Live] + SelQns[ITEM_02.04.07,17,02,02.04,Live] + SelQns[ITEM_02.04.08,.,02,02.04,Live] = 3
+Constraint ObjLimits1[03.01]: SelQns[ITEM_03.01.01,18,03,03.01,Live] + SelQns[ITEM_03.01.02,18,03,03.01,Live] + SelQns[ITEM_03.01.03,19,03,03.01,Live] + SelQns[ITEM_03.01.04,19,03,03.01,Live] + SelQns[ITEM_03.01.05,.,03,03.01,Live] + SelQns[ITEM_03.01.06,.,03,03.01,Live] + SelQns[ITEM_03.01.08,20,03,03.01,Live] + SelQns[ITEM_03.01.09,20,03,03.01,Live] = 3
+Constraint ObjLimits1[03.02]: SelQns[ITEM_03.02.01,.,03,03.02,Live] + SelQns[ITEM_03.02.03,21,03,03.02,Live] + SelQns[ITEM_03.02.04,.,03,03.02,Live] + SelQns[ITEM_03.02.05,21,03,03.02,Live] + SelQns[ITEM_03.02.06,22,03,03.02,Live] + SelQns[ITEM_03.02.06.1,22,03,03.02,Live] + SelQns[ITEM_03.02.07,.,03,03.02,Live] + SelQns[ITEM_03.02.08,.,03,03.02,Live] + SelQns[ITEM_03.02.09,.,03,03.02,Live] + SelQns[ITEM_03.02.10,23,03,03.02,Live] + SelQns[ITEM_03.02.11,23,03,03.02,Live] + SelQns[ITEM_03.02.11-A,23,03,03.02,Live] = 4
+Constraint ObjLimits1[03.03]: SelQns[ITEM_03.03.02,24,03,03.03,Live] + SelQns[ITEM_03.03.03,.,03,03.03,Live] + SelQns[ITEM_03.03.04,24,03,03.03,Live] + SelQns[ITEM_03.03.05,25,03,03.03,Live] + SelQns[ITEM_03.03.06,.,03,03.03,Live] + SelQns[ITEM_03.03.07,25,03,03.03,Live] + SelQns[ITEM_03.03.08,26,03,03.03,Live] + SelQns[ITEM_03.03.09,.,03,03.03,Live] + SelQns[ITEM_03.03.10,.,03,03.03,Live] = 3
+Constraint ObjLimits1[03.04]: SelQns[ITEM_03.04.01,26,03,03.04,Live] + SelQns[ITEM_03.04.02,.,03,03.04,Live] + SelQns[ITEM_03.04.03,27,03,03.04,Live] + SelQns[ITEM_03.04.05,27,03,03.04,Live] + SelQns[ITEM_03.04.06,.,03,03.04,Live] + SelQns[ITEM_03.04.07,.,03,03.04,Live] + SelQns[ITEM_03.04.10,28,03,03.04,Live] + SelQns[ITEM_03.04.11,.,03,03.04,Live] + SelQns[ITEM_03.04.12,28,03,03.04,Live] + SelQns[ITEM_03.04.13,.,03,03.04,Live] + SelQns[ITEM_03.04.14,.,03,03.04,Live] + SelQns[ITEM_03.04.15,.,03,03.04,Live] + SelQns[ITEM_03.04.16,.,03,03.04,Live] = 3
+Constraint ObjLimits1[04.01]: SelQns[ITEM_04.01.01,29,04,04.01,Live] + SelQns[ITEM_04.01.02,29,04,04.01,Live] + SelQns[ITEM_04.01.03,30,04,04.01,Live] + SelQns[ITEM_04.01.04,30,04,04.01,Live] + SelQns[ITEM_04.01.05,.,04,04.01,Live] + SelQns[ITEM_04.01.07,.,04,04.01,Live] + SelQns[ITEM_04.01.08,.,04,04.01,Live] = 2
+Constraint ObjLimits1[04.02]: SelQns[ITEM_04.02.01,31,04,04.02,Live] + SelQns[ITEM_04.02.13,.,04,04.02,Live] + SelQns[ITEM_04.02.02,.,04,04.02,Live] + SelQns[ITEM_04.02.03,.,04,04.02,Live] + SelQns[ITEM_04.02.05,31,04,04.02,Live] + SelQns[ITEM_04.02.08,.,04,04.02,Live] + SelQns[ITEM_04.02.09,.,04,04.02,Live] + SelQns[ITEM_04.02.10,32,04,04.02,Live] + SelQns[ITEM_04.02.10.1,32,04,04.02,Live] + SelQns[ITEM_04.02.11,.,04,04.02,Live] = 3
+Constraint ObjLimits1[04.03]: SelQns[ITEM_04.03.01,33,04,04.03,Live] + SelQns[ITEM_04.03.02,33,04,04.03,Live] + SelQns[ITEM_04.03.03,.,04,04.03,Live] + SelQns[ITEM_04.03.05,.,04,04.03,Live] + SelQns[ITEM_04.03.06,.,04,04.03,Live] + SelQns[ITEM_04.03.07,.,04,04.03,Live] + SelQns[ITEM_04.03.08,.,04,04.03,Live] + SelQns[ITEM_04.03.09,.,04,04.03,Live] = 3
+Constraint ObjLimits1[04.04]: SelQns[ITEM_04.04.01,.,04,04.04,Live] + SelQns[ITEM_04.04.02,34,04,04.04,Live] + SelQns[ITEM_04.04.03,34,04,04.04,Live] + SelQns[ITEM_04.04.04,34,04,04.04,Live] + SelQns[ITEM_04.04.05,.,04,04.04,Live] + SelQns[ITEM_04.04.06,35,04,04.04,Live] + SelQns[ITEM_04.04.07,35,04,04.04,Live] = 2
+Constraint ObjLimits1[05.01]: SelQns[ITEM_05.01.01,.,05,05.01,Live] + SelQns[ITEM_05.01.02,.,05,05.01,Live] + SelQns[ITEM_05.01.03,.,05,05.01,Live] + SelQns[ITEM_05.01.04,.,05,05.01,Live] + SelQns[ITEM_05.01.05,36,05,05.01,Live] + SelQns[ITEM_05.01.07,36,05,05.01,Live] + SelQns[ITEM_05.01.08,.,05,05.01,Live] + SelQns[ITEM_05.01.09,.,05,05.01,Live] + SelQns[ITEM_05.01.11,37,05,05.01,Live] + SelQns[ITEM_05.01.20,37,05,05.01,Live] = 3
+Constraint ObjLimits1[05.02]: SelQns[ITEM_05.02.01,.,05,05.02,Live] + SelQns[ITEM_05.02.02,38,05,05.02,Live] + SelQns[ITEM_05.02.03,.,05,05.02,Live] + SelQns[ITEM_05.02.04,38,05,05.02,Live] + SelQns[ITEM_05.02.05,39,05,05.02,Live] + SelQns[ITEM_05.02.06,39,05,05.02,Live] + SelQns[ITEM_05.02.07,40,05,05.02,Live] + SelQns[ITEM_05.02.08,40,05,05.02,Live] = 3
+Constraint ObjLimits2[01.01]: SelQns[ITEM_01.01.01,.,01,01.01,Practice] + SelQns[ITEM_01.01.02,1,01,01.01,Practice] + SelQns[ITEM_01.01.03,1,01,01.01,Practice] + SelQns[ITEM_01.01.04,1,01,01.01,Practice] + SelQns[ITEM_01.01.06,2,01,01.01,Practice] + SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] + SelQns[ITEM_01.01.07,.,01,01.01,Practice] + SelQns[ITEM_01.01.08,.,01,01.01,Practice] + SelQns[ITEM_01.01.09,.,01,01.01,Practice] + SelQns[ITEM_01.01.10,.,01,01.01,Practice] = 3
+Constraint ObjLimits2[01.02]: SelQns[ITEM_01.02.01,.,01,01.02,Practice] + SelQns[ITEM_01.02.02,.,01,01.02,Practice] + SelQns[ITEM_01.02.03,3,01,01.02,Practice] + SelQns[ITEM_01.02.04,3,01,01.02,Practice] + SelQns[ITEM_01.02.05,4,01,01.02,Practice] + SelQns[ITEM_01.02.06,4,01,01.02,Practice] + SelQns[ITEM_01.02.07,5,01,01.02,Practice] + SelQns[ITEM_01.02.08,5,01,01.02,Practice] = 3
+Constraint ObjLimits2[02.01]: SelQns[ITEM_02.01.01,.,02,02.01,Practice] + SelQns[ITEM_02.01.02,.,02,02.01,Practice] + SelQns[ITEM_02.01.03,.,02,02.01,Practice] + SelQns[ITEM_02.01.04,.,02,02.01,Practice] + SelQns[ITEM_02.01.05,7,02,02.01,Practice] + SelQns[ITEM_02.01.06,6,02,02.01,Practice] + SelQns[ITEM_02.01.07,7,02,02.01,Practice] + SelQns[ITEM_02.01.08,6,02,02.01,Practice] + SelQns[ITEM_02.01.10,.,02,02.01,Practice] + SelQns[ITEM_02.01.11,8,02,02.01,Practice] + SelQns[ITEM_02.01.12,.,02,02.01,Practice] + SelQns[ITEM_02.01.13,8,02,02.01,Practice] + SelQns[ITEM_02.01.14,9,02,02.01,Practice] + SelQns[ITEM_02.01.15,9,02,02.01,Practice] = 4
+Constraint ObjLimits2[02.02]: SelQns[ITEM_02.02.01,.,02,02.02,Practice] + SelQns[ITEM_02.02.02,.,02,02.02,Practice] + SelQns[ITEM_02.02.03,10,02,02.02,Practice] + SelQns[ITEM_02.02.04,10,02,02.02,Practice] + SelQns[ITEM_02.02.05,.,02,02.02,Practice] + SelQns[ITEM_02.02.06,.,02,02.02,Practice] + SelQns[ITEM_02.02.07,11,02,02.02,Practice] + SelQns[ITEM_02.02.08,11,02,02.02,Practice] + SelQns[ITEM_02.02.09,.,02,02.02,Practice] + SelQns[ITEM_02.02.11,12,02,02.02,Practice] + SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] = 4
+Constraint ObjLimits2[02.03]: SelQns[ITEM_02.03.01,13,02,02.03,Practice] + SelQns[ITEM_02.03.02,.,02,02.03,Practice] + SelQns[ITEM_02.03.03,13,02,02.03,Practice] + SelQns[ITEM_02.03.04,14,02,02.03,Practice] + SelQns[ITEM_02.03.05,15,02,02.03,Practice] + SelQns[ITEM_02.03.06,14,02,02.03,Practice] + SelQns[ITEM_02.03.07,15,02,02.03,Practice] + SelQns[ITEM_02.03.08,.,02,02.03,Practice] + SelQns[ITEM_02.03.10,.,02,02.03,Practice] + SelQns[ITEM_02.03.11,.,02,02.03,Practice] + SelQns[ITEM_02.03.12,.,02,02.03,Practice] = 4
+Constraint ObjLimits2[02.04]: SelQns[ITEM_02.04.01,16,02,02.04,Practice] + SelQns[ITEM_02.04.02,16,02,02.04,Practice] + SelQns[ITEM_02.04.03,.,02,02.04,Practice] + SelQns[ITEM_02.04.04,17,02,02.04,Practice] + SelQns[ITEM_02.04.05,.,02,02.04,Practice] + SelQns[ITEM_02.04.06,.,02,02.04,Practice] + SelQns[ITEM_02.04.07,17,02,02.04,Practice] + SelQns[ITEM_02.04.08,.,02,02.04,Practice] = 3
+Constraint ObjLimits2[03.01]: SelQns[ITEM_03.01.01,18,03,03.01,Practice] + SelQns[ITEM_03.01.02,18,03,03.01,Practice] + SelQns[ITEM_03.01.03,19,03,03.01,Practice] + SelQns[ITEM_03.01.04,19,03,03.01,Practice] + SelQns[ITEM_03.01.05,.,03,03.01,Practice] + SelQns[ITEM_03.01.06,.,03,03.01,Practice] + SelQns[ITEM_03.01.08,20,03,03.01,Practice] + SelQns[ITEM_03.01.09,20,03,03.01,Practice] = 3
+Constraint ObjLimits2[03.02]: SelQns[ITEM_03.02.01,.,03,03.02,Practice] + SelQns[ITEM_03.02.03,21,03,03.02,Practice] + SelQns[ITEM_03.02.04,.,03,03.02,Practice] + SelQns[ITEM_03.02.05,21,03,03.02,Practice] + SelQns[ITEM_03.02.06,22,03,03.02,Practice] + SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] + SelQns[ITEM_03.02.07,.,03,03.02,Practice] + SelQns[ITEM_03.02.08,.,03,03.02,Practice] + SelQns[ITEM_03.02.09,.,03,03.02,Practice] + SelQns[ITEM_03.02.10,23,03,03.02,Practice] + SelQns[ITEM_03.02.11,23,03,03.02,Practice] + SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] = 4
+Constraint ObjLimits2[03.03]: SelQns[ITEM_03.03.02,24,03,03.03,Practice] + SelQns[ITEM_03.03.03,.,03,03.03,Practice] + SelQns[ITEM_03.03.04,24,03,03.03,Practice] + SelQns[ITEM_03.03.05,25,03,03.03,Practice] + SelQns[ITEM_03.03.06,.,03,03.03,Practice] + SelQns[ITEM_03.03.07,25,03,03.03,Practice] + SelQns[ITEM_03.03.08,26,03,03.03,Practice] + SelQns[ITEM_03.03.09,.,03,03.03,Practice] + SelQns[ITEM_03.03.10,.,03,03.03,Practice] = 3
+Constraint ObjLimits2[03.04]: SelQns[ITEM_03.04.01,26,03,03.04,Practice] + SelQns[ITEM_03.04.02,.,03,03.04,Practice] + SelQns[ITEM_03.04.03,27,03,03.04,Practice] + SelQns[ITEM_03.04.05,27,03,03.04,Practice] + SelQns[ITEM_03.04.06,.,03,03.04,Practice] + SelQns[ITEM_03.04.07,.,03,03.04,Practice] + SelQns[ITEM_03.04.10,28,03,03.04,Practice] + SelQns[ITEM_03.04.11,.,03,03.04,Practice] + SelQns[ITEM_03.04.12,28,03,03.04,Practice] + SelQns[ITEM_03.04.13,.,03,03.04,Practice] + SelQns[ITEM_03.04.14,.,03,03.04,Practice] + SelQns[ITEM_03.04.15,.,03,03.04,Practice] + SelQns[ITEM_03.04.16,.,03,03.04,Practice] = 3
+Constraint ObjLimits2[04.01]: SelQns[ITEM_04.01.01,29,04,04.01,Practice] + SelQns[ITEM_04.01.02,29,04,04.01,Practice] + SelQns[ITEM_04.01.03,30,04,04.01,Practice] + SelQns[ITEM_04.01.04,30,04,04.01,Practice] + SelQns[ITEM_04.01.05,.,04,04.01,Practice] + SelQns[ITEM_04.01.07,.,04,04.01,Practice] + SelQns[ITEM_04.01.08,.,04,04.01,Practice] = 2
+Constraint ObjLimits2[04.02]: SelQns[ITEM_04.02.01,31,04,04.02,Practice] + SelQns[ITEM_04.02.13,.,04,04.02,Practice] + SelQns[ITEM_04.02.02,.,04,04.02,Practice] + SelQns[ITEM_04.02.03,.,04,04.02,Practice] + SelQns[ITEM_04.02.05,31,04,04.02,Practice] + SelQns[ITEM_04.02.08,.,04,04.02,Practice] + SelQns[ITEM_04.02.09,.,04,04.02,Practice] + SelQns[ITEM_04.02.10,32,04,04.02,Practice] + SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] + SelQns[ITEM_04.02.11,.,04,04.02,Practice] = 3
+Constraint ObjLimits2[04.03]: SelQns[ITEM_04.03.01,33,04,04.03,Practice] + SelQns[ITEM_04.03.02,33,04,04.03,Practice] + SelQns[ITEM_04.03.03,.,04,04.03,Practice] + SelQns[ITEM_04.03.05,.,04,04.03,Practice] + SelQns[ITEM_04.03.06,.,04,04.03,Practice] + SelQns[ITEM_04.03.07,.,04,04.03,Practice] + SelQns[ITEM_04.03.08,.,04,04.03,Practice] + SelQns[ITEM_04.03.09,.,04,04.03,Practice] = 3
+Constraint ObjLimits2[04.04]: SelQns[ITEM_04.04.01,.,04,04.04,Practice] + SelQns[ITEM_04.04.02,34,04,04.04,Practice] + SelQns[ITEM_04.04.03,34,04,04.04,Practice] + SelQns[ITEM_04.04.04,34,04,04.04,Practice] + SelQns[ITEM_04.04.05,.,04,04.04,Practice] + SelQns[ITEM_04.04.06,35,04,04.04,Practice] + SelQns[ITEM_04.04.07,35,04,04.04,Practice] = 2
+Constraint ObjLimits2[05.01]: SelQns[ITEM_05.01.01,.,05,05.01,Practice] + SelQns[ITEM_05.01.02,.,05,05.01,Practice] + SelQns[ITEM_05.01.03,.,05,05.01,Practice] + SelQns[ITEM_05.01.04,.,05,05.01,Practice] + SelQns[ITEM_05.01.05,36,05,05.01,Practice] + SelQns[ITEM_05.01.07,36,05,05.01,Practice] + SelQns[ITEM_05.01.08,.,05,05.01,Practice] + SelQns[ITEM_05.01.09,.,05,05.01,Practice] + SelQns[ITEM_05.01.11,37,05,05.01,Practice] + SelQns[ITEM_05.01.20,37,05,05.01,Practice] = 3
+Constraint ObjLimits2[05.02]: SelQns[ITEM_05.02.01,.,05,05.02,Practice] + SelQns[ITEM_05.02.02,38,05,05.02,Practice] + SelQns[ITEM_05.02.03,.,05,05.02,Practice] + SelQns[ITEM_05.02.04,38,05,05.02,Practice] + SelQns[ITEM_05.02.05,39,05,05.02,Practice] + SelQns[ITEM_05.02.06,39,05,05.02,Practice] + SelQns[ITEM_05.02.07,40,05,05.02,Practice] + SelQns[ITEM_05.02.08,40,05,05.02,Practice] = 3
+Constraint FrenemyLimits1[1]: SelQns[ITEM_01.01.02,1,01,01.01,Live] + SelQns[ITEM_01.01.03,1,01,01.01,Live] + SelQns[ITEM_01.01.04,1,01,01.01,Live] <= 1
+Constraint FrenemyLimits1[2]: SelQns[ITEM_01.01.06,2,01,01.01,Live] + SelQns[ITEM_01.01.06.1,2,01,01.01,Live] <= 1
+Constraint FrenemyLimits1[3]: SelQns[ITEM_01.02.03,3,01,01.02,Live] + SelQns[ITEM_01.02.04,3,01,01.02,Live] <= 1
+Constraint FrenemyLimits1[4]: SelQns[ITEM_01.02.05,4,01,01.02,Live] + SelQns[ITEM_01.02.06,4,01,01.02,Live] <= 1
+Constraint FrenemyLimits1[5]: SelQns[ITEM_01.02.07,5,01,01.02,Live] + SelQns[ITEM_01.02.08,5,01,01.02,Live] <= 1
+Constraint FrenemyLimits1[7]: SelQns[ITEM_02.01.05,7,02,02.01,Live] + SelQns[ITEM_02.01.07,7,02,02.01,Live] <= 1
+Constraint FrenemyLimits1[6]: SelQns[ITEM_02.01.06,6,02,02.01,Live] + SelQns[ITEM_02.01.08,6,02,02.01,Live] <= 1
+Constraint FrenemyLimits1[8]: SelQns[ITEM_02.01.11,8,02,02.01,Live] + SelQns[ITEM_02.01.13,8,02,02.01,Live] <= 1
+Constraint FrenemyLimits1[9]: SelQns[ITEM_02.01.14,9,02,02.01,Live] + SelQns[ITEM_02.01.15,9,02,02.01,Live] <= 1
+Constraint FrenemyLimits1[10]: SelQns[ITEM_02.02.03,10,02,02.02,Live] + SelQns[ITEM_02.02.04,10,02,02.02,Live] <= 1
+Constraint FrenemyLimits1[11]: SelQns[ITEM_02.02.07,11,02,02.02,Live] + SelQns[ITEM_02.02.08,11,02,02.02,Live] <= 1
+Constraint FrenemyLimits1[12]: SelQns[ITEM_02.02.11,12,02,02.02,Live] + SelQns[ITEM_02.02.10.1,12,02,02.02,Live] <= 1
+Constraint FrenemyLimits1[13]: SelQns[ITEM_02.03.01,13,02,02.03,Live] + SelQns[ITEM_02.03.03,13,02,02.03,Live] <= 1
+Constraint FrenemyLimits1[14]: SelQns[ITEM_02.03.04,14,02,02.03,Live] + SelQns[ITEM_02.03.06,14,02,02.03,Live] <= 1
+Constraint FrenemyLimits1[15]: SelQns[ITEM_02.03.05,15,02,02.03,Live] + SelQns[ITEM_02.03.07,15,02,02.03,Live] <= 1
+Constraint FrenemyLimits1[16]: SelQns[ITEM_02.04.01,16,02,02.04,Live] + SelQns[ITEM_02.04.02,16,02,02.04,Live] <= 1
+Constraint FrenemyLimits1[17]: SelQns[ITEM_02.04.04,17,02,02.04,Live] + SelQns[ITEM_02.04.07,17,02,02.04,Live] <= 1
+Constraint FrenemyLimits1[18]: SelQns[ITEM_03.01.01,18,03,03.01,Live] + SelQns[ITEM_03.01.02,18,03,03.01,Live] <= 1
+Constraint FrenemyLimits1[19]: SelQns[ITEM_03.01.03,19,03,03.01,Live] + SelQns[ITEM_03.01.04,19,03,03.01,Live] <= 1
+Constraint FrenemyLimits1[20]: SelQns[ITEM_03.01.08,20,03,03.01,Live] + SelQns[ITEM_03.01.09,20,03,03.01,Live] <= 1
+Constraint FrenemyLimits1[21]: SelQns[ITEM_03.02.03,21,03,03.02,Live] + SelQns[ITEM_03.02.05,21,03,03.02,Live] <= 1
+Constraint FrenemyLimits1[22]: SelQns[ITEM_03.02.06,22,03,03.02,Live] + SelQns[ITEM_03.02.06.1,22,03,03.02,Live] <= 1
+Constraint FrenemyLimits1[23]: SelQns[ITEM_03.02.10,23,03,03.02,Live] + SelQns[ITEM_03.02.11,23,03,03.02,Live] + SelQns[ITEM_03.02.11-A,23,03,03.02,Live] <= 1
+Constraint FrenemyLimits1[24]: SelQns[ITEM_03.03.02,24,03,03.03,Live] + SelQns[ITEM_03.03.04,24,03,03.03,Live] <= 1
+Constraint FrenemyLimits1[25]: SelQns[ITEM_03.03.05,25,03,03.03,Live] + SelQns[ITEM_03.03.07,25,03,03.03,Live] <= 1
+Constraint FrenemyLimits1[26]: SelQns[ITEM_03.03.08,26,03,03.03,Live] + SelQns[ITEM_03.04.01,26,03,03.04,Live] <= 1
+Constraint FrenemyLimits1[27]: SelQns[ITEM_03.04.03,27,03,03.04,Live] + SelQns[ITEM_03.04.05,27,03,03.04,Live] <= 1
+Constraint FrenemyLimits1[28]: SelQns[ITEM_03.04.10,28,03,03.04,Live] + SelQns[ITEM_03.04.12,28,03,03.04,Live] <= 1
+Constraint FrenemyLimits1[29]: SelQns[ITEM_04.01.01,29,04,04.01,Live] + SelQns[ITEM_04.01.02,29,04,04.01,Live] <= 1
+Constraint FrenemyLimits1[30]: SelQns[ITEM_04.01.03,30,04,04.01,Live] + SelQns[ITEM_04.01.04,30,04,04.01,Live] <= 1
+Constraint FrenemyLimits1[31]: SelQns[ITEM_04.02.01,31,04,04.02,Live] + SelQns[ITEM_04.02.05,31,04,04.02,Live] <= 1
+Constraint FrenemyLimits1[32]: SelQns[ITEM_04.02.10,32,04,04.02,Live] + SelQns[ITEM_04.02.10.1,32,04,04.02,Live] <= 1
+Constraint FrenemyLimits1[33]: SelQns[ITEM_04.03.01,33,04,04.03,Live] + SelQns[ITEM_04.03.02,33,04,04.03,Live] <= 1
+Constraint FrenemyLimits1[34]: SelQns[ITEM_04.04.02,34,04,04.04,Live] + SelQns[ITEM_04.04.03,34,04,04.04,Live] + SelQns[ITEM_04.04.04,34,04,04.04,Live] <= 1
+Constraint FrenemyLimits1[35]: SelQns[ITEM_04.04.06,35,04,04.04,Live] + SelQns[ITEM_04.04.07,35,04,04.04,Live] <= 1
+Constraint FrenemyLimits1[36]: SelQns[ITEM_05.01.05,36,05,05.01,Live] + SelQns[ITEM_05.01.07,36,05,05.01,Live] <= 1
+Constraint FrenemyLimits1[37]: SelQns[ITEM_05.01.11,37,05,05.01,Live] + SelQns[ITEM_05.01.20,37,05,05.01,Live] <= 1
+Constraint FrenemyLimits1[38]: SelQns[ITEM_05.02.02,38,05,05.02,Live] + SelQns[ITEM_05.02.04,38,05,05.02,Live] <= 1
+Constraint FrenemyLimits1[39]: SelQns[ITEM_05.02.05,39,05,05.02,Live] + SelQns[ITEM_05.02.06,39,05,05.02,Live] <= 1
+Constraint FrenemyLimits1[40]: SelQns[ITEM_05.02.07,40,05,05.02,Live] + SelQns[ITEM_05.02.08,40,05,05.02,Live] <= 1
+Constraint FrenemyLimits2[1]: SelQns[ITEM_01.01.02,1,01,01.01,Practice] + SelQns[ITEM_01.01.03,1,01,01.01,Practice] + SelQns[ITEM_01.01.04,1,01,01.01,Practice] <= 1
+Constraint FrenemyLimits2[2]: SelQns[ITEM_01.01.06,2,01,01.01,Practice] + SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] <= 1
+Constraint FrenemyLimits2[3]: SelQns[ITEM_01.02.03,3,01,01.02,Practice] + SelQns[ITEM_01.02.04,3,01,01.02,Practice] <= 1
+Constraint FrenemyLimits2[4]: SelQns[ITEM_01.02.05,4,01,01.02,Practice] + SelQns[ITEM_01.02.06,4,01,01.02,Practice] <= 1
+Constraint FrenemyLimits2[5]: SelQns[ITEM_01.02.07,5,01,01.02,Practice] + SelQns[ITEM_01.02.08,5,01,01.02,Practice] <= 1
+Constraint FrenemyLimits2[7]: SelQns[ITEM_02.01.05,7,02,02.01,Practice] + SelQns[ITEM_02.01.07,7,02,02.01,Practice] <= 1
+Constraint FrenemyLimits2[6]: SelQns[ITEM_02.01.06,6,02,02.01,Practice] + SelQns[ITEM_02.01.08,6,02,02.01,Practice] <= 1
+Constraint FrenemyLimits2[8]: SelQns[ITEM_02.01.11,8,02,02.01,Practice] + SelQns[ITEM_02.01.13,8,02,02.01,Practice] <= 1
+Constraint FrenemyLimits2[9]: SelQns[ITEM_02.01.14,9,02,02.01,Practice] + SelQns[ITEM_02.01.15,9,02,02.01,Practice] <= 1
+Constraint FrenemyLimits2[10]: SelQns[ITEM_02.02.03,10,02,02.02,Practice] + SelQns[ITEM_02.02.04,10,02,02.02,Practice] <= 1
+Constraint FrenemyLimits2[11]: SelQns[ITEM_02.02.07,11,02,02.02,Practice] + SelQns[ITEM_02.02.08,11,02,02.02,Practice] <= 1
+Constraint FrenemyLimits2[12]: SelQns[ITEM_02.02.11,12,02,02.02,Practice] + SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] <= 1
+Constraint FrenemyLimits2[13]: SelQns[ITEM_02.03.01,13,02,02.03,Practice] + SelQns[ITEM_02.03.03,13,02,02.03,Practice] <= 1
+Constraint FrenemyLimits2[14]: SelQns[ITEM_02.03.04,14,02,02.03,Practice] + SelQns[ITEM_02.03.06,14,02,02.03,Practice] <= 1
+Constraint FrenemyLimits2[15]: SelQns[ITEM_02.03.05,15,02,02.03,Practice] + SelQns[ITEM_02.03.07,15,02,02.03,Practice] <= 1
+Constraint FrenemyLimits2[16]: SelQns[ITEM_02.04.01,16,02,02.04,Practice] + SelQns[ITEM_02.04.02,16,02,02.04,Practice] <= 1
+Constraint FrenemyLimits2[17]: SelQns[ITEM_02.04.04,17,02,02.04,Practice] + SelQns[ITEM_02.04.07,17,02,02.04,Practice] <= 1
+Constraint FrenemyLimits2[18]: SelQns[ITEM_03.01.01,18,03,03.01,Practice] + SelQns[ITEM_03.01.02,18,03,03.01,Practice] <= 1
+Constraint FrenemyLimits2[19]: SelQns[ITEM_03.01.03,19,03,03.01,Practice] + SelQns[ITEM_03.01.04,19,03,03.01,Practice] <= 1
+Constraint FrenemyLimits2[20]: SelQns[ITEM_03.01.08,20,03,03.01,Practice] + SelQns[ITEM_03.01.09,20,03,03.01,Practice] <= 1
+Constraint FrenemyLimits2[21]: SelQns[ITEM_03.02.03,21,03,03.02,Practice] + SelQns[ITEM_03.02.05,21,03,03.02,Practice] <= 1
+Constraint FrenemyLimits2[22]: SelQns[ITEM_03.02.06,22,03,03.02,Practice] + SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] <= 1
+Constraint FrenemyLimits2[23]: SelQns[ITEM_03.02.10,23,03,03.02,Practice] + SelQns[ITEM_03.02.11,23,03,03.02,Practice] + SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] <= 1
+Constraint FrenemyLimits2[24]: SelQns[ITEM_03.03.02,24,03,03.03,Practice] + SelQns[ITEM_03.03.04,24,03,03.03,Practice] <= 1
+Constraint FrenemyLimits2[25]: SelQns[ITEM_03.03.05,25,03,03.03,Practice] + SelQns[ITEM_03.03.07,25,03,03.03,Practice] <= 1
+Constraint FrenemyLimits2[26]: SelQns[ITEM_03.03.08,26,03,03.03,Practice] + SelQns[ITEM_03.04.01,26,03,03.04,Practice] <= 1
+Constraint FrenemyLimits2[27]: SelQns[ITEM_03.04.03,27,03,03.04,Practice] + SelQns[ITEM_03.04.05,27,03,03.04,Practice] <= 1
+Constraint FrenemyLimits2[28]: SelQns[ITEM_03.04.10,28,03,03.04,Practice] + SelQns[ITEM_03.04.12,28,03,03.04,Practice] <= 1
+Constraint FrenemyLimits2[29]: SelQns[ITEM_04.01.01,29,04,04.01,Practice] + SelQns[ITEM_04.01.02,29,04,04.01,Practice] <= 1
+Constraint FrenemyLimits2[30]: SelQns[ITEM_04.01.03,30,04,04.01,Practice] + SelQns[ITEM_04.01.04,30,04,04.01,Practice] <= 1
+Constraint FrenemyLimits2[31]: SelQns[ITEM_04.02.01,31,04,04.02,Practice] + SelQns[ITEM_04.02.05,31,04,04.02,Practice] <= 1
+Constraint FrenemyLimits2[32]: SelQns[ITEM_04.02.10,32,04,04.02,Practice] + SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] <= 1
+Constraint FrenemyLimits2[33]: SelQns[ITEM_04.03.01,33,04,04.03,Practice] + SelQns[ITEM_04.03.02,33,04,04.03,Practice] <= 1
+Constraint FrenemyLimits2[34]: SelQns[ITEM_04.04.02,34,04,04.04,Practice] + SelQns[ITEM_04.04.03,34,04,04.04,Practice] + SelQns[ITEM_04.04.04,34,04,04.04,Practice] <= 1
+Constraint FrenemyLimits2[35]: SelQns[ITEM_04.04.06,35,04,04.04,Practice] + SelQns[ITEM_04.04.07,35,04,04.04,Practice] <= 1
+Constraint FrenemyLimits2[36]: SelQns[ITEM_05.01.05,36,05,05.01,Practice] + SelQns[ITEM_05.01.07,36,05,05.01,Practice] <= 1
+Constraint FrenemyLimits2[37]: SelQns[ITEM_05.01.11,37,05,05.01,Practice] + SelQns[ITEM_05.01.20,37,05,05.01,Practice] <= 1
+Constraint FrenemyLimits2[38]: SelQns[ITEM_05.02.02,38,05,05.02,Practice] + SelQns[ITEM_05.02.04,38,05,05.02,Practice] <= 1
+Constraint FrenemyLimits2[39]: SelQns[ITEM_05.02.05,39,05,05.02,Practice] + SelQns[ITEM_05.02.06,39,05,05.02,Practice] <= 1
+Constraint FrenemyLimits2[40]: SelQns[ITEM_05.02.07,40,05,05.02,Practice] + SelQns[ITEM_05.02.08,40,05,05.02,Practice] <= 1
+Constraint w1[ITEM_01.01.01,.,01,01.01]: w[ITEM_01.01.01,.,01,01.01] - SelQns[ITEM_01.01.01,.,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.02,1,01,01.01]: w[ITEM_01.01.02,1,01,01.01] - SelQns[ITEM_01.01.02,1,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.03,1,01,01.01]: w[ITEM_01.01.03,1,01,01.01] - SelQns[ITEM_01.01.03,1,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.04,1,01,01.01]: w[ITEM_01.01.04,1,01,01.01] - SelQns[ITEM_01.01.04,1,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.06,2,01,01.01]: w[ITEM_01.01.06,2,01,01.01] - SelQns[ITEM_01.01.06,2,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.06.1,2,01,01.01]: w[ITEM_01.01.06.1,2,01,01.01] - SelQns[ITEM_01.01.06.1,2,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.07,.,01,01.01]: w[ITEM_01.01.07,.,01,01.01] - SelQns[ITEM_01.01.07,.,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.08,.,01,01.01]: w[ITEM_01.01.08,.,01,01.01] - SelQns[ITEM_01.01.08,.,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.09,.,01,01.01]: w[ITEM_01.01.09,.,01,01.01] - SelQns[ITEM_01.01.09,.,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.01.10,.,01,01.01]: w[ITEM_01.01.10,.,01,01.01] - SelQns[ITEM_01.01.10,.,01,01.01,Live] <= 0
+Constraint w1[ITEM_01.02.01,.,01,01.02]: w[ITEM_01.02.01,.,01,01.02] - SelQns[ITEM_01.02.01,.,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.02,.,01,01.02]: w[ITEM_01.02.02,.,01,01.02] - SelQns[ITEM_01.02.02,.,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.03,3,01,01.02]: w[ITEM_01.02.03,3,01,01.02] - SelQns[ITEM_01.02.03,3,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.04,3,01,01.02]: w[ITEM_01.02.04,3,01,01.02] - SelQns[ITEM_01.02.04,3,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.05,4,01,01.02]: w[ITEM_01.02.05,4,01,01.02] - SelQns[ITEM_01.02.05,4,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.06,4,01,01.02]: w[ITEM_01.02.06,4,01,01.02] - SelQns[ITEM_01.02.06,4,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.07,5,01,01.02]: w[ITEM_01.02.07,5,01,01.02] - SelQns[ITEM_01.02.07,5,01,01.02,Live] <= 0
+Constraint w1[ITEM_01.02.08,5,01,01.02]: w[ITEM_01.02.08,5,01,01.02] - SelQns[ITEM_01.02.08,5,01,01.02,Live] <= 0
+Constraint w1[ITEM_02.01.01,.,02,02.01]: w[ITEM_02.01.01,.,02,02.01] - SelQns[ITEM_02.01.01,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.02,.,02,02.01]: w[ITEM_02.01.02,.,02,02.01] - SelQns[ITEM_02.01.02,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.03,.,02,02.01]: w[ITEM_02.01.03,.,02,02.01] - SelQns[ITEM_02.01.03,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.04,.,02,02.01]: w[ITEM_02.01.04,.,02,02.01] - SelQns[ITEM_02.01.04,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.05,7,02,02.01]: w[ITEM_02.01.05,7,02,02.01] - SelQns[ITEM_02.01.05,7,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.06,6,02,02.01]: w[ITEM_02.01.06,6,02,02.01] - SelQns[ITEM_02.01.06,6,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.07,7,02,02.01]: w[ITEM_02.01.07,7,02,02.01] - SelQns[ITEM_02.01.07,7,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.08,6,02,02.01]: w[ITEM_02.01.08,6,02,02.01] - SelQns[ITEM_02.01.08,6,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.10,.,02,02.01]: w[ITEM_02.01.10,.,02,02.01] - SelQns[ITEM_02.01.10,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.11,8,02,02.01]: w[ITEM_02.01.11,8,02,02.01] - SelQns[ITEM_02.01.11,8,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.12,.,02,02.01]: w[ITEM_02.01.12,.,02,02.01] - SelQns[ITEM_02.01.12,.,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.13,8,02,02.01]: w[ITEM_02.01.13,8,02,02.01] - SelQns[ITEM_02.01.13,8,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.14,9,02,02.01]: w[ITEM_02.01.14,9,02,02.01] - SelQns[ITEM_02.01.14,9,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.01.15,9,02,02.01]: w[ITEM_02.01.15,9,02,02.01] - SelQns[ITEM_02.01.15,9,02,02.01,Live] <= 0
+Constraint w1[ITEM_02.02.01,.,02,02.02]: w[ITEM_02.02.01,.,02,02.02] - SelQns[ITEM_02.02.01,.,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.02,.,02,02.02]: w[ITEM_02.02.02,.,02,02.02] - SelQns[ITEM_02.02.02,.,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.03,10,02,02.02]: w[ITEM_02.02.03,10,02,02.02] - SelQns[ITEM_02.02.03,10,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.04,10,02,02.02]: w[ITEM_02.02.04,10,02,02.02] - SelQns[ITEM_02.02.04,10,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.05,.,02,02.02]: w[ITEM_02.02.05,.,02,02.02] - SelQns[ITEM_02.02.05,.,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.06,.,02,02.02]: w[ITEM_02.02.06,.,02,02.02] - SelQns[ITEM_02.02.06,.,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.07,11,02,02.02]: w[ITEM_02.02.07,11,02,02.02] - SelQns[ITEM_02.02.07,11,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.08,11,02,02.02]: w[ITEM_02.02.08,11,02,02.02] - SelQns[ITEM_02.02.08,11,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.09,.,02,02.02]: w[ITEM_02.02.09,.,02,02.02] - SelQns[ITEM_02.02.09,.,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.11,12,02,02.02]: w[ITEM_02.02.11,12,02,02.02] - SelQns[ITEM_02.02.11,12,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.02.10.1,12,02,02.02]: w[ITEM_02.02.10.1,12,02,02.02] - SelQns[ITEM_02.02.10.1,12,02,02.02,Live] <= 0
+Constraint w1[ITEM_02.03.01,13,02,02.03]: w[ITEM_02.03.01,13,02,02.03] - SelQns[ITEM_02.03.01,13,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.02,.,02,02.03]: w[ITEM_02.03.02,.,02,02.03] - SelQns[ITEM_02.03.02,.,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.03,13,02,02.03]: w[ITEM_02.03.03,13,02,02.03] - SelQns[ITEM_02.03.03,13,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.04,14,02,02.03]: w[ITEM_02.03.04,14,02,02.03] - SelQns[ITEM_02.03.04,14,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.05,15,02,02.03]: w[ITEM_02.03.05,15,02,02.03] - SelQns[ITEM_02.03.05,15,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.06,14,02,02.03]: w[ITEM_02.03.06,14,02,02.03] - SelQns[ITEM_02.03.06,14,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.07,15,02,02.03]: w[ITEM_02.03.07,15,02,02.03] - SelQns[ITEM_02.03.07,15,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.08,.,02,02.03]: w[ITEM_02.03.08,.,02,02.03] - SelQns[ITEM_02.03.08,.,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.10,.,02,02.03]: w[ITEM_02.03.10,.,02,02.03] - SelQns[ITEM_02.03.10,.,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.11,.,02,02.03]: w[ITEM_02.03.11,.,02,02.03] - SelQns[ITEM_02.03.11,.,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.03.12,.,02,02.03]: w[ITEM_02.03.12,.,02,02.03] - SelQns[ITEM_02.03.12,.,02,02.03,Live] <= 0
+Constraint w1[ITEM_02.04.01,16,02,02.04]: w[ITEM_02.04.01,16,02,02.04] - SelQns[ITEM_02.04.01,16,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.02,16,02,02.04]: w[ITEM_02.04.02,16,02,02.04] - SelQns[ITEM_02.04.02,16,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.03,.,02,02.04]: w[ITEM_02.04.03,.,02,02.04] - SelQns[ITEM_02.04.03,.,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.04,17,02,02.04]: w[ITEM_02.04.04,17,02,02.04] - SelQns[ITEM_02.04.04,17,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.05,.,02,02.04]: w[ITEM_02.04.05,.,02,02.04] - SelQns[ITEM_02.04.05,.,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.06,.,02,02.04]: w[ITEM_02.04.06,.,02,02.04] - SelQns[ITEM_02.04.06,.,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.07,17,02,02.04]: w[ITEM_02.04.07,17,02,02.04] - SelQns[ITEM_02.04.07,17,02,02.04,Live] <= 0
+Constraint w1[ITEM_02.04.08,.,02,02.04]: w[ITEM_02.04.08,.,02,02.04] - SelQns[ITEM_02.04.08,.,02,02.04,Live] <= 0
+Constraint w1[ITEM_03.01.01,18,03,03.01]: w[ITEM_03.01.01,18,03,03.01] - SelQns[ITEM_03.01.01,18,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.02,18,03,03.01]: w[ITEM_03.01.02,18,03,03.01] - SelQns[ITEM_03.01.02,18,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.03,19,03,03.01]: w[ITEM_03.01.03,19,03,03.01] - SelQns[ITEM_03.01.03,19,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.04,19,03,03.01]: w[ITEM_03.01.04,19,03,03.01] - SelQns[ITEM_03.01.04,19,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.05,.,03,03.01]: w[ITEM_03.01.05,.,03,03.01] - SelQns[ITEM_03.01.05,.,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.06,.,03,03.01]: w[ITEM_03.01.06,.,03,03.01] - SelQns[ITEM_03.01.06,.,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.08,20,03,03.01]: w[ITEM_03.01.08,20,03,03.01] - SelQns[ITEM_03.01.08,20,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.01.09,20,03,03.01]: w[ITEM_03.01.09,20,03,03.01] - SelQns[ITEM_03.01.09,20,03,03.01,Live] <= 0
+Constraint w1[ITEM_03.02.01,.,03,03.02]: w[ITEM_03.02.01,.,03,03.02] - SelQns[ITEM_03.02.01,.,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.03,21,03,03.02]: w[ITEM_03.02.03,21,03,03.02] - SelQns[ITEM_03.02.03,21,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.04,.,03,03.02]: w[ITEM_03.02.04,.,03,03.02] - SelQns[ITEM_03.02.04,.,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.05,21,03,03.02]: w[ITEM_03.02.05,21,03,03.02] - SelQns[ITEM_03.02.05,21,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.06,22,03,03.02]: w[ITEM_03.02.06,22,03,03.02] - SelQns[ITEM_03.02.06,22,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.06.1,22,03,03.02]: w[ITEM_03.02.06.1,22,03,03.02] - SelQns[ITEM_03.02.06.1,22,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.07,.,03,03.02]: w[ITEM_03.02.07,.,03,03.02] - SelQns[ITEM_03.02.07,.,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.08,.,03,03.02]: w[ITEM_03.02.08,.,03,03.02] - SelQns[ITEM_03.02.08,.,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.09,.,03,03.02]: w[ITEM_03.02.09,.,03,03.02] - SelQns[ITEM_03.02.09,.,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.10,23,03,03.02]: w[ITEM_03.02.10,23,03,03.02] - SelQns[ITEM_03.02.10,23,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.11,23,03,03.02]: w[ITEM_03.02.11,23,03,03.02] - SelQns[ITEM_03.02.11,23,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.02.11-A,23,03,03.02]: w[ITEM_03.02.11-A,23,03,03.02] - SelQns[ITEM_03.02.11-A,23,03,03.02,Live] <= 0
+Constraint w1[ITEM_03.03.02,24,03,03.03]: w[ITEM_03.03.02,24,03,03.03] - SelQns[ITEM_03.03.02,24,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.03,.,03,03.03]: w[ITEM_03.03.03,.,03,03.03] - SelQns[ITEM_03.03.03,.,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.04,24,03,03.03]: w[ITEM_03.03.04,24,03,03.03] - SelQns[ITEM_03.03.04,24,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.05,25,03,03.03]: w[ITEM_03.03.05,25,03,03.03] - SelQns[ITEM_03.03.05,25,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.06,.,03,03.03]: w[ITEM_03.03.06,.,03,03.03] - SelQns[ITEM_03.03.06,.,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.07,25,03,03.03]: w[ITEM_03.03.07,25,03,03.03] - SelQns[ITEM_03.03.07,25,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.08,26,03,03.03]: w[ITEM_03.03.08,26,03,03.03] - SelQns[ITEM_03.03.08,26,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.09,.,03,03.03]: w[ITEM_03.03.09,.,03,03.03] - SelQns[ITEM_03.03.09,.,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.03.10,.,03,03.03]: w[ITEM_03.03.10,.,03,03.03] - SelQns[ITEM_03.03.10,.,03,03.03,Live] <= 0
+Constraint w1[ITEM_03.04.01,26,03,03.04]: w[ITEM_03.04.01,26,03,03.04] - SelQns[ITEM_03.04.01,26,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.02,.,03,03.04]: w[ITEM_03.04.02,.,03,03.04] - SelQns[ITEM_03.04.02,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.03,27,03,03.04]: w[ITEM_03.04.03,27,03,03.04] - SelQns[ITEM_03.04.03,27,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.05,27,03,03.04]: w[ITEM_03.04.05,27,03,03.04] - SelQns[ITEM_03.04.05,27,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.06,.,03,03.04]: w[ITEM_03.04.06,.,03,03.04] - SelQns[ITEM_03.04.06,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.07,.,03,03.04]: w[ITEM_03.04.07,.,03,03.04] - SelQns[ITEM_03.04.07,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.10,28,03,03.04]: w[ITEM_03.04.10,28,03,03.04] - SelQns[ITEM_03.04.10,28,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.11,.,03,03.04]: w[ITEM_03.04.11,.,03,03.04] - SelQns[ITEM_03.04.11,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.12,28,03,03.04]: w[ITEM_03.04.12,28,03,03.04] - SelQns[ITEM_03.04.12,28,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.13,.,03,03.04]: w[ITEM_03.04.13,.,03,03.04] - SelQns[ITEM_03.04.13,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.14,.,03,03.04]: w[ITEM_03.04.14,.,03,03.04] - SelQns[ITEM_03.04.14,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.15,.,03,03.04]: w[ITEM_03.04.15,.,03,03.04] - SelQns[ITEM_03.04.15,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_03.04.16,.,03,03.04]: w[ITEM_03.04.16,.,03,03.04] - SelQns[ITEM_03.04.16,.,03,03.04,Live] <= 0
+Constraint w1[ITEM_04.01.01,29,04,04.01]: w[ITEM_04.01.01,29,04,04.01] - SelQns[ITEM_04.01.01,29,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.02,29,04,04.01]: w[ITEM_04.01.02,29,04,04.01] - SelQns[ITEM_04.01.02,29,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.03,30,04,04.01]: w[ITEM_04.01.03,30,04,04.01] - SelQns[ITEM_04.01.03,30,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.04,30,04,04.01]: w[ITEM_04.01.04,30,04,04.01] - SelQns[ITEM_04.01.04,30,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.05,.,04,04.01]: w[ITEM_04.01.05,.,04,04.01] - SelQns[ITEM_04.01.05,.,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.07,.,04,04.01]: w[ITEM_04.01.07,.,04,04.01] - SelQns[ITEM_04.01.07,.,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.01.08,.,04,04.01]: w[ITEM_04.01.08,.,04,04.01] - SelQns[ITEM_04.01.08,.,04,04.01,Live] <= 0
+Constraint w1[ITEM_04.02.01,31,04,04.02]: w[ITEM_04.02.01,31,04,04.02] - SelQns[ITEM_04.02.01,31,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.13,.,04,04.02]: w[ITEM_04.02.13,.,04,04.02] - SelQns[ITEM_04.02.13,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.02,.,04,04.02]: w[ITEM_04.02.02,.,04,04.02] - SelQns[ITEM_04.02.02,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.03,.,04,04.02]: w[ITEM_04.02.03,.,04,04.02] - SelQns[ITEM_04.02.03,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.05,31,04,04.02]: w[ITEM_04.02.05,31,04,04.02] - SelQns[ITEM_04.02.05,31,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.08,.,04,04.02]: w[ITEM_04.02.08,.,04,04.02] - SelQns[ITEM_04.02.08,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.09,.,04,04.02]: w[ITEM_04.02.09,.,04,04.02] - SelQns[ITEM_04.02.09,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.10,32,04,04.02]: w[ITEM_04.02.10,32,04,04.02] - SelQns[ITEM_04.02.10,32,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.10.1,32,04,04.02]: w[ITEM_04.02.10.1,32,04,04.02] - SelQns[ITEM_04.02.10.1,32,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.02.11,.,04,04.02]: w[ITEM_04.02.11,.,04,04.02] - SelQns[ITEM_04.02.11,.,04,04.02,Live] <= 0
+Constraint w1[ITEM_04.03.01,33,04,04.03]: w[ITEM_04.03.01,33,04,04.03] - SelQns[ITEM_04.03.01,33,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.02,33,04,04.03]: w[ITEM_04.03.02,33,04,04.03] - SelQns[ITEM_04.03.02,33,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.03,.,04,04.03]: w[ITEM_04.03.03,.,04,04.03] - SelQns[ITEM_04.03.03,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.05,.,04,04.03]: w[ITEM_04.03.05,.,04,04.03] - SelQns[ITEM_04.03.05,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.06,.,04,04.03]: w[ITEM_04.03.06,.,04,04.03] - SelQns[ITEM_04.03.06,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.07,.,04,04.03]: w[ITEM_04.03.07,.,04,04.03] - SelQns[ITEM_04.03.07,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.08,.,04,04.03]: w[ITEM_04.03.08,.,04,04.03] - SelQns[ITEM_04.03.08,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.03.09,.,04,04.03]: w[ITEM_04.03.09,.,04,04.03] - SelQns[ITEM_04.03.09,.,04,04.03,Live] <= 0
+Constraint w1[ITEM_04.04.01,.,04,04.04]: w[ITEM_04.04.01,.,04,04.04] - SelQns[ITEM_04.04.01,.,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.02,34,04,04.04]: w[ITEM_04.04.02,34,04,04.04] - SelQns[ITEM_04.04.02,34,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.03,34,04,04.04]: w[ITEM_04.04.03,34,04,04.04] - SelQns[ITEM_04.04.03,34,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.04,34,04,04.04]: w[ITEM_04.04.04,34,04,04.04] - SelQns[ITEM_04.04.04,34,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.05,.,04,04.04]: w[ITEM_04.04.05,.,04,04.04] - SelQns[ITEM_04.04.05,.,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.06,35,04,04.04]: w[ITEM_04.04.06,35,04,04.04] - SelQns[ITEM_04.04.06,35,04,04.04,Live] <= 0
+Constraint w1[ITEM_04.04.07,35,04,04.04]: w[ITEM_04.04.07,35,04,04.04] - SelQns[ITEM_04.04.07,35,04,04.04,Live] <= 0
+Constraint w1[ITEM_05.01.01,.,05,05.01]: w[ITEM_05.01.01,.,05,05.01] - SelQns[ITEM_05.01.01,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.02,.,05,05.01]: w[ITEM_05.01.02,.,05,05.01] - SelQns[ITEM_05.01.02,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.03,.,05,05.01]: w[ITEM_05.01.03,.,05,05.01] - SelQns[ITEM_05.01.03,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.04,.,05,05.01]: w[ITEM_05.01.04,.,05,05.01] - SelQns[ITEM_05.01.04,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.05,36,05,05.01]: w[ITEM_05.01.05,36,05,05.01] - SelQns[ITEM_05.01.05,36,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.07,36,05,05.01]: w[ITEM_05.01.07,36,05,05.01] - SelQns[ITEM_05.01.07,36,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.08,.,05,05.01]: w[ITEM_05.01.08,.,05,05.01] - SelQns[ITEM_05.01.08,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.09,.,05,05.01]: w[ITEM_05.01.09,.,05,05.01] - SelQns[ITEM_05.01.09,.,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.11,37,05,05.01]: w[ITEM_05.01.11,37,05,05.01] - SelQns[ITEM_05.01.11,37,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.01.20,37,05,05.01]: w[ITEM_05.01.20,37,05,05.01] - SelQns[ITEM_05.01.20,37,05,05.01,Live] <= 0
+Constraint w1[ITEM_05.02.01,.,05,05.02]: w[ITEM_05.02.01,.,05,05.02] - SelQns[ITEM_05.02.01,.,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.02,38,05,05.02]: w[ITEM_05.02.02,38,05,05.02] - SelQns[ITEM_05.02.02,38,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.03,.,05,05.02]: w[ITEM_05.02.03,.,05,05.02] - SelQns[ITEM_05.02.03,.,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.04,38,05,05.02]: w[ITEM_05.02.04,38,05,05.02] - SelQns[ITEM_05.02.04,38,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.05,39,05,05.02]: w[ITEM_05.02.05,39,05,05.02] - SelQns[ITEM_05.02.05,39,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.06,39,05,05.02]: w[ITEM_05.02.06,39,05,05.02] - SelQns[ITEM_05.02.06,39,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.07,40,05,05.02]: w[ITEM_05.02.07,40,05,05.02] - SelQns[ITEM_05.02.07,40,05,05.02,Live] <= 0
+Constraint w1[ITEM_05.02.08,40,05,05.02]: w[ITEM_05.02.08,40,05,05.02] - SelQns[ITEM_05.02.08,40,05,05.02,Live] <= 0
+Constraint w2[ITEM_01.01.01,.,01,01.01]: w[ITEM_01.01.01,.,01,01.01] - SelQns[ITEM_01.01.01,.,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.02,1,01,01.01]: w[ITEM_01.01.02,1,01,01.01] - SelQns[ITEM_01.01.02,1,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.03,1,01,01.01]: w[ITEM_01.01.03,1,01,01.01] - SelQns[ITEM_01.01.03,1,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.04,1,01,01.01]: w[ITEM_01.01.04,1,01,01.01] - SelQns[ITEM_01.01.04,1,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.06,2,01,01.01]: w[ITEM_01.01.06,2,01,01.01] - SelQns[ITEM_01.01.06,2,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.06.1,2,01,01.01]: w[ITEM_01.01.06.1,2,01,01.01] - SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.07,.,01,01.01]: w[ITEM_01.01.07,.,01,01.01] - SelQns[ITEM_01.01.07,.,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.08,.,01,01.01]: w[ITEM_01.01.08,.,01,01.01] - SelQns[ITEM_01.01.08,.,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.09,.,01,01.01]: w[ITEM_01.01.09,.,01,01.01] - SelQns[ITEM_01.01.09,.,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.01.10,.,01,01.01]: w[ITEM_01.01.10,.,01,01.01] - SelQns[ITEM_01.01.10,.,01,01.01,Practice] <= 0
+Constraint w2[ITEM_01.02.01,.,01,01.02]: w[ITEM_01.02.01,.,01,01.02] - SelQns[ITEM_01.02.01,.,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.02,.,01,01.02]: w[ITEM_01.02.02,.,01,01.02] - SelQns[ITEM_01.02.02,.,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.03,3,01,01.02]: w[ITEM_01.02.03,3,01,01.02] - SelQns[ITEM_01.02.03,3,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.04,3,01,01.02]: w[ITEM_01.02.04,3,01,01.02] - SelQns[ITEM_01.02.04,3,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.05,4,01,01.02]: w[ITEM_01.02.05,4,01,01.02] - SelQns[ITEM_01.02.05,4,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.06,4,01,01.02]: w[ITEM_01.02.06,4,01,01.02] - SelQns[ITEM_01.02.06,4,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.07,5,01,01.02]: w[ITEM_01.02.07,5,01,01.02] - SelQns[ITEM_01.02.07,5,01,01.02,Practice] <= 0
+Constraint w2[ITEM_01.02.08,5,01,01.02]: w[ITEM_01.02.08,5,01,01.02] - SelQns[ITEM_01.02.08,5,01,01.02,Practice] <= 0
+Constraint w2[ITEM_02.01.01,.,02,02.01]: w[ITEM_02.01.01,.,02,02.01] - SelQns[ITEM_02.01.01,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.02,.,02,02.01]: w[ITEM_02.01.02,.,02,02.01] - SelQns[ITEM_02.01.02,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.03,.,02,02.01]: w[ITEM_02.01.03,.,02,02.01] - SelQns[ITEM_02.01.03,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.04,.,02,02.01]: w[ITEM_02.01.04,.,02,02.01] - SelQns[ITEM_02.01.04,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.05,7,02,02.01]: w[ITEM_02.01.05,7,02,02.01] - SelQns[ITEM_02.01.05,7,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.06,6,02,02.01]: w[ITEM_02.01.06,6,02,02.01] - SelQns[ITEM_02.01.06,6,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.07,7,02,02.01]: w[ITEM_02.01.07,7,02,02.01] - SelQns[ITEM_02.01.07,7,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.08,6,02,02.01]: w[ITEM_02.01.08,6,02,02.01] - SelQns[ITEM_02.01.08,6,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.10,.,02,02.01]: w[ITEM_02.01.10,.,02,02.01] - SelQns[ITEM_02.01.10,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.11,8,02,02.01]: w[ITEM_02.01.11,8,02,02.01] - SelQns[ITEM_02.01.11,8,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.12,.,02,02.01]: w[ITEM_02.01.12,.,02,02.01] - SelQns[ITEM_02.01.12,.,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.13,8,02,02.01]: w[ITEM_02.01.13,8,02,02.01] - SelQns[ITEM_02.01.13,8,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.14,9,02,02.01]: w[ITEM_02.01.14,9,02,02.01] - SelQns[ITEM_02.01.14,9,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.01.15,9,02,02.01]: w[ITEM_02.01.15,9,02,02.01] - SelQns[ITEM_02.01.15,9,02,02.01,Practice] <= 0
+Constraint w2[ITEM_02.02.01,.,02,02.02]: w[ITEM_02.02.01,.,02,02.02] - SelQns[ITEM_02.02.01,.,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.02,.,02,02.02]: w[ITEM_02.02.02,.,02,02.02] - SelQns[ITEM_02.02.02,.,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.03,10,02,02.02]: w[ITEM_02.02.03,10,02,02.02] - SelQns[ITEM_02.02.03,10,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.04,10,02,02.02]: w[ITEM_02.02.04,10,02,02.02] - SelQns[ITEM_02.02.04,10,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.05,.,02,02.02]: w[ITEM_02.02.05,.,02,02.02] - SelQns[ITEM_02.02.05,.,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.06,.,02,02.02]: w[ITEM_02.02.06,.,02,02.02] - SelQns[ITEM_02.02.06,.,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.07,11,02,02.02]: w[ITEM_02.02.07,11,02,02.02] - SelQns[ITEM_02.02.07,11,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.08,11,02,02.02]: w[ITEM_02.02.08,11,02,02.02] - SelQns[ITEM_02.02.08,11,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.09,.,02,02.02]: w[ITEM_02.02.09,.,02,02.02] - SelQns[ITEM_02.02.09,.,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.11,12,02,02.02]: w[ITEM_02.02.11,12,02,02.02] - SelQns[ITEM_02.02.11,12,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.02.10.1,12,02,02.02]: w[ITEM_02.02.10.1,12,02,02.02] - SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] <= 0
+Constraint w2[ITEM_02.03.01,13,02,02.03]: w[ITEM_02.03.01,13,02,02.03] - SelQns[ITEM_02.03.01,13,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.02,.,02,02.03]: w[ITEM_02.03.02,.,02,02.03] - SelQns[ITEM_02.03.02,.,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.03,13,02,02.03]: w[ITEM_02.03.03,13,02,02.03] - SelQns[ITEM_02.03.03,13,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.04,14,02,02.03]: w[ITEM_02.03.04,14,02,02.03] - SelQns[ITEM_02.03.04,14,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.05,15,02,02.03]: w[ITEM_02.03.05,15,02,02.03] - SelQns[ITEM_02.03.05,15,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.06,14,02,02.03]: w[ITEM_02.03.06,14,02,02.03] - SelQns[ITEM_02.03.06,14,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.07,15,02,02.03]: w[ITEM_02.03.07,15,02,02.03] - SelQns[ITEM_02.03.07,15,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.08,.,02,02.03]: w[ITEM_02.03.08,.,02,02.03] - SelQns[ITEM_02.03.08,.,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.10,.,02,02.03]: w[ITEM_02.03.10,.,02,02.03] - SelQns[ITEM_02.03.10,.,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.11,.,02,02.03]: w[ITEM_02.03.11,.,02,02.03] - SelQns[ITEM_02.03.11,.,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.03.12,.,02,02.03]: w[ITEM_02.03.12,.,02,02.03] - SelQns[ITEM_02.03.12,.,02,02.03,Practice] <= 0
+Constraint w2[ITEM_02.04.01,16,02,02.04]: w[ITEM_02.04.01,16,02,02.04] - SelQns[ITEM_02.04.01,16,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.02,16,02,02.04]: w[ITEM_02.04.02,16,02,02.04] - SelQns[ITEM_02.04.02,16,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.03,.,02,02.04]: w[ITEM_02.04.03,.,02,02.04] - SelQns[ITEM_02.04.03,.,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.04,17,02,02.04]: w[ITEM_02.04.04,17,02,02.04] - SelQns[ITEM_02.04.04,17,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.05,.,02,02.04]: w[ITEM_02.04.05,.,02,02.04] - SelQns[ITEM_02.04.05,.,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.06,.,02,02.04]: w[ITEM_02.04.06,.,02,02.04] - SelQns[ITEM_02.04.06,.,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.07,17,02,02.04]: w[ITEM_02.04.07,17,02,02.04] - SelQns[ITEM_02.04.07,17,02,02.04,Practice] <= 0
+Constraint w2[ITEM_02.04.08,.,02,02.04]: w[ITEM_02.04.08,.,02,02.04] - SelQns[ITEM_02.04.08,.,02,02.04,Practice] <= 0
+Constraint w2[ITEM_03.01.01,18,03,03.01]: w[ITEM_03.01.01,18,03,03.01] - SelQns[ITEM_03.01.01,18,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.02,18,03,03.01]: w[ITEM_03.01.02,18,03,03.01] - SelQns[ITEM_03.01.02,18,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.03,19,03,03.01]: w[ITEM_03.01.03,19,03,03.01] - SelQns[ITEM_03.01.03,19,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.04,19,03,03.01]: w[ITEM_03.01.04,19,03,03.01] - SelQns[ITEM_03.01.04,19,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.05,.,03,03.01]: w[ITEM_03.01.05,.,03,03.01] - SelQns[ITEM_03.01.05,.,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.06,.,03,03.01]: w[ITEM_03.01.06,.,03,03.01] - SelQns[ITEM_03.01.06,.,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.08,20,03,03.01]: w[ITEM_03.01.08,20,03,03.01] - SelQns[ITEM_03.01.08,20,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.01.09,20,03,03.01]: w[ITEM_03.01.09,20,03,03.01] - SelQns[ITEM_03.01.09,20,03,03.01,Practice] <= 0
+Constraint w2[ITEM_03.02.01,.,03,03.02]: w[ITEM_03.02.01,.,03,03.02] - SelQns[ITEM_03.02.01,.,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.03,21,03,03.02]: w[ITEM_03.02.03,21,03,03.02] - SelQns[ITEM_03.02.03,21,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.04,.,03,03.02]: w[ITEM_03.02.04,.,03,03.02] - SelQns[ITEM_03.02.04,.,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.05,21,03,03.02]: w[ITEM_03.02.05,21,03,03.02] - SelQns[ITEM_03.02.05,21,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.06,22,03,03.02]: w[ITEM_03.02.06,22,03,03.02] - SelQns[ITEM_03.02.06,22,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.06.1,22,03,03.02]: w[ITEM_03.02.06.1,22,03,03.02] - SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.07,.,03,03.02]: w[ITEM_03.02.07,.,03,03.02] - SelQns[ITEM_03.02.07,.,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.08,.,03,03.02]: w[ITEM_03.02.08,.,03,03.02] - SelQns[ITEM_03.02.08,.,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.09,.,03,03.02]: w[ITEM_03.02.09,.,03,03.02] - SelQns[ITEM_03.02.09,.,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.10,23,03,03.02]: w[ITEM_03.02.10,23,03,03.02] - SelQns[ITEM_03.02.10,23,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.11,23,03,03.02]: w[ITEM_03.02.11,23,03,03.02] - SelQns[ITEM_03.02.11,23,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.02.11-A,23,03,03.02]: w[ITEM_03.02.11-A,23,03,03.02] - SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] <= 0
+Constraint w2[ITEM_03.03.02,24,03,03.03]: w[ITEM_03.03.02,24,03,03.03] - SelQns[ITEM_03.03.02,24,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.03,.,03,03.03]: w[ITEM_03.03.03,.,03,03.03] - SelQns[ITEM_03.03.03,.,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.04,24,03,03.03]: w[ITEM_03.03.04,24,03,03.03] - SelQns[ITEM_03.03.04,24,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.05,25,03,03.03]: w[ITEM_03.03.05,25,03,03.03] - SelQns[ITEM_03.03.05,25,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.06,.,03,03.03]: w[ITEM_03.03.06,.,03,03.03] - SelQns[ITEM_03.03.06,.,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.07,25,03,03.03]: w[ITEM_03.03.07,25,03,03.03] - SelQns[ITEM_03.03.07,25,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.08,26,03,03.03]: w[ITEM_03.03.08,26,03,03.03] - SelQns[ITEM_03.03.08,26,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.09,.,03,03.03]: w[ITEM_03.03.09,.,03,03.03] - SelQns[ITEM_03.03.09,.,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.03.10,.,03,03.03]: w[ITEM_03.03.10,.,03,03.03] - SelQns[ITEM_03.03.10,.,03,03.03,Practice] <= 0
+Constraint w2[ITEM_03.04.01,26,03,03.04]: w[ITEM_03.04.01,26,03,03.04] - SelQns[ITEM_03.04.01,26,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.02,.,03,03.04]: w[ITEM_03.04.02,.,03,03.04] - SelQns[ITEM_03.04.02,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.03,27,03,03.04]: w[ITEM_03.04.03,27,03,03.04] - SelQns[ITEM_03.04.03,27,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.05,27,03,03.04]: w[ITEM_03.04.05,27,03,03.04] - SelQns[ITEM_03.04.05,27,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.06,.,03,03.04]: w[ITEM_03.04.06,.,03,03.04] - SelQns[ITEM_03.04.06,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.07,.,03,03.04]: w[ITEM_03.04.07,.,03,03.04] - SelQns[ITEM_03.04.07,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.10,28,03,03.04]: w[ITEM_03.04.10,28,03,03.04] - SelQns[ITEM_03.04.10,28,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.11,.,03,03.04]: w[ITEM_03.04.11,.,03,03.04] - SelQns[ITEM_03.04.11,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.12,28,03,03.04]: w[ITEM_03.04.12,28,03,03.04] - SelQns[ITEM_03.04.12,28,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.13,.,03,03.04]: w[ITEM_03.04.13,.,03,03.04] - SelQns[ITEM_03.04.13,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.14,.,03,03.04]: w[ITEM_03.04.14,.,03,03.04] - SelQns[ITEM_03.04.14,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.15,.,03,03.04]: w[ITEM_03.04.15,.,03,03.04] - SelQns[ITEM_03.04.15,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_03.04.16,.,03,03.04]: w[ITEM_03.04.16,.,03,03.04] - SelQns[ITEM_03.04.16,.,03,03.04,Practice] <= 0
+Constraint w2[ITEM_04.01.01,29,04,04.01]: w[ITEM_04.01.01,29,04,04.01] - SelQns[ITEM_04.01.01,29,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.02,29,04,04.01]: w[ITEM_04.01.02,29,04,04.01] - SelQns[ITEM_04.01.02,29,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.03,30,04,04.01]: w[ITEM_04.01.03,30,04,04.01] - SelQns[ITEM_04.01.03,30,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.04,30,04,04.01]: w[ITEM_04.01.04,30,04,04.01] - SelQns[ITEM_04.01.04,30,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.05,.,04,04.01]: w[ITEM_04.01.05,.,04,04.01] - SelQns[ITEM_04.01.05,.,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.07,.,04,04.01]: w[ITEM_04.01.07,.,04,04.01] - SelQns[ITEM_04.01.07,.,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.01.08,.,04,04.01]: w[ITEM_04.01.08,.,04,04.01] - SelQns[ITEM_04.01.08,.,04,04.01,Practice] <= 0
+Constraint w2[ITEM_04.02.01,31,04,04.02]: w[ITEM_04.02.01,31,04,04.02] - SelQns[ITEM_04.02.01,31,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.13,.,04,04.02]: w[ITEM_04.02.13,.,04,04.02] - SelQns[ITEM_04.02.13,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.02,.,04,04.02]: w[ITEM_04.02.02,.,04,04.02] - SelQns[ITEM_04.02.02,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.03,.,04,04.02]: w[ITEM_04.02.03,.,04,04.02] - SelQns[ITEM_04.02.03,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.05,31,04,04.02]: w[ITEM_04.02.05,31,04,04.02] - SelQns[ITEM_04.02.05,31,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.08,.,04,04.02]: w[ITEM_04.02.08,.,04,04.02] - SelQns[ITEM_04.02.08,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.09,.,04,04.02]: w[ITEM_04.02.09,.,04,04.02] - SelQns[ITEM_04.02.09,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.10,32,04,04.02]: w[ITEM_04.02.10,32,04,04.02] - SelQns[ITEM_04.02.10,32,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.10.1,32,04,04.02]: w[ITEM_04.02.10.1,32,04,04.02] - SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.02.11,.,04,04.02]: w[ITEM_04.02.11,.,04,04.02] - SelQns[ITEM_04.02.11,.,04,04.02,Practice] <= 0
+Constraint w2[ITEM_04.03.01,33,04,04.03]: w[ITEM_04.03.01,33,04,04.03] - SelQns[ITEM_04.03.01,33,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.02,33,04,04.03]: w[ITEM_04.03.02,33,04,04.03] - SelQns[ITEM_04.03.02,33,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.03,.,04,04.03]: w[ITEM_04.03.03,.,04,04.03] - SelQns[ITEM_04.03.03,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.05,.,04,04.03]: w[ITEM_04.03.05,.,04,04.03] - SelQns[ITEM_04.03.05,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.06,.,04,04.03]: w[ITEM_04.03.06,.,04,04.03] - SelQns[ITEM_04.03.06,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.07,.,04,04.03]: w[ITEM_04.03.07,.,04,04.03] - SelQns[ITEM_04.03.07,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.08,.,04,04.03]: w[ITEM_04.03.08,.,04,04.03] - SelQns[ITEM_04.03.08,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.03.09,.,04,04.03]: w[ITEM_04.03.09,.,04,04.03] - SelQns[ITEM_04.03.09,.,04,04.03,Practice] <= 0
+Constraint w2[ITEM_04.04.01,.,04,04.04]: w[ITEM_04.04.01,.,04,04.04] - SelQns[ITEM_04.04.01,.,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.02,34,04,04.04]: w[ITEM_04.04.02,34,04,04.04] - SelQns[ITEM_04.04.02,34,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.03,34,04,04.04]: w[ITEM_04.04.03,34,04,04.04] - SelQns[ITEM_04.04.03,34,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.04,34,04,04.04]: w[ITEM_04.04.04,34,04,04.04] - SelQns[ITEM_04.04.04,34,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.05,.,04,04.04]: w[ITEM_04.04.05,.,04,04.04] - SelQns[ITEM_04.04.05,.,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.06,35,04,04.04]: w[ITEM_04.04.06,35,04,04.04] - SelQns[ITEM_04.04.06,35,04,04.04,Practice] <= 0
+Constraint w2[ITEM_04.04.07,35,04,04.04]: w[ITEM_04.04.07,35,04,04.04] - SelQns[ITEM_04.04.07,35,04,04.04,Practice] <= 0
+Constraint w2[ITEM_05.01.01,.,05,05.01]: w[ITEM_05.01.01,.,05,05.01] - SelQns[ITEM_05.01.01,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.02,.,05,05.01]: w[ITEM_05.01.02,.,05,05.01] - SelQns[ITEM_05.01.02,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.03,.,05,05.01]: w[ITEM_05.01.03,.,05,05.01] - SelQns[ITEM_05.01.03,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.04,.,05,05.01]: w[ITEM_05.01.04,.,05,05.01] - SelQns[ITEM_05.01.04,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.05,36,05,05.01]: w[ITEM_05.01.05,36,05,05.01] - SelQns[ITEM_05.01.05,36,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.07,36,05,05.01]: w[ITEM_05.01.07,36,05,05.01] - SelQns[ITEM_05.01.07,36,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.08,.,05,05.01]: w[ITEM_05.01.08,.,05,05.01] - SelQns[ITEM_05.01.08,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.09,.,05,05.01]: w[ITEM_05.01.09,.,05,05.01] - SelQns[ITEM_05.01.09,.,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.11,37,05,05.01]: w[ITEM_05.01.11,37,05,05.01] - SelQns[ITEM_05.01.11,37,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.01.20,37,05,05.01]: w[ITEM_05.01.20,37,05,05.01] - SelQns[ITEM_05.01.20,37,05,05.01,Practice] <= 0
+Constraint w2[ITEM_05.02.01,.,05,05.02]: w[ITEM_05.02.01,.,05,05.02] - SelQns[ITEM_05.02.01,.,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.02,38,05,05.02]: w[ITEM_05.02.02,38,05,05.02] - SelQns[ITEM_05.02.02,38,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.03,.,05,05.02]: w[ITEM_05.02.03,.,05,05.02] - SelQns[ITEM_05.02.03,.,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.04,38,05,05.02]: w[ITEM_05.02.04,38,05,05.02] - SelQns[ITEM_05.02.04,38,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.05,39,05,05.02]: w[ITEM_05.02.05,39,05,05.02] - SelQns[ITEM_05.02.05,39,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.06,39,05,05.02]: w[ITEM_05.02.06,39,05,05.02] - SelQns[ITEM_05.02.06,39,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.07,40,05,05.02]: w[ITEM_05.02.07,40,05,05.02] - SelQns[ITEM_05.02.07,40,05,05.02,Practice] <= 0
+Constraint w2[ITEM_05.02.08,40,05,05.02]: w[ITEM_05.02.08,40,05,05.02] - SelQns[ITEM_05.02.08,40,05,05.02,Practice] <= 0
+Constraint w3[ITEM_01.01.01,.,01,01.01]: w[ITEM_01.01.01,.,01,01.01] - SelQns[ITEM_01.01.01,.,01,01.01,Live] - SelQns[ITEM_01.01.01,.,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.02,1,01,01.01]: w[ITEM_01.01.02,1,01,01.01] - SelQns[ITEM_01.01.02,1,01,01.01,Live] - SelQns[ITEM_01.01.02,1,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.03,1,01,01.01]: w[ITEM_01.01.03,1,01,01.01] - SelQns[ITEM_01.01.03,1,01,01.01,Live] - SelQns[ITEM_01.01.03,1,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.04,1,01,01.01]: w[ITEM_01.01.04,1,01,01.01] - SelQns[ITEM_01.01.04,1,01,01.01,Live] - SelQns[ITEM_01.01.04,1,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.06,2,01,01.01]: w[ITEM_01.01.06,2,01,01.01] - SelQns[ITEM_01.01.06,2,01,01.01,Live] - SelQns[ITEM_01.01.06,2,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.06.1,2,01,01.01]: w[ITEM_01.01.06.1,2,01,01.01] - SelQns[ITEM_01.01.06.1,2,01,01.01,Live] - SelQns[ITEM_01.01.06.1,2,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.07,.,01,01.01]: w[ITEM_01.01.07,.,01,01.01] - SelQns[ITEM_01.01.07,.,01,01.01,Live] - SelQns[ITEM_01.01.07,.,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.08,.,01,01.01]: w[ITEM_01.01.08,.,01,01.01] - SelQns[ITEM_01.01.08,.,01,01.01,Live] - SelQns[ITEM_01.01.08,.,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.09,.,01,01.01]: w[ITEM_01.01.09,.,01,01.01] - SelQns[ITEM_01.01.09,.,01,01.01,Live] - SelQns[ITEM_01.01.09,.,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.01.10,.,01,01.01]: w[ITEM_01.01.10,.,01,01.01] - SelQns[ITEM_01.01.10,.,01,01.01,Live] - SelQns[ITEM_01.01.10,.,01,01.01,Practice] >= -1
+Constraint w3[ITEM_01.02.01,.,01,01.02]: w[ITEM_01.02.01,.,01,01.02] - SelQns[ITEM_01.02.01,.,01,01.02,Live] - SelQns[ITEM_01.02.01,.,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.02,.,01,01.02]: w[ITEM_01.02.02,.,01,01.02] - SelQns[ITEM_01.02.02,.,01,01.02,Live] - SelQns[ITEM_01.02.02,.,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.03,3,01,01.02]: w[ITEM_01.02.03,3,01,01.02] - SelQns[ITEM_01.02.03,3,01,01.02,Live] - SelQns[ITEM_01.02.03,3,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.04,3,01,01.02]: w[ITEM_01.02.04,3,01,01.02] - SelQns[ITEM_01.02.04,3,01,01.02,Live] - SelQns[ITEM_01.02.04,3,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.05,4,01,01.02]: w[ITEM_01.02.05,4,01,01.02] - SelQns[ITEM_01.02.05,4,01,01.02,Live] - SelQns[ITEM_01.02.05,4,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.06,4,01,01.02]: w[ITEM_01.02.06,4,01,01.02] - SelQns[ITEM_01.02.06,4,01,01.02,Live] - SelQns[ITEM_01.02.06,4,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.07,5,01,01.02]: w[ITEM_01.02.07,5,01,01.02] - SelQns[ITEM_01.02.07,5,01,01.02,Live] - SelQns[ITEM_01.02.07,5,01,01.02,Practice] >= -1
+Constraint w3[ITEM_01.02.08,5,01,01.02]: w[ITEM_01.02.08,5,01,01.02] - SelQns[ITEM_01.02.08,5,01,01.02,Live] - SelQns[ITEM_01.02.08,5,01,01.02,Practice] >= -1
+Constraint w3[ITEM_02.01.01,.,02,02.01]: w[ITEM_02.01.01,.,02,02.01] - SelQns[ITEM_02.01.01,.,02,02.01,Live] - SelQns[ITEM_02.01.01,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.02,.,02,02.01]: w[ITEM_02.01.02,.,02,02.01] - SelQns[ITEM_02.01.02,.,02,02.01,Live] - SelQns[ITEM_02.01.02,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.03,.,02,02.01]: w[ITEM_02.01.03,.,02,02.01] - SelQns[ITEM_02.01.03,.,02,02.01,Live] - SelQns[ITEM_02.01.03,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.04,.,02,02.01]: w[ITEM_02.01.04,.,02,02.01] - SelQns[ITEM_02.01.04,.,02,02.01,Live] - SelQns[ITEM_02.01.04,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.05,7,02,02.01]: w[ITEM_02.01.05,7,02,02.01] - SelQns[ITEM_02.01.05,7,02,02.01,Live] - SelQns[ITEM_02.01.05,7,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.06,6,02,02.01]: w[ITEM_02.01.06,6,02,02.01] - SelQns[ITEM_02.01.06,6,02,02.01,Live] - SelQns[ITEM_02.01.06,6,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.07,7,02,02.01]: w[ITEM_02.01.07,7,02,02.01] - SelQns[ITEM_02.01.07,7,02,02.01,Live] - SelQns[ITEM_02.01.07,7,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.08,6,02,02.01]: w[ITEM_02.01.08,6,02,02.01] - SelQns[ITEM_02.01.08,6,02,02.01,Live] - SelQns[ITEM_02.01.08,6,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.10,.,02,02.01]: w[ITEM_02.01.10,.,02,02.01] - SelQns[ITEM_02.01.10,.,02,02.01,Live] - SelQns[ITEM_02.01.10,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.11,8,02,02.01]: w[ITEM_02.01.11,8,02,02.01] - SelQns[ITEM_02.01.11,8,02,02.01,Live] - SelQns[ITEM_02.01.11,8,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.12,.,02,02.01]: w[ITEM_02.01.12,.,02,02.01] - SelQns[ITEM_02.01.12,.,02,02.01,Live] - SelQns[ITEM_02.01.12,.,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.13,8,02,02.01]: w[ITEM_02.01.13,8,02,02.01] - SelQns[ITEM_02.01.13,8,02,02.01,Live] - SelQns[ITEM_02.01.13,8,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.14,9,02,02.01]: w[ITEM_02.01.14,9,02,02.01] - SelQns[ITEM_02.01.14,9,02,02.01,Live] - SelQns[ITEM_02.01.14,9,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.01.15,9,02,02.01]: w[ITEM_02.01.15,9,02,02.01] - SelQns[ITEM_02.01.15,9,02,02.01,Live] - SelQns[ITEM_02.01.15,9,02,02.01,Practice] >= -1
+Constraint w3[ITEM_02.02.01,.,02,02.02]: w[ITEM_02.02.01,.,02,02.02] - SelQns[ITEM_02.02.01,.,02,02.02,Live] - SelQns[ITEM_02.02.01,.,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.02,.,02,02.02]: w[ITEM_02.02.02,.,02,02.02] - SelQns[ITEM_02.02.02,.,02,02.02,Live] - SelQns[ITEM_02.02.02,.,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.03,10,02,02.02]: w[ITEM_02.02.03,10,02,02.02] - SelQns[ITEM_02.02.03,10,02,02.02,Live] - SelQns[ITEM_02.02.03,10,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.04,10,02,02.02]: w[ITEM_02.02.04,10,02,02.02] - SelQns[ITEM_02.02.04,10,02,02.02,Live] - SelQns[ITEM_02.02.04,10,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.05,.,02,02.02]: w[ITEM_02.02.05,.,02,02.02] - SelQns[ITEM_02.02.05,.,02,02.02,Live] - SelQns[ITEM_02.02.05,.,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.06,.,02,02.02]: w[ITEM_02.02.06,.,02,02.02] - SelQns[ITEM_02.02.06,.,02,02.02,Live] - SelQns[ITEM_02.02.06,.,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.07,11,02,02.02]: w[ITEM_02.02.07,11,02,02.02] - SelQns[ITEM_02.02.07,11,02,02.02,Live] - SelQns[ITEM_02.02.07,11,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.08,11,02,02.02]: w[ITEM_02.02.08,11,02,02.02] - SelQns[ITEM_02.02.08,11,02,02.02,Live] - SelQns[ITEM_02.02.08,11,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.09,.,02,02.02]: w[ITEM_02.02.09,.,02,02.02] - SelQns[ITEM_02.02.09,.,02,02.02,Live] - SelQns[ITEM_02.02.09,.,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.11,12,02,02.02]: w[ITEM_02.02.11,12,02,02.02] - SelQns[ITEM_02.02.11,12,02,02.02,Live] - SelQns[ITEM_02.02.11,12,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.02.10.1,12,02,02.02]: w[ITEM_02.02.10.1,12,02,02.02] - SelQns[ITEM_02.02.10.1,12,02,02.02,Live] - SelQns[ITEM_02.02.10.1,12,02,02.02,Practice] >= -1
+Constraint w3[ITEM_02.03.01,13,02,02.03]: w[ITEM_02.03.01,13,02,02.03] - SelQns[ITEM_02.03.01,13,02,02.03,Live] - SelQns[ITEM_02.03.01,13,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.02,.,02,02.03]: w[ITEM_02.03.02,.,02,02.03] - SelQns[ITEM_02.03.02,.,02,02.03,Live] - SelQns[ITEM_02.03.02,.,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.03,13,02,02.03]: w[ITEM_02.03.03,13,02,02.03] - SelQns[ITEM_02.03.03,13,02,02.03,Live] - SelQns[ITEM_02.03.03,13,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.04,14,02,02.03]: w[ITEM_02.03.04,14,02,02.03] - SelQns[ITEM_02.03.04,14,02,02.03,Live] - SelQns[ITEM_02.03.04,14,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.05,15,02,02.03]: w[ITEM_02.03.05,15,02,02.03] - SelQns[ITEM_02.03.05,15,02,02.03,Live] - SelQns[ITEM_02.03.05,15,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.06,14,02,02.03]: w[ITEM_02.03.06,14,02,02.03] - SelQns[ITEM_02.03.06,14,02,02.03,Live] - SelQns[ITEM_02.03.06,14,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.07,15,02,02.03]: w[ITEM_02.03.07,15,02,02.03] - SelQns[ITEM_02.03.07,15,02,02.03,Live] - SelQns[ITEM_02.03.07,15,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.08,.,02,02.03]: w[ITEM_02.03.08,.,02,02.03] - SelQns[ITEM_02.03.08,.,02,02.03,Live] - SelQns[ITEM_02.03.08,.,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.10,.,02,02.03]: w[ITEM_02.03.10,.,02,02.03] - SelQns[ITEM_02.03.10,.,02,02.03,Live] - SelQns[ITEM_02.03.10,.,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.11,.,02,02.03]: w[ITEM_02.03.11,.,02,02.03] - SelQns[ITEM_02.03.11,.,02,02.03,Live] - SelQns[ITEM_02.03.11,.,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.03.12,.,02,02.03]: w[ITEM_02.03.12,.,02,02.03] - SelQns[ITEM_02.03.12,.,02,02.03,Live] - SelQns[ITEM_02.03.12,.,02,02.03,Practice] >= -1
+Constraint w3[ITEM_02.04.01,16,02,02.04]: w[ITEM_02.04.01,16,02,02.04] - SelQns[ITEM_02.04.01,16,02,02.04,Live] - SelQns[ITEM_02.04.01,16,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.02,16,02,02.04]: w[ITEM_02.04.02,16,02,02.04] - SelQns[ITEM_02.04.02,16,02,02.04,Live] - SelQns[ITEM_02.04.02,16,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.03,.,02,02.04]: w[ITEM_02.04.03,.,02,02.04] - SelQns[ITEM_02.04.03,.,02,02.04,Live] - SelQns[ITEM_02.04.03,.,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.04,17,02,02.04]: w[ITEM_02.04.04,17,02,02.04] - SelQns[ITEM_02.04.04,17,02,02.04,Live] - SelQns[ITEM_02.04.04,17,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.05,.,02,02.04]: w[ITEM_02.04.05,.,02,02.04] - SelQns[ITEM_02.04.05,.,02,02.04,Live] - SelQns[ITEM_02.04.05,.,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.06,.,02,02.04]: w[ITEM_02.04.06,.,02,02.04] - SelQns[ITEM_02.04.06,.,02,02.04,Live] - SelQns[ITEM_02.04.06,.,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.07,17,02,02.04]: w[ITEM_02.04.07,17,02,02.04] - SelQns[ITEM_02.04.07,17,02,02.04,Live] - SelQns[ITEM_02.04.07,17,02,02.04,Practice] >= -1
+Constraint w3[ITEM_02.04.08,.,02,02.04]: w[ITEM_02.04.08,.,02,02.04] - SelQns[ITEM_02.04.08,.,02,02.04,Live] - SelQns[ITEM_02.04.08,.,02,02.04,Practice] >= -1
+Constraint w3[ITEM_03.01.01,18,03,03.01]: w[ITEM_03.01.01,18,03,03.01] - SelQns[ITEM_03.01.01,18,03,03.01,Live] - SelQns[ITEM_03.01.01,18,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.02,18,03,03.01]: w[ITEM_03.01.02,18,03,03.01] - SelQns[ITEM_03.01.02,18,03,03.01,Live] - SelQns[ITEM_03.01.02,18,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.03,19,03,03.01]: w[ITEM_03.01.03,19,03,03.01] - SelQns[ITEM_03.01.03,19,03,03.01,Live] - SelQns[ITEM_03.01.03,19,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.04,19,03,03.01]: w[ITEM_03.01.04,19,03,03.01] - SelQns[ITEM_03.01.04,19,03,03.01,Live] - SelQns[ITEM_03.01.04,19,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.05,.,03,03.01]: w[ITEM_03.01.05,.,03,03.01] - SelQns[ITEM_03.01.05,.,03,03.01,Live] - SelQns[ITEM_03.01.05,.,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.06,.,03,03.01]: w[ITEM_03.01.06,.,03,03.01] - SelQns[ITEM_03.01.06,.,03,03.01,Live] - SelQns[ITEM_03.01.06,.,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.08,20,03,03.01]: w[ITEM_03.01.08,20,03,03.01] - SelQns[ITEM_03.01.08,20,03,03.01,Live] - SelQns[ITEM_03.01.08,20,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.01.09,20,03,03.01]: w[ITEM_03.01.09,20,03,03.01] - SelQns[ITEM_03.01.09,20,03,03.01,Live] - SelQns[ITEM_03.01.09,20,03,03.01,Practice] >= -1
+Constraint w3[ITEM_03.02.01,.,03,03.02]: w[ITEM_03.02.01,.,03,03.02] - SelQns[ITEM_03.02.01,.,03,03.02,Live] - SelQns[ITEM_03.02.01,.,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.03,21,03,03.02]: w[ITEM_03.02.03,21,03,03.02] - SelQns[ITEM_03.02.03,21,03,03.02,Live] - SelQns[ITEM_03.02.03,21,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.04,.,03,03.02]: w[ITEM_03.02.04,.,03,03.02] - SelQns[ITEM_03.02.04,.,03,03.02,Live] - SelQns[ITEM_03.02.04,.,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.05,21,03,03.02]: w[ITEM_03.02.05,21,03,03.02] - SelQns[ITEM_03.02.05,21,03,03.02,Live] - SelQns[ITEM_03.02.05,21,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.06,22,03,03.02]: w[ITEM_03.02.06,22,03,03.02] - SelQns[ITEM_03.02.06,22,03,03.02,Live] - SelQns[ITEM_03.02.06,22,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.06.1,22,03,03.02]: w[ITEM_03.02.06.1,22,03,03.02] - SelQns[ITEM_03.02.06.1,22,03,03.02,Live] - SelQns[ITEM_03.02.06.1,22,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.07,.,03,03.02]: w[ITEM_03.02.07,.,03,03.02] - SelQns[ITEM_03.02.07,.,03,03.02,Live] - SelQns[ITEM_03.02.07,.,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.08,.,03,03.02]: w[ITEM_03.02.08,.,03,03.02] - SelQns[ITEM_03.02.08,.,03,03.02,Live] - SelQns[ITEM_03.02.08,.,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.09,.,03,03.02]: w[ITEM_03.02.09,.,03,03.02] - SelQns[ITEM_03.02.09,.,03,03.02,Live] - SelQns[ITEM_03.02.09,.,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.10,23,03,03.02]: w[ITEM_03.02.10,23,03,03.02] - SelQns[ITEM_03.02.10,23,03,03.02,Live] - SelQns[ITEM_03.02.10,23,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.11,23,03,03.02]: w[ITEM_03.02.11,23,03,03.02] - SelQns[ITEM_03.02.11,23,03,03.02,Live] - SelQns[ITEM_03.02.11,23,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.02.11-A,23,03,03.02]: w[ITEM_03.02.11-A,23,03,03.02] - SelQns[ITEM_03.02.11-A,23,03,03.02,Live] - SelQns[ITEM_03.02.11-A,23,03,03.02,Practice] >= -1
+Constraint w3[ITEM_03.03.02,24,03,03.03]: w[ITEM_03.03.02,24,03,03.03] - SelQns[ITEM_03.03.02,24,03,03.03,Live] - SelQns[ITEM_03.03.02,24,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.03,.,03,03.03]: w[ITEM_03.03.03,.,03,03.03] - SelQns[ITEM_03.03.03,.,03,03.03,Live] - SelQns[ITEM_03.03.03,.,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.04,24,03,03.03]: w[ITEM_03.03.04,24,03,03.03] - SelQns[ITEM_03.03.04,24,03,03.03,Live] - SelQns[ITEM_03.03.04,24,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.05,25,03,03.03]: w[ITEM_03.03.05,25,03,03.03] - SelQns[ITEM_03.03.05,25,03,03.03,Live] - SelQns[ITEM_03.03.05,25,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.06,.,03,03.03]: w[ITEM_03.03.06,.,03,03.03] - SelQns[ITEM_03.03.06,.,03,03.03,Live] - SelQns[ITEM_03.03.06,.,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.07,25,03,03.03]: w[ITEM_03.03.07,25,03,03.03] - SelQns[ITEM_03.03.07,25,03,03.03,Live] - SelQns[ITEM_03.03.07,25,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.08,26,03,03.03]: w[ITEM_03.03.08,26,03,03.03] - SelQns[ITEM_03.03.08,26,03,03.03,Live] - SelQns[ITEM_03.03.08,26,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.09,.,03,03.03]: w[ITEM_03.03.09,.,03,03.03] - SelQns[ITEM_03.03.09,.,03,03.03,Live] - SelQns[ITEM_03.03.09,.,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.03.10,.,03,03.03]: w[ITEM_03.03.10,.,03,03.03] - SelQns[ITEM_03.03.10,.,03,03.03,Live] - SelQns[ITEM_03.03.10,.,03,03.03,Practice] >= -1
+Constraint w3[ITEM_03.04.01,26,03,03.04]: w[ITEM_03.04.01,26,03,03.04] - SelQns[ITEM_03.04.01,26,03,03.04,Live] - SelQns[ITEM_03.04.01,26,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.02,.,03,03.04]: w[ITEM_03.04.02,.,03,03.04] - SelQns[ITEM_03.04.02,.,03,03.04,Live] - SelQns[ITEM_03.04.02,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.03,27,03,03.04]: w[ITEM_03.04.03,27,03,03.04] - SelQns[ITEM_03.04.03,27,03,03.04,Live] - SelQns[ITEM_03.04.03,27,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.05,27,03,03.04]: w[ITEM_03.04.05,27,03,03.04] - SelQns[ITEM_03.04.05,27,03,03.04,Live] - SelQns[ITEM_03.04.05,27,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.06,.,03,03.04]: w[ITEM_03.04.06,.,03,03.04] - SelQns[ITEM_03.04.06,.,03,03.04,Live] - SelQns[ITEM_03.04.06,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.07,.,03,03.04]: w[ITEM_03.04.07,.,03,03.04] - SelQns[ITEM_03.04.07,.,03,03.04,Live] - SelQns[ITEM_03.04.07,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.10,28,03,03.04]: w[ITEM_03.04.10,28,03,03.04] - SelQns[ITEM_03.04.10,28,03,03.04,Live] - SelQns[ITEM_03.04.10,28,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.11,.,03,03.04]: w[ITEM_03.04.11,.,03,03.04] - SelQns[ITEM_03.04.11,.,03,03.04,Live] - SelQns[ITEM_03.04.11,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.12,28,03,03.04]: w[ITEM_03.04.12,28,03,03.04] - SelQns[ITEM_03.04.12,28,03,03.04,Live] - SelQns[ITEM_03.04.12,28,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.13,.,03,03.04]: w[ITEM_03.04.13,.,03,03.04] - SelQns[ITEM_03.04.13,.,03,03.04,Live] - SelQns[ITEM_03.04.13,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.14,.,03,03.04]: w[ITEM_03.04.14,.,03,03.04] - SelQns[ITEM_03.04.14,.,03,03.04,Live] - SelQns[ITEM_03.04.14,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.15,.,03,03.04]: w[ITEM_03.04.15,.,03,03.04] - SelQns[ITEM_03.04.15,.,03,03.04,Live] - SelQns[ITEM_03.04.15,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_03.04.16,.,03,03.04]: w[ITEM_03.04.16,.,03,03.04] - SelQns[ITEM_03.04.16,.,03,03.04,Live] - SelQns[ITEM_03.04.16,.,03,03.04,Practice] >= -1
+Constraint w3[ITEM_04.01.01,29,04,04.01]: w[ITEM_04.01.01,29,04,04.01] - SelQns[ITEM_04.01.01,29,04,04.01,Live] - SelQns[ITEM_04.01.01,29,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.02,29,04,04.01]: w[ITEM_04.01.02,29,04,04.01] - SelQns[ITEM_04.01.02,29,04,04.01,Live] - SelQns[ITEM_04.01.02,29,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.03,30,04,04.01]: w[ITEM_04.01.03,30,04,04.01] - SelQns[ITEM_04.01.03,30,04,04.01,Live] - SelQns[ITEM_04.01.03,30,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.04,30,04,04.01]: w[ITEM_04.01.04,30,04,04.01] - SelQns[ITEM_04.01.04,30,04,04.01,Live] - SelQns[ITEM_04.01.04,30,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.05,.,04,04.01]: w[ITEM_04.01.05,.,04,04.01] - SelQns[ITEM_04.01.05,.,04,04.01,Live] - SelQns[ITEM_04.01.05,.,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.07,.,04,04.01]: w[ITEM_04.01.07,.,04,04.01] - SelQns[ITEM_04.01.07,.,04,04.01,Live] - SelQns[ITEM_04.01.07,.,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.01.08,.,04,04.01]: w[ITEM_04.01.08,.,04,04.01] - SelQns[ITEM_04.01.08,.,04,04.01,Live] - SelQns[ITEM_04.01.08,.,04,04.01,Practice] >= -1
+Constraint w3[ITEM_04.02.01,31,04,04.02]: w[ITEM_04.02.01,31,04,04.02] - SelQns[ITEM_04.02.01,31,04,04.02,Live] - SelQns[ITEM_04.02.01,31,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.13,.,04,04.02]: w[ITEM_04.02.13,.,04,04.02] - SelQns[ITEM_04.02.13,.,04,04.02,Live] - SelQns[ITEM_04.02.13,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.02,.,04,04.02]: w[ITEM_04.02.02,.,04,04.02] - SelQns[ITEM_04.02.02,.,04,04.02,Live] - SelQns[ITEM_04.02.02,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.03,.,04,04.02]: w[ITEM_04.02.03,.,04,04.02] - SelQns[ITEM_04.02.03,.,04,04.02,Live] - SelQns[ITEM_04.02.03,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.05,31,04,04.02]: w[ITEM_04.02.05,31,04,04.02] - SelQns[ITEM_04.02.05,31,04,04.02,Live] - SelQns[ITEM_04.02.05,31,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.08,.,04,04.02]: w[ITEM_04.02.08,.,04,04.02] - SelQns[ITEM_04.02.08,.,04,04.02,Live] - SelQns[ITEM_04.02.08,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.09,.,04,04.02]: w[ITEM_04.02.09,.,04,04.02] - SelQns[ITEM_04.02.09,.,04,04.02,Live] - SelQns[ITEM_04.02.09,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.10,32,04,04.02]: w[ITEM_04.02.10,32,04,04.02] - SelQns[ITEM_04.02.10,32,04,04.02,Live] - SelQns[ITEM_04.02.10,32,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.10.1,32,04,04.02]: w[ITEM_04.02.10.1,32,04,04.02] - SelQns[ITEM_04.02.10.1,32,04,04.02,Live] - SelQns[ITEM_04.02.10.1,32,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.02.11,.,04,04.02]: w[ITEM_04.02.11,.,04,04.02] - SelQns[ITEM_04.02.11,.,04,04.02,Live] - SelQns[ITEM_04.02.11,.,04,04.02,Practice] >= -1
+Constraint w3[ITEM_04.03.01,33,04,04.03]: w[ITEM_04.03.01,33,04,04.03] - SelQns[ITEM_04.03.01,33,04,04.03,Live] - SelQns[ITEM_04.03.01,33,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.02,33,04,04.03]: w[ITEM_04.03.02,33,04,04.03] - SelQns[ITEM_04.03.02,33,04,04.03,Live] - SelQns[ITEM_04.03.02,33,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.03,.,04,04.03]: w[ITEM_04.03.03,.,04,04.03] - SelQns[ITEM_04.03.03,.,04,04.03,Live] - SelQns[ITEM_04.03.03,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.05,.,04,04.03]: w[ITEM_04.03.05,.,04,04.03] - SelQns[ITEM_04.03.05,.,04,04.03,Live] - SelQns[ITEM_04.03.05,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.06,.,04,04.03]: w[ITEM_04.03.06,.,04,04.03] - SelQns[ITEM_04.03.06,.,04,04.03,Live] - SelQns[ITEM_04.03.06,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.07,.,04,04.03]: w[ITEM_04.03.07,.,04,04.03] - SelQns[ITEM_04.03.07,.,04,04.03,Live] - SelQns[ITEM_04.03.07,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.08,.,04,04.03]: w[ITEM_04.03.08,.,04,04.03] - SelQns[ITEM_04.03.08,.,04,04.03,Live] - SelQns[ITEM_04.03.08,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.03.09,.,04,04.03]: w[ITEM_04.03.09,.,04,04.03] - SelQns[ITEM_04.03.09,.,04,04.03,Live] - SelQns[ITEM_04.03.09,.,04,04.03,Practice] >= -1
+Constraint w3[ITEM_04.04.01,.,04,04.04]: w[ITEM_04.04.01,.,04,04.04] - SelQns[ITEM_04.04.01,.,04,04.04,Live] - SelQns[ITEM_04.04.01,.,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.02,34,04,04.04]: w[ITEM_04.04.02,34,04,04.04] - SelQns[ITEM_04.04.02,34,04,04.04,Live] - SelQns[ITEM_04.04.02,34,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.03,34,04,04.04]: w[ITEM_04.04.03,34,04,04.04] - SelQns[ITEM_04.04.03,34,04,04.04,Live] - SelQns[ITEM_04.04.03,34,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.04,34,04,04.04]: w[ITEM_04.04.04,34,04,04.04] - SelQns[ITEM_04.04.04,34,04,04.04,Live] - SelQns[ITEM_04.04.04,34,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.05,.,04,04.04]: w[ITEM_04.04.05,.,04,04.04] - SelQns[ITEM_04.04.05,.,04,04.04,Live] - SelQns[ITEM_04.04.05,.,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.06,35,04,04.04]: w[ITEM_04.04.06,35,04,04.04] - SelQns[ITEM_04.04.06,35,04,04.04,Live] - SelQns[ITEM_04.04.06,35,04,04.04,Practice] >= -1
+Constraint w3[ITEM_04.04.07,35,04,04.04]: w[ITEM_04.04.07,35,04,04.04] - SelQns[ITEM_04.04.07,35,04,04.04,Live] - SelQns[ITEM_04.04.07,35,04,04.04,Practice] >= -1
+Constraint w3[ITEM_05.01.01,.,05,05.01]: w[ITEM_05.01.01,.,05,05.01] - SelQns[ITEM_05.01.01,.,05,05.01,Live] - SelQns[ITEM_05.01.01,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.02,.,05,05.01]: w[ITEM_05.01.02,.,05,05.01] - SelQns[ITEM_05.01.02,.,05,05.01,Live] - SelQns[ITEM_05.01.02,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.03,.,05,05.01]: w[ITEM_05.01.03,.,05,05.01] - SelQns[ITEM_05.01.03,.,05,05.01,Live] - SelQns[ITEM_05.01.03,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.04,.,05,05.01]: w[ITEM_05.01.04,.,05,05.01] - SelQns[ITEM_05.01.04,.,05,05.01,Live] - SelQns[ITEM_05.01.04,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.05,36,05,05.01]: w[ITEM_05.01.05,36,05,05.01] - SelQns[ITEM_05.01.05,36,05,05.01,Live] - SelQns[ITEM_05.01.05,36,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.07,36,05,05.01]: w[ITEM_05.01.07,36,05,05.01] - SelQns[ITEM_05.01.07,36,05,05.01,Live] - SelQns[ITEM_05.01.07,36,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.08,.,05,05.01]: w[ITEM_05.01.08,.,05,05.01] - SelQns[ITEM_05.01.08,.,05,05.01,Live] - SelQns[ITEM_05.01.08,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.09,.,05,05.01]: w[ITEM_05.01.09,.,05,05.01] - SelQns[ITEM_05.01.09,.,05,05.01,Live] - SelQns[ITEM_05.01.09,.,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.11,37,05,05.01]: w[ITEM_05.01.11,37,05,05.01] - SelQns[ITEM_05.01.11,37,05,05.01,Live] - SelQns[ITEM_05.01.11,37,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.01.20,37,05,05.01]: w[ITEM_05.01.20,37,05,05.01] - SelQns[ITEM_05.01.20,37,05,05.01,Live] - SelQns[ITEM_05.01.20,37,05,05.01,Practice] >= -1
+Constraint w3[ITEM_05.02.01,.,05,05.02]: w[ITEM_05.02.01,.,05,05.02] - SelQns[ITEM_05.02.01,.,05,05.02,Live] - SelQns[ITEM_05.02.01,.,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.02,38,05,05.02]: w[ITEM_05.02.02,38,05,05.02] - SelQns[ITEM_05.02.02,38,05,05.02,Live] - SelQns[ITEM_05.02.02,38,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.03,.,05,05.02]: w[ITEM_05.02.03,.,05,05.02] - SelQns[ITEM_05.02.03,.,05,05.02,Live] - SelQns[ITEM_05.02.03,.,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.04,38,05,05.02]: w[ITEM_05.02.04,38,05,05.02] - SelQns[ITEM_05.02.04,38,05,05.02,Live] - SelQns[ITEM_05.02.04,38,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.05,39,05,05.02]: w[ITEM_05.02.05,39,05,05.02] - SelQns[ITEM_05.02.05,39,05,05.02,Live] - SelQns[ITEM_05.02.05,39,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.06,39,05,05.02]: w[ITEM_05.02.06,39,05,05.02] - SelQns[ITEM_05.02.06,39,05,05.02,Live] - SelQns[ITEM_05.02.06,39,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.07,40,05,05.02]: w[ITEM_05.02.07,40,05,05.02] - SelQns[ITEM_05.02.07,40,05,05.02,Live] - SelQns[ITEM_05.02.07,40,05,05.02,Practice] >= -1
+Constraint w3[ITEM_05.02.08,40,05,05.02]: w[ITEM_05.02.08,40,05,05.02] - SelQns[ITEM_05.02.08,40,05,05.02,Live] - SelQns[ITEM_05.02.08,40,05,05.02,Practice] >= -1
+Constraint w4: w[ITEM_01.01.01,.,01,01.01] + w[ITEM_01.01.02,1,01,01.01] + w[ITEM_01.01.03,1,01,01.01] + w[ITEM_01.01.04,1,01,01.01] + w[ITEM_01.01.06,2,01,01.01] + w[ITEM_01.01.06.1,2,01,01.01] + w[ITEM_01.01.07,.,01,01.01] + w[ITEM_01.01.08,.,01,01.01] + w[ITEM_01.01.09,.,01,01.01] + w[ITEM_01.01.10,.,01,01.01] + w[ITEM_01.02.01,.,01,01.02] + w[ITEM_01.02.02,.,01,01.02] + w[ITEM_01.02.03,3,01,01.02] + w[ITEM_01.02.04,3,01,01.02] + w[ITEM_01.02.05,4,01,01.02] + w[ITEM_01.02.06,4,01,01.02] + w[ITEM_01.02.07,5,01,01.02] + w[ITEM_01.02.08,5,01,01.02] + w[ITEM_02.01.01,.,02,02.01] + w[ITEM_02.01.02,.,02,02.01] + w[ITEM_02.01.03,.,02,02.01] + w[ITEM_02.01.04,.,02,02.01] + w[ITEM_02.01.05,7,02,02.01] + w[ITEM_02.01.06,6,02,02.01] + w[ITEM_02.01.07,7,02,02.01] + w[ITEM_02.01.08,6,02,02.01] + w[ITEM_02.01.10,.,02,02.01] + w[ITEM_02.01.11,8,02,02.01] + w[ITEM_02.01.12,.,02,02.01] + w[ITEM_02.01.13,8,02,02.01] + w[ITEM_02.01.14,9,02,02.01] + w[ITEM_02.01.15,9,02,02.01] + w[ITEM_02.02.01,.,02,02.02] + w[ITEM_02.02.02,.,02,02.02] + w[ITEM_02.02.03,10,02,02.02] + w[ITEM_02.02.04,10,02,02.02] + w[ITEM_02.02.05,.,02,02.02] + w[ITEM_02.02.06,.,02,02.02] + w[ITEM_02.02.07,11,02,02.02] + w[ITEM_02.02.08,11,02,02.02] + w[ITEM_02.02.09,.,02,02.02] + w[ITEM_02.02.11,12,02,02.02] + w[ITEM_02.02.10.1,12,02,02.02] + w[ITEM_02.03.01,13,02,02.03] + w[ITEM_02.03.02,.,02,02.03] + w[ITEM_02.03.03,13,02,02.03] + w[ITEM_02.03.04,14,02,02.03] + w[ITEM_02.03.05,15,02,02.03] + w[ITEM_02.03.06,14,02,02.03] + w[ITEM_02.03.07,15,02,02.03] + w[ITEM_02.03.08,.,02,02.03] + w[ITEM_02.03.10,.,02,02.03] + w[ITEM_02.03.11,.,02,02.03] + w[ITEM_02.03.12,.,02,02.03] + w[ITEM_02.04.01,16,02,02.04] + w[ITEM_02.04.02,16,02,02.04] + w[ITEM_02.04.03,.,02,02.04] + w[ITEM_02.04.04,17,02,02.04] + w[ITEM_02.04.05,.,02,02.04] + w[ITEM_02.04.06,.,02,02.04] + w[ITEM_02.04.07,17,02,02.04] + w[ITEM_02.04.08,.,02,02.04] + w[ITEM_03.01.01,18,03,03.01] + w[ITEM_03.01.02,18,03,03.01] + w[ITEM_03.01.03,19,03,03.01] + w[ITEM_03.01.04,19,03,03.01] + w[ITEM_03.01.05,.,03,03.01] + w[ITEM_03.01.06,.,03,03.01] + w[ITEM_03.01.08,20,03,03.01] + w[ITEM_03.01.09,20,03,03.01] + w[ITEM_03.02.01,.,03,03.02] + w[ITEM_03.02.03,21,03,03.02] + w[ITEM_03.02.04,.,03,03.02] + w[ITEM_03.02.05,21,03,03.02] + w[ITEM_03.02.06,22,03,03.02] + w[ITEM_03.02.06.1,22,03,03.02] + w[ITEM_03.02.07,.,03,03.02] + w[ITEM_03.02.08,.,03,03.02] + w[ITEM_03.02.09,.,03,03.02] + w[ITEM_03.02.10,23,03,03.02] + w[ITEM_03.02.11,23,03,03.02] + w[ITEM_03.02.11-A,23,03,03.02] + w[ITEM_03.03.02,24,03,03.03] + w[ITEM_03.03.03,.,03,03.03] + w[ITEM_03.03.04,24,03,03.03] + w[ITEM_03.03.05,25,03,03.03] + w[ITEM_03.03.06,.,03,03.03] + w[ITEM_03.03.07,25,03,03.03] + w[ITEM_03.03.08,26,03,03.03] + w[ITEM_03.03.09,.,03,03.03] + w[ITEM_03.03.10,.,03,03.03] + w[ITEM_03.04.01,26,03,03.04] + w[ITEM_03.04.02,.,03,03.04] + w[ITEM_03.04.03,27,03,03.04] + w[ITEM_03.04.05,27,03,03.04] + w[ITEM_03.04.06,.,03,03.04] + w[ITEM_03.04.07,.,03,03.04] + w[ITEM_03.04.10,28,03,03.04] + w[ITEM_03.04.11,.,03,03.04] + w[ITEM_03.04.12,28,03,03.04] + w[ITEM_03.04.13,.,03,03.04] + w[ITEM_03.04.14,.,03,03.04] + w[ITEM_03.04.15,.,03,03.04] + w[ITEM_03.04.16,.,03,03.04] + w[ITEM_04.01.01,29,04,04.01] + w[ITEM_04.01.02,29,04,04.01] + w[ITEM_04.01.03,30,04,04.01] + w[ITEM_04.01.04,30,04,04.01] + w[ITEM_04.01.05,.,04,04.01] + w[ITEM_04.01.07,.,04,04.01] + w[ITEM_04.01.08,.,04,04.01] + w[ITEM_04.02.01,31,04,04.02] + w[ITEM_04.02.13,.,04,04.02] + w[ITEM_04.02.02,.,04,04.02] + w[ITEM_04.02.03,.,04,04.02] + w[ITEM_04.02.05,31,04,04.02] + w[ITEM_04.02.08,.,04,04.02] + w[ITEM_04.02.09,.,04,04.02] + w[ITEM_04.02.10,32,04,04.02] + w[ITEM_04.02.10.1,32,04,04.02] + w[ITEM_04.02.11,.,04,04.02] + w[ITEM_04.03.01,33,04,04.03] + w[ITEM_04.03.02,33,04,04.03] + w[ITEM_04.03.03,.,04,04.03] + w[ITEM_04.03.05,.,04,04.03] + w[ITEM_04.03.06,.,04,04.03] + w[ITEM_04.03.07,.,04,04.03] + w[ITEM_04.03.08,.,04,04.03] + w[ITEM_04.03.09,.,04,04.03] + w[ITEM_04.04.01,.,04,04.04] + w[ITEM_04.04.02,34,04,04.04] + w[ITEM_04.04.03,34,04,04.04] + w[ITEM_04.04.04,34,04,04.04] + w[ITEM_04.04.05,.,04,04.04] + w[ITEM_04.04.06,35,04,04.04] + w[ITEM_04.04.07,35,04,04.04] + w[ITEM_05.01.01,.,05,05.01] + w[ITEM_05.01.02,.,05,05.01] + w[ITEM_05.01.03,.,05,05.01] + w[ITEM_05.01.04,.,05,05.01] + w[ITEM_05.01.05,36,05,05.01] + w[ITEM_05.01.07,36,05,05.01] + w[ITEM_05.01.08,.,05,05.01] + w[ITEM_05.01.09,.,05,05.01] + w[ITEM_05.01.11,37,05,05.01] + w[ITEM_05.01.20,37,05,05.01] + w[ITEM_05.02.01,.,05,05.02] + w[ITEM_05.02.02,38,05,05.02] + w[ITEM_05.02.03,.,05,05.02] + w[ITEM_05.02.04,38,05,05.02] + w[ITEM_05.02.05,39,05,05.02] + w[ITEM_05.02.06,39,05,05.02] + w[ITEM_05.02.07,40,05,05.02] + w[ITEM_05.02.08,40,05,05.02] >= 5
+Constraint w5: w[ITEM_01.01.01,.,01,01.01] + w[ITEM_01.01.02,1,01,01.01] + w[ITEM_01.01.03,1,01,01.01] + w[ITEM_01.01.04,1,01,01.01] + w[ITEM_01.01.06,2,01,01.01] + w[ITEM_01.01.06.1,2,01,01.01] + w[ITEM_01.01.07,.,01,01.01] + w[ITEM_01.01.08,.,01,01.01] + w[ITEM_01.01.09,.,01,01.01] + w[ITEM_01.01.10,.,01,01.01] + w[ITEM_01.02.01,.,01,01.02] + w[ITEM_01.02.02,.,01,01.02] + w[ITEM_01.02.03,3,01,01.02] + w[ITEM_01.02.04,3,01,01.02] + w[ITEM_01.02.05,4,01,01.02] + w[ITEM_01.02.06,4,01,01.02] + w[ITEM_01.02.07,5,01,01.02] + w[ITEM_01.02.08,5,01,01.02] + w[ITEM_02.01.01,.,02,02.01] + w[ITEM_02.01.02,.,02,02.01] + w[ITEM_02.01.03,.,02,02.01] + w[ITEM_02.01.04,.,02,02.01] + w[ITEM_02.01.05,7,02,02.01] + w[ITEM_02.01.06,6,02,02.01] + w[ITEM_02.01.07,7,02,02.01] + w[ITEM_02.01.08,6,02,02.01] + w[ITEM_02.01.10,.,02,02.01] + w[ITEM_02.01.11,8,02,02.01] + w[ITEM_02.01.12,.,02,02.01] + w[ITEM_02.01.13,8,02,02.01] + w[ITEM_02.01.14,9,02,02.01] + w[ITEM_02.01.15,9,02,02.01] + w[ITEM_02.02.01,.,02,02.02] + w[ITEM_02.02.02,.,02,02.02] + w[ITEM_02.02.03,10,02,02.02] + w[ITEM_02.02.04,10,02,02.02] + w[ITEM_02.02.05,.,02,02.02] + w[ITEM_02.02.06,.,02,02.02] + w[ITEM_02.02.07,11,02,02.02] + w[ITEM_02.02.08,11,02,02.02] + w[ITEM_02.02.09,.,02,02.02] + w[ITEM_02.02.11,12,02,02.02] + w[ITEM_02.02.10.1,12,02,02.02] + w[ITEM_02.03.01,13,02,02.03] + w[ITEM_02.03.02,.,02,02.03] + w[ITEM_02.03.03,13,02,02.03] + w[ITEM_02.03.04,14,02,02.03] + w[ITEM_02.03.05,15,02,02.03] + w[ITEM_02.03.06,14,02,02.03] + w[ITEM_02.03.07,15,02,02.03] + w[ITEM_02.03.08,.,02,02.03] + w[ITEM_02.03.10,.,02,02.03] + w[ITEM_02.03.11,.,02,02.03] + w[ITEM_02.03.12,.,02,02.03] + w[ITEM_02.04.01,16,02,02.04] + w[ITEM_02.04.02,16,02,02.04] + w[ITEM_02.04.03,.,02,02.04] + w[ITEM_02.04.04,17,02,02.04] + w[ITEM_02.04.05,.,02,02.04] + w[ITEM_02.04.06,.,02,02.04] + w[ITEM_02.04.07,17,02,02.04] + w[ITEM_02.04.08,.,02,02.04] + w[ITEM_03.01.01,18,03,03.01] + w[ITEM_03.01.02,18,03,03.01] + w[ITEM_03.01.03,19,03,03.01] + w[ITEM_03.01.04,19,03,03.01] + w[ITEM_03.01.05,.,03,03.01] + w[ITEM_03.01.06,.,03,03.01] + w[ITEM_03.01.08,20,03,03.01] + w[ITEM_03.01.09,20,03,03.01] + w[ITEM_03.02.01,.,03,03.02] + w[ITEM_03.02.03,21,03,03.02] + w[ITEM_03.02.04,.,03,03.02] + w[ITEM_03.02.05,21,03,03.02] + w[ITEM_03.02.06,22,03,03.02] + w[ITEM_03.02.06.1,22,03,03.02] + w[ITEM_03.02.07,.,03,03.02] + w[ITEM_03.02.08,.,03,03.02] + w[ITEM_03.02.09,.,03,03.02] + w[ITEM_03.02.10,23,03,03.02] + w[ITEM_03.02.11,23,03,03.02] + w[ITEM_03.02.11-A,23,03,03.02] + w[ITEM_03.03.02,24,03,03.03] + w[ITEM_03.03.03,.,03,03.03] + w[ITEM_03.03.04,24,03,03.03] + w[ITEM_03.03.05,25,03,03.03] + w[ITEM_03.03.06,.,03,03.03] + w[ITEM_03.03.07,25,03,03.03] + w[ITEM_03.03.08,26,03,03.03] + w[ITEM_03.03.09,.,03,03.03] + w[ITEM_03.03.10,.,03,03.03] + w[ITEM_03.04.01,26,03,03.04] + w[ITEM_03.04.02,.,03,03.04] + w[ITEM_03.04.03,27,03,03.04] + w[ITEM_03.04.05,27,03,03.04] + w[ITEM_03.04.06,.,03,03.04] + w[ITEM_03.04.07,.,03,03.04] + w[ITEM_03.04.10,28,03,03.04] + w[ITEM_03.04.11,.,03,03.04] + w[ITEM_03.04.12,28,03,03.04] + w[ITEM_03.04.13,.,03,03.04] + w[ITEM_03.04.14,.,03,03.04] + w[ITEM_03.04.15,.,03,03.04] + w[ITEM_03.04.16,.,03,03.04] + w[ITEM_04.01.01,29,04,04.01] + w[ITEM_04.01.02,29,04,04.01] + w[ITEM_04.01.03,30,04,04.01] + w[ITEM_04.01.04,30,04,04.01] + w[ITEM_04.01.05,.,04,04.01] + w[ITEM_04.01.07,.,04,04.01] + w[ITEM_04.01.08,.,04,04.01] + w[ITEM_04.02.01,31,04,04.02] + w[ITEM_04.02.13,.,04,04.02] + w[ITEM_04.02.02,.,04,04.02] + w[ITEM_04.02.03,.,04,04.02] + w[ITEM_04.02.05,31,04,04.02] + w[ITEM_04.02.08,.,04,04.02] + w[ITEM_04.02.09,.,04,04.02] + w[ITEM_04.02.10,32,04,04.02] + w[ITEM_04.02.10.1,32,04,04.02] + w[ITEM_04.02.11,.,04,04.02] + w[ITEM_04.03.01,33,04,04.03] + w[ITEM_04.03.02,33,04,04.03] + w[ITEM_04.03.03,.,04,04.03] + w[ITEM_04.03.05,.,04,04.03] + w[ITEM_04.03.06,.,04,04.03] + w[ITEM_04.03.07,.,04,04.03] + w[ITEM_04.03.08,.,04,04.03] + w[ITEM_04.03.09,.,04,04.03] + w[ITEM_04.04.01,.,04,04.04] + w[ITEM_04.04.02,34,04,04.04] + w[ITEM_04.04.03,34,04,04.04] + w[ITEM_04.04.04,34,04,04.04] + w[ITEM_04.04.05,.,04,04.04] + w[ITEM_04.04.06,35,04,04.04] + w[ITEM_04.04.07,35,04,04.04] + w[ITEM_05.01.01,.,05,05.01] + w[ITEM_05.01.02,.,05,05.01] + w[ITEM_05.01.03,.,05,05.01] + w[ITEM_05.01.04,.,05,05.01] + w[ITEM_05.01.05,36,05,05.01] + w[ITEM_05.01.07,36,05,05.01] + w[ITEM_05.01.08,.,05,05.01] + w[ITEM_05.01.09,.,05,05.01] + w[ITEM_05.01.11,37,05,05.01] + w[ITEM_05.01.20,37,05,05.01] + w[ITEM_05.02.01,.,05,05.02] + w[ITEM_05.02.02,38,05,05.02] + w[ITEM_05.02.03,.,05,05.02] + w[ITEM_05.02.04,38,05,05.02] + w[ITEM_05.02.05,39,05,05.02] + w[ITEM_05.02.06,39,05,05.02] + w[ITEM_05.02.07,40,05,05.02] + w[ITEM_05.02.08,40,05,05.02] <= 10
+
+
+                                                    Problem Summary
+
+                                         Objective Sense          Minimization
+                                         Objective Function           easiness
+                                         Objective Type                 Linear
+
+                                         Number of Variables               464
+                                         Bounded Above                       0
+                                         Bounded Below                       2
+                                         Bounded Below and Above           454
+                                         Free                                0
+                                         Fixed                               8
+                                         Binary                            462
+                                         Integer                             0
+
+                                         Number of Constraints             580
+                                         Linear LE (<=)                    390
+                                         Linear EQ (=)                      35
+                                         Linear GE (>=)                    155
+                                         Linear Range                        0
+
+                                         Constraint Coefficients          2632
+
+
+                                                    Solution Summary
+
+                                         Solver                           MILP
+                                         Algorithm              Branch and Cut
+                                         Objective Function           easiness
+                                         Solution Status               Optimal
+                                         Objective Value                     0
+
+                                         Relative Gap                        0
+                                         Absolute Gap                        0
+                                         Primal Infeasibility     1.776357E-15
+                                         Bound Infeasibility                 0
+                                         Integer Infeasibility    1.776357E-15
+
+                                         Best Bound                          0
+                                         Nodes                               1
+                                         Solutions Found                     3
+                                         Iterations                        500
+                                         Solution Time                    5.23
+
+
+                                   [1]              [2]  [3]  [4]    [5]       SelQns
+
+                                   ITEM_01.01.01      .  01   01.01  Live           1
+                                   ITEM_01.01.01      .  01   01.01  Practice       0
+                                   ITEM_01.01.02      1  01   01.01  Live           1
+                                   ITEM_01.01.02      1  01   01.01  Practice       0
+                                   ITEM_01.01.03      1  01   01.01  Live           0
+                                   ITEM_01.01.03      1  01   01.01  Practice       0
+                                   ITEM_01.01.04      1  01   01.01  Live           0
+                                   ITEM_01.01.04      1  01   01.01  Practice       1
+                                   ITEM_01.01.06      2  01   01.01  Live           1
+                                   ITEM_01.01.06      2  01   01.01  Practice       0
+                                   ITEM_01.01.06.1    2  01   01.01  Live           0
+                                   ITEM_01.01.06.1    2  01   01.01  Practice       1
+                                   ITEM_01.01.07      .  01   01.01  Live           0
+                                   ITEM_01.01.07      .  01   01.01  Practice       0
+                                   ITEM_01.01.08      .  01   01.01  Live           0
+                                   ITEM_01.01.08      .  01   01.01  Practice       1
+                                   ITEM_01.01.09      .  01   01.01  Live           0
+                                   ITEM_01.01.09      .  01   01.01  Practice       0
+                                   ITEM_01.01.10      .  01   01.01  Live           0
+                                   ITEM_01.01.10      .  01   01.01  Practice       0
+                                   ITEM_01.02.01      .  01   01.02  Live           0
+                                   ITEM_01.02.01      .  01   01.02  Practice       0
+                                   ITEM_01.02.02      .  01   01.02  Live           1
+                                   ITEM_01.02.02      .  01   01.02  Practice       1
+                                   ITEM_01.02.03      3  01   01.02  Live           1
+                                   ITEM_01.02.03      3  01   01.02  Practice       0
+                                   ITEM_01.02.04      3  01   01.02  Live           0
+                                   ITEM_01.02.04      3  01   01.02  Practice       0
+                                   ITEM_01.02.05      4  01   01.02  Live           0
+                                   ITEM_01.02.05      4  01   01.02  Practice       1
+                                   ITEM_01.02.06      4  01   01.02  Live           1
+                                   ITEM_01.02.06      4  01   01.02  Practice       0
+                                   ITEM_01.02.07      5  01   01.02  Live           0
+                                   ITEM_01.02.07      5  01   01.02  Practice       0
+                                   ITEM_01.02.08      5  01   01.02  Live           0
+                                   ITEM_01.02.08      5  01   01.02  Practice       1
+                                   ITEM_02.01.01      .  02   02.01  Live           1
+                                   ITEM_02.01.01      .  02   02.01  Practice       0
+                                   ITEM_02.01.02      .  02   02.01  Live           1
+                                   ITEM_02.01.02      .  02   02.01  Practice       0
+                                   ITEM_02.01.03      .  02   02.01  Live           0
+                                   ITEM_02.01.03      .  02   02.01  Practice       0
+                                   ITEM_02.01.04      .  02   02.01  Live           0
+                                   ITEM_02.01.04      .  02   02.01  Practice       0
+                                   ITEM_02.01.05      7  02   02.01  Live           0
+                                   ITEM_02.01.05      7  02   02.01  Practice       0
+                                   ITEM_02.01.06      6  02   02.01  Live           0
+                                   ITEM_02.01.06      6  02   02.01  Practice       1
+                                   ITEM_02.01.07      7  02   02.01  Live           0
+                                   ITEM_02.01.07      7  02   02.01  Practice       0
+                                   ITEM_02.01.08      6  02   02.01  Live           0
+                                   ITEM_02.01.08      6  02   02.01  Practice       0
+                                   ITEM_02.01.10      .  02   02.01  Live           1
+                                   ITEM_02.01.10      .  02   02.01  Practice       1
+                                   ITEM_02.01.11      8  02   02.01  Live           0
+                                   ITEM_02.01.11      8  02   02.01  Practice       0
+                                   ITEM_02.01.12      .  02   02.01  Live           1
+                                   ITEM_02.01.12      .  02   02.01  Practice       1
+                                   ITEM_02.01.13      8  02   02.01  Live           0
+                                   ITEM_02.01.13      8  02   02.01  Practice       0
+                                   ITEM_02.01.14      9  02   02.01  Live           0
+                                   ITEM_02.01.14      9  02   02.01  Practice       1
+                                   ITEM_02.01.15      9  02   02.01  Live           0
+                                   ITEM_02.01.15      9  02   02.01  Practice       0
+                                   ITEM_02.02.01      .  02   02.02  Live           1
+                                   ITEM_02.02.01      .  02   02.02  Practice       0
+                                   ITEM_02.02.02      .  02   02.02  Live           1
+                                   ITEM_02.02.02      .  02   02.02  Practice       0
+                                   ITEM_02.02.03     10  02   02.02  Live           1
+                                   ITEM_02.02.03     10  02   02.02  Practice       0
+                                   ITEM_02.02.04     10  02   02.02  Live           0
+                                   ITEM_02.02.04     10  02   02.02  Practice       1
+                                   ITEM_02.02.05      .  02   02.02  Live           0
+                                   ITEM_02.02.05      .  02   02.02  Practice       0
+                                   ITEM_02.02.06      .  02   02.02  Live           0
+                                   ITEM_02.02.06      .  02   02.02  Practice       1
+                                   ITEM_02.02.07     11  02   02.02  Live           1
+                                   ITEM_02.02.07     11  02   02.02  Practice       0
+                                   ITEM_02.02.08     11  02   02.02  Live           0
+                                   ITEM_02.02.08     11  02   02.02  Practice       1
+                                   ITEM_02.02.09      .  02   02.02  Live           0
+                                   ITEM_02.02.09      .  02   02.02  Practice       0
+                                   ITEM_02.02.10.1   12  02   02.02  Live           0
+                                   ITEM_02.02.10.1   12  02   02.02  Practice       1
+                                   ITEM_02.02.11     12  02   02.02  Live           0
+                                   ITEM_02.02.11     12  02   02.02  Practice       0
+                                   ITEM_02.03.01     13  02   02.03  Live           0
+                                   ITEM_02.03.01     13  02   02.03  Practice       0
+                                   ITEM_02.03.02      .  02   02.03  Live           1
+                                   ITEM_02.03.02      .  02   02.03  Practice       0
+                                   ITEM_02.03.03     13  02   02.03  Live           0
+                                   ITEM_02.03.03     13  02   02.03  Practice       0
+                                   ITEM_02.03.04     14  02   02.03  Live           1
+                                   ITEM_02.03.04     14  02   02.03  Practice       0
+                                   ITEM_02.03.05     15  02   02.03  Live           1
+                                   ITEM_02.03.05     15  02   02.03  Practice       0
+                                   ITEM_02.03.06     14  02   02.03  Live           0
+                                   ITEM_02.03.06     14  02   02.03  Practice       1
+                                   ITEM_02.03.07     15  02   02.03  Live           0
+                                   ITEM_02.03.07     15  02   02.03  Practice       1
+                                   ITEM_02.03.08      .  02   02.03  Live           0
+                                   ITEM_02.03.08      .  02   02.03  Practice       1
+                                   ITEM_02.03.10      .  02   02.03  Live           0
+                                   ITEM_02.03.10      .  02   02.03  Practice       0
+                                   ITEM_02.03.11      .  02   02.03  Live           0
+                                   ITEM_02.03.11      .  02   02.03  Practice       1
+                                   ITEM_02.03.12      .  02   02.03  Live           1
+                                   ITEM_02.03.12      .  02   02.03  Practice       0
+                                   ITEM_02.04.01     16  02   02.04  Live           1
+                                   ITEM_02.04.01     16  02   02.04  Practice       0
+                                   ITEM_02.04.02     16  02   02.04  Live           0
+                                   ITEM_02.04.02     16  02   02.04  Practice       1
+                                   ITEM_02.04.03      .  02   02.04  Live           1
+                                   ITEM_02.04.03      .  02   02.04  Practice       1
+                                   ITEM_02.04.04     17  02   02.04  Live           0
+                                   ITEM_02.04.04     17  02   02.04  Practice       0
+                                   ITEM_02.04.05      .  02   02.04  Live           1
+                                   ITEM_02.04.05      .  02   02.04  Practice       1
+                                   ITEM_02.04.06      .  02   02.04  Live           0
+                                   ITEM_02.04.06      .  02   02.04  Practice       0
+                                   ITEM_02.04.07     17  02   02.04  Live           0
+                                   ITEM_02.04.07     17  02   02.04  Practice       0
+                                   ITEM_02.04.08      .  02   02.04  Live           0
+                                   ITEM_02.04.08      .  02   02.04  Practice       0
+                                   ITEM_03.01.01     18  03   03.01  Live           0
+                                   ITEM_03.01.01     18  03   03.01  Practice       1
+                                   ITEM_03.01.02     18  03   03.01  Live           1
+                                   ITEM_03.01.02     18  03   03.01  Practice       0
+                                   ITEM_03.01.03     19  03   03.01  Live           1
+                                   ITEM_03.01.03     19  03   03.01  Practice       0
+                                   ITEM_03.01.04     19  03   03.01  Live           0
+                                   ITEM_03.01.04     19  03   03.01  Practice       0
+                                   ITEM_03.01.05      .  03   03.01  Live           0
+                                   ITEM_03.01.05      .  03   03.01  Practice       0
+                                   ITEM_03.01.06      .  03   03.01  Live           1
+                                   ITEM_03.01.06      .  03   03.01  Practice       1
+                                   ITEM_03.01.08     20  03   03.01  Live           0
+                                   ITEM_03.01.08     20  03   03.01  Practice       0
+                                   ITEM_03.01.09     20  03   03.01  Live           0
+                                   ITEM_03.01.09     20  03   03.01  Practice       1
+                                   ITEM_03.02.01      .  03   03.02  Live           0
+                                   ITEM_03.02.01      .  03   03.02  Practice       1
+                                   ITEM_03.02.03     21  03   03.02  Live           0
+                                   ITEM_03.02.03     21  03   03.02  Practice       1
+                                   ITEM_03.02.04      .  03   03.02  Live           0
+                                   ITEM_03.02.04      .  03   03.02  Practice       1
+                                   ITEM_03.02.05     21  03   03.02  Live           1
+                                   ITEM_03.02.05     21  03   03.02  Practice       0
+                                   ITEM_03.02.06     22  03   03.02  Live           0
+                                   ITEM_03.02.06     22  03   03.02  Practice       0
+                                   ITEM_03.02.06.1   22  03   03.02  Live           0
+                                   ITEM_03.02.06.1   22  03   03.02  Practice       0
+                                   ITEM_03.02.07      .  03   03.02  Live           1
+                                   ITEM_03.02.07      .  03   03.02  Practice       0
+                                   ITEM_03.02.08      .  03   03.02  Live           0
+                                   ITEM_03.02.08      .  03   03.02  Practice       0
+                                   ITEM_03.02.09      .  03   03.02  Live           1
+                                   ITEM_03.02.09      .  03   03.02  Practice       0
+                                   ITEM_03.02.10     23  03   03.02  Live           1
+                                   ITEM_03.02.10     23  03   03.02  Practice       0
+                                   ITEM_03.02.11     23  03   03.02  Live           0
+                                   ITEM_03.02.11     23  03   03.02  Practice       1
+                                   ITEM_03.02.11-A   23  03   03.02  Live           0
+                                   ITEM_03.02.11-A   23  03   03.02  Practice       0
+                                   ITEM_03.03.02     24  03   03.03  Live           0
+                                   ITEM_03.03.02     24  03   03.03  Practice       0
+                                   ITEM_03.03.03      .  03   03.03  Live           0
+                                   ITEM_03.03.03      .  03   03.03  Practice       0
+                                   ITEM_03.03.04     24  03   03.03  Live           0
+                                   ITEM_03.03.04     24  03   03.03  Practice       0
+                                   ITEM_03.03.05     25  03   03.03  Live           0
+                                   ITEM_03.03.05     25  03   03.03  Practice       1
+                                   ITEM_03.03.06      .  03   03.03  Live           0
+                                   ITEM_03.03.06      .  03   03.03  Practice       0
+                                   ITEM_03.03.07     25  03   03.03  Live           1
+                                   ITEM_03.03.07     25  03   03.03  Practice       0
+                                   ITEM_03.03.08     26  03   03.03  Live           0
+                                   ITEM_03.03.08     26  03   03.03  Practice       1
+                                   ITEM_03.03.09      .  03   03.03  Live           1
+                                   ITEM_03.03.09      .  03   03.03  Practice       1
+                                   ITEM_03.03.10      .  03   03.03  Live           1
+                                   ITEM_03.03.10      .  03   03.03  Practice       0
+                                   ITEM_03.04.01     26  03   03.04  Live           0
+                                   ITEM_03.04.01     26  03   03.04  Practice       0
+                                   ITEM_03.04.02      .  03   03.04  Live           0
+                                   ITEM_03.04.02      .  03   03.04  Practice       0
+                                   ITEM_03.04.03     27  03   03.04  Live           0
+                                   ITEM_03.04.03     27  03   03.04  Practice       0
+                                   ITEM_03.04.05     27  03   03.04  Live           0
+                                   ITEM_03.04.05     27  03   03.04  Practice       0
+                                   ITEM_03.04.06      .  03   03.04  Live           0
+                                   ITEM_03.04.06      .  03   03.04  Practice       0
+                                   ITEM_03.04.07      .  03   03.04  Live           0
+                                   ITEM_03.04.07      .  03   03.04  Practice       0
+                                   ITEM_03.04.10     28  03   03.04  Live           0
+                                   ITEM_03.04.10     28  03   03.04  Practice       1
+                                   ITEM_03.04.11      .  03   03.04  Live           1
+                                   ITEM_03.04.11      .  03   03.04  Practice       1
+                                   ITEM_03.04.12     28  03   03.04  Live           0
+                                   ITEM_03.04.12     28  03   03.04  Practice       0
+                                   ITEM_03.04.13      .  03   03.04  Live           1
+                                   ITEM_03.04.13      .  03   03.04  Practice       0
+                                   ITEM_03.04.14      .  03   03.04  Live           0
+                                   ITEM_03.04.14      .  03   03.04  Practice       1
+                                   ITEM_03.04.15      .  03   03.04  Live           0
+                                   ITEM_03.04.15      .  03   03.04  Practice       0
+                                   ITEM_03.04.16      .  03   03.04  Live           1
+                                   ITEM_03.04.16      .  03   03.04  Practice       0
+                                   ITEM_04.01.01     29  04   04.01  Live           0
+                                   ITEM_04.01.01     29  04   04.01  Practice       1
+                                   ITEM_04.01.02     29  04   04.01  Live           0
+                                   ITEM_04.01.02     29  04   04.01  Practice       0
+                                   ITEM_04.01.03     30  04   04.01  Live           0
+                                   ITEM_04.01.03     30  04   04.01  Practice       0
+                                   ITEM_04.01.04     30  04   04.01  Live           0
+                                   ITEM_04.01.04     30  04   04.01  Practice       0
+                                   ITEM_04.01.05      .  04   04.01  Live           1
+                                   ITEM_04.01.05      .  04   04.01  Practice       0
+                                   ITEM_04.01.07      .  04   04.01  Live           1
+                                   ITEM_04.01.07      .  04   04.01  Practice       0
+                                   ITEM_04.01.08      .  04   04.01  Live           0
+                                   ITEM_04.01.08      .  04   04.01  Practice       1
+                                   ITEM_04.02.01     31  04   04.02  Live           0
+                                   ITEM_04.02.01     31  04   04.02  Practice       0
+                                   ITEM_04.02.02      .  04   04.02  Live           1
+                                   ITEM_04.02.02      .  04   04.02  Practice       0
+                                   ITEM_04.02.03      .  04   04.02  Live           0
+                                   ITEM_04.02.03      .  04   04.02  Practice       0
+                                   ITEM_04.02.05     31  04   04.02  Live           0
+                                   ITEM_04.02.05     31  04   04.02  Practice       0
+                                   ITEM_04.02.08      .  04   04.02  Live           1
+                                   ITEM_04.02.08      .  04   04.02  Practice       0
+                                   ITEM_04.02.09      .  04   04.02  Live           0
+                                   ITEM_04.02.09      .  04   04.02  Practice       1
+                                   ITEM_04.02.10     32  04   04.02  Live           1
+                                   ITEM_04.02.10     32  04   04.02  Practice       0
+                                   ITEM_04.02.10.1   32  04   04.02  Live           0
+                                   ITEM_04.02.10.1   32  04   04.02  Practice       1
+                                   ITEM_04.02.11      .  04   04.02  Live           0
+                                   ITEM_04.02.11      .  04   04.02  Practice       0
+                                   ITEM_04.02.13      .  04   04.02  Live           0
+                                   ITEM_04.02.13      .  04   04.02  Practice       1
+                                   ITEM_04.03.01     33  04   04.03  Live           0
+                                   ITEM_04.03.01     33  04   04.03  Practice       1
+                                   ITEM_04.03.02     33  04   04.03  Live           1
+                                   ITEM_04.03.02     33  04   04.03  Practice       0
+                                   ITEM_04.03.03      .  04   04.03  Live           0
+                                   ITEM_04.03.03      .  04   04.03  Practice       1
+                                   ITEM_04.03.05      .  04   04.03  Live           0
+                                   ITEM_04.03.05      .  04   04.03  Practice       0
+                                   ITEM_04.03.06      .  04   04.03  Live           1
+                                   ITEM_04.03.06      .  04   04.03  Practice       0
+                                   ITEM_04.03.07      .  04   04.03  Live           0
+                                   ITEM_04.03.07      .  04   04.03  Practice       0
+                                   ITEM_04.03.08      .  04   04.03  Live           1
+                                   ITEM_04.03.08      .  04   04.03  Practice       1
+                                   ITEM_04.03.09      .  04   04.03  Live           0
+                                   ITEM_04.03.09      .  04   04.03  Practice       0
+                                   ITEM_04.04.01      .  04   04.04  Live           1
+                                   ITEM_04.04.01      .  04   04.04  Practice       0
+                                   ITEM_04.04.02     34  04   04.04  Live           1
+                                   ITEM_04.04.02     34  04   04.04  Practice       0
+                                   ITEM_04.04.03     34  04   04.04  Live           0
+                                   ITEM_04.04.03     34  04   04.04  Practice       0
+                                   ITEM_04.04.04     34  04   04.04  Live           0
+                                   ITEM_04.04.04     34  04   04.04  Practice       0
+                                   ITEM_04.04.05      .  04   04.04  Live           0
+                                   ITEM_04.04.05      .  04   04.04  Practice       1
+                                   ITEM_04.04.06     35  04   04.04  Live           0
+                                   ITEM_04.04.06     35  04   04.04  Practice       1
+                                   ITEM_04.04.07     35  04   04.04  Live           0
+                                   ITEM_04.04.07     35  04   04.04  Practice       0
+                                   ITEM_05.01.01      .  05   05.01  Live           0
+                                   ITEM_05.01.01      .  05   05.01  Practice       0
+                                   ITEM_05.01.02      .  05   05.01  Live           1
+                                   ITEM_05.01.02      .  05   05.01  Practice       0
+                                   ITEM_05.01.03      .  05   05.01  Live           0
+                                   ITEM_05.01.03      .  05   05.01  Practice       0
+                                   ITEM_05.01.04      .  05   05.01  Live           0
+                                   ITEM_05.01.04      .  05   05.01  Practice       1
+                                   ITEM_05.01.05     36  05   05.01  Live           0
+                                   ITEM_05.01.05     36  05   05.01  Practice       0
+                                   ITEM_05.01.07     36  05   05.01  Live           0
+                                   ITEM_05.01.07     36  05   05.01  Practice       0
+                                   ITEM_05.01.08      .  05   05.01  Live           1
+                                   ITEM_05.01.08      .  05   05.01  Practice       1
+                                   ITEM_05.01.09      .  05   05.01  Live           1
+                                   ITEM_05.01.09      .  05   05.01  Practice       0
+                                   ITEM_05.01.11     37  05   05.01  Live           0
+                                   ITEM_05.01.11     37  05   05.01  Practice       1
+                                   ITEM_05.01.20     37  05   05.01  Live           0
+                                   ITEM_05.01.20     37  05   05.01  Practice       0
+                                   ITEM_05.02.01      .  05   05.02  Live           0
+                                   ITEM_05.02.01      .  05   05.02  Practice       0
+                                   ITEM_05.02.02     38  05   05.02  Live           0
+                                   ITEM_05.02.02     38  05   05.02  Practice       1
+                                   ITEM_05.02.03      .  05   05.02  Live           0
+                                   ITEM_05.02.03      .  05   05.02  Practice       1
+                                   ITEM_05.02.04     38  05   05.02  Live           1
+                                   ITEM_05.02.04     38  05   05.02  Practice       0
+                                   ITEM_05.02.05     39  05   05.02  Live           1
+                                   ITEM_05.02.05     39  05   05.02  Practice       0
+                                   ITEM_05.02.06     39  05   05.02  Live           0
+                                   ITEM_05.02.06     39  05   05.02  Practice       0
+                                   ITEM_05.02.07     40  05   05.02  Live           1
+                                   ITEM_05.02.07     40  05   05.02  Practice       0
+                                   ITEM_05.02.08     40  05   05.02  Live           0
+                                   ITEM_05.02.08     40  05   05.02  Practice       1
+
+                                                   The Jenner System             13:12 Saturday, November 28, 2026     2
+
+sum_Correct_Live
+----------------
+          32.734
+                                                   The Jenner System             13:12 Saturday, November 28, 2026     3
+
+Sum_Correct_Practice
+--------------------
+              32.734
+                                                   The Jenner System             13:12 Saturday, November 28, 2026     4
+
+exam      Questions  Avg_Correct
+--------------------------------
+Live             50      0.65468
+Practice         50      0.65468

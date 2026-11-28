@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-11-28T13:12:58.620692Z",
+  "_captured_run_id": "r_199f3a9e2d374fb4bdef41cf7fc1e481",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The MILP solver is called.",
+    "NOTE: Optimal.",
+    "NOTE: Objective = 0.",
+    "NOTE: The data set WORK.TIER5_SOL has 50 observations and 7 variables.",
+    "NOTE: The data set WORK.TIER5_SOL2 has 50 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable questions already exists on file WORK.FINAL."
+    ]
+  }
+}
